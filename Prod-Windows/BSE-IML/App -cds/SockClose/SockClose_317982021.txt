@@ -1,0 +1,24 @@
+Time:  5:16:19:873:      0 on 3/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:13:45:773:      0 on 4/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:13:41:387:      0 on 5/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:13:48:284:      0 on 6/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 3:29: 31:      0 on 7/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:16:24:836:      0 on 10/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 6:21:360:      0 on 11/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:13: 1:520:      0 on 12/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:53: 5:890:      0 on 13/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  6:18:41:565:      0 on 14/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:12:39:381:      0 on 17/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:18:59:215:      0 on 18/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:21:45:361:      0 on 19/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:16: 8:316:      0 on 20/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:20: 3:595:      0 on 21/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:10:48:366:      0 on 23/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:19:22:722:      0 on 24/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:11:50:549:      0 on 25/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 9:28:437:      0 on 26/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:12:26:912:      0 on 27/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:19:44:415:      0 on 28/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:13:26:773:      0 on 30/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:19:10:339:      0 on 31/8/2021  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:17:56:153:      0 on 1/9/2021  Broadcast Count: 0 Bcast Missing Count : 0 

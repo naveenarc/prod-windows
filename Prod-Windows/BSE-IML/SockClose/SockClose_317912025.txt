@@ -1,0 +1,22 @@
+Time:  0: 5:47:449:      0 on 2/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 9: 3:372:      0 on 3/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:52:36:515:      0 on 4/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:52:25:440:      0 on 7/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:18:17:569:      0 on 8/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:41: 0:929:      0 on 9/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  2:50:15:126:      0 on 10/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:44:43:466:      0 on 11/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 9:21:747:      0 on 14/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 9:56:869:      0 on 16/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 3:41:179:      0 on 17/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:12:11:171:      0 on 18/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:22:47:854:      0 on 21/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 9:41:533:      0 on 22/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:20:49:525:      0 on 23/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:27:39:819:      0 on 24/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1: 9:34:873:      0 on 25/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 7:10: 59:      0 on 28/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:14:32:285:      0 on 29/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:21:47:206:      0 on 30/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:21:14:440:      0 on 31/1/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:11:24:616:      0 on 2/2/2025  Broadcast Count: 0 Bcast Missing Count : 0 

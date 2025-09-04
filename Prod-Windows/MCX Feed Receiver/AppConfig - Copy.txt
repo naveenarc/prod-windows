@@ -1,0 +1,7 @@
+windowsIp 235.255.255.255
+windowsPort 19096
+interfaceIP 10.195.46.83
+linuxIp 239.255.255.202
+linuxPort 36000
+XceedLicenceKey ZIP65-C17DB-K4KBY-72NA
+enableLogs TRUE

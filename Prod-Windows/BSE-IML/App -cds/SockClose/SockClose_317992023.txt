@@ -1,0 +1,21 @@
+Time:  1:22: 4:124:      0 on 2/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:22:15:624:      0 on 4/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:24:34:205:      0 on 5/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:28: 75:      0 on 6/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:25:17:298:      0 on 7/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:26:25:800:      0 on 12/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:22:46:417:      0 on 13/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:25: 5:506:      0 on 15/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:25:33:150:      0 on 16/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:18:217:      0 on 18/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:45: 7:371:      0 on 19/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:49:578:      0 on 20/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:42:797:      0 on 22/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:55:26:790:      0 on 23/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:21:45:514:      0 on 25/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:29: 1:558:      0 on 26/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:24:14:964:      0 on 27/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:26:13:379:      0 on 28/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:31: 94:      0 on 29/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:11: 7: 27:      0 on 30/9/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:26: 9:313:      0 on 3/10/2023  Broadcast Count: 0 Bcast Missing Count : 0 

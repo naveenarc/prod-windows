@@ -1,0 +1,6336 @@
+#1091 2
+#U
+L 7 B 91 5 L msgtyp
+W 8 G 93 2 W noofrecs_l
+V 25 L 95 23 V scripcode_l
+N 47 G 121 48 N quoteid_l
+P 91 F 103 86 P bidrate_l
+U 132 K 97 130 U bidrepqty_l
+Z 177 P 147 179 Z bidpendqty_l
+U 232 K 101 232 U bidavaqty_l
+Z 295 P 111 295 Z bidltid_l
+U 368 K 121 366 U offerrate_l
+P 457 F 107 447 P offerrepqty_l
+U 546 K 205 544 U offerpendqty_l
+P 643 F 215 641 P offeravaqty_l
+U 745 K 209 746 U offerltid_l
+P 849 F 195 856 P quotetag_l
+L 966 K 117 963 L dttime
+N 1054 M 124 1043 N dttime
+P 1133 O 127 1133 P dttime
+R 1220 Q 138 1214 R dttime
+T 1315 S 145 1303 T dttime
+L 1396 K 152 1400 L dttime
+G 1484 C 147 1482 G filler
+G 1609 F 295 1607 G buyclient_ca
+J 1938 I 313 1932 J sellclient_ca
+V 2335 L 331 2325 V buycustcode_l
+Q 2509 G 333 2522 Q sellcustcode_l
+] 2731 L 335 2718 ] buycaclass_s
+` 2884 O 291 2888 ` sellcaclass_s
+Y 3045 R 287 3051 Y LocId_ll
+##
+#1092 2
+#U
+L 6 B 92 5 L msgtyp
+[ 6 K 94 1 [ noofrecs_l
+T 22 J 96 21 T scripcode_l
+P 48 I 122 45 P orderid_l
+P 86 F 104 87 P rate_l
+Y 126 O 98 125 Y originalqty_l
+X 178 N 148 173 X pendqty_l
+W 233 M 102 233 W retention_l
+V 296 L 112 296 V ordertag_l
+U 369 K 122 367 U ltid_l
+K 443 J 108 443 K type_c
+D 496 C 203 497 D buyorsell_c
+G 555 F 194 552 G dttime
+J 624 I 189 613 J dttime
+M 679 L 192 684 M dttime
+P 740 O 199 741 P dttime
+I 815 H 174 804 I dttime
+L 877 K 177 881 L dttime
+O 946 N 180 942 O clientid_ca
+] 1222 S 142 1233 ] custcode_l
+Y 1374 H 152 1363 Y caclass_s
+G 1485 C 148 1483 G filler
+R 1602 H 296 1600 R mINqTY
+N 1775 G 290 1769 N LocId
+U 2026 N 288 2042 U ActivityTime
+R 2306 K 294 2293 R filler3
+R 2606 H 340 2617 R filler4
+[ 2833 Q 294 2813 [ filler5
+Q 3022 P 288 3028 Q Complianceid
+##
+#1094 2
+#U
+L 6 B 94 5 L msgtyp
+Y 8 I 96 1 Y noofrecs_l
+P 24 F 98 23 P scripcode_l
+T 50 M 124 47 T orderid_l
+P 88 F 106 89 P rate_l
+W 128 M 100 127 W originalqty_l
+T 180 J 150 175 T pendqty_l
+[ 235 Q 104 235 [ retention_l
+X 298 N 114 298 X ordertag_l
+U 371 K 124 369 U ltid_l
+I 445 H 110 445 I type_c
+D 498 C 205 499 D buyorsell_c
+I 557 H 196 554 I dttime
+N 626 M 191 615 N dttime
+I 681 H 194 686 I dttime
+N 742 M 201 743 N dttime
+I 817 H 176 806 I dttime
+N 879 M 179 883 N dttime
+S 948 R 182 944 S clientid_ca
+[ 1224 Q 144 1235 [ custcode_l
+U 1376 D 154 1365 U caclass_s
+G 1487 C 150 1485 G filler
+V 1604 L 298 1602 V mINqTY
+P 1777 I 292 1771 P LocId
+##
+#1085 2
+#U
+L 7 B 85 5 L msgtyp
+S 8 C 87 2 S noofrecs
+N 23 D 89 23 N scripcode
+O 34 E 115 34 O tradeid
+P 75 F 93 69 P rate_l
+Q 98 G 95 102 Q qty
+R 155 H 145 149 R oppmemberid
+S 199 I 139 198 S opptraderid
+K 264 J 101 261 K datetime
+Q 305 P 108 304 Q datetime
+C 348 B 115 347 C datetime
+I 392 H 182 392 I datetime
+E 442 D 193 438 E datetime
+K 487 J 192 490 K datetime
+G 551 F 199 542 G clientid
+H 767 G 189 763 H transactiontype
+N 824 M 168 830 N buyorsell
+J 868 I 167 870 J OrderTimeStamp
+Q 1311 J 121 1307 Q transactionid
+U 1540 K 119 1530 U transactiontag_l
+L 1693 B 129 1699 L custcode
+T 1852 C 123 1858 T caclass
+U 1985 D 307 1987 U ParID
+L 2136 E 299 2130 V ApplSeqNum
+M 2429 F 329 2419 M ActivityTime
+N 2699 G 335 2712 N filler3
+R 3043 H 317 3026 R filler4
+S 3258 I 303 3266 S filler5
+K 3463 J 297 3469 K Complianceid
+##
+#1095 2
+#U
+L 7 B 95 5 L msgtyp
+S 6 C 97 2 S noofrecs
+N 25 D 99 21 N scripcode
+O 34 E 125 36 O tradeid
+P 73 F 103 69 P rate_l
+Q 101 G 105 100 Q qty
+R 157 H 155 152 R oppmemberid
+S 200 I 149 200 T opptraderid
+K 264 J 111 262 K datetime
+Q 304 P 118 304 Q datetime
+C 346 B 125 346 C datetime
+I 389 H 192 390 I datetime
+E 438 D 203 435 E datetime
+K 482 J 202 486 K datetime
+G 545 F 209 537 G clientid
+H 760 G 199 757 H transactiontype
+N 834 M 178 823 N buyorsell
+J 878 I 177 880 J OrderTimeStamp
+Q 1321 J 131 1317 Q transactionid
+U 1529 K 129 1540 U transactiontag_l
+L 1703 B 139 1688 L custcode
+T 1862 C 133 1868 T caclass
+U 1995 D 317 1997 U Filler2
+L 2146 E 309 2140 L ActivityTime
+M 2413 F 339 2429 M filler3
+Q 2713 G 345 2700 Q filler4
+R 2921 H 331 2932 R filler5
+J 3140 I 309 3120 J Complianceid
+##
+#1096 2
+#U
+L 6 B 96 5 L msgtyp
+W 7 G 98 1 W noofrecs
+V 22 L 100 22 V Member
+Q 35 G 126 33 Q Trader
+V 74 L 104 70 V scripcode
+Q 102 G 106 101 Q tradeid
+V 150 L 156 153 V rate_l
+[ 201 Q 150 193 [ qty
+V 268 L 112 268 V oppmemberid
+[ 329 Q 114 327 [ opptraderid
+C 407 B 116 407 C datetime
+J 456 I 203 457 J datetime
+G 511 F 194 508 G datetime
+N 561 M 197 565 N datetime
+K 627 J 216 617 K datetime
+H 684 G 215 685 H datetime
+O 766 N 174 757 O clientid
+R 1002 Q 188 1002 R transactiontype
+O 1081 N 183 1075 O buyorsell
+L 1126 K 174 1137 L OrderTimeStamp
+I 1628 B 136 1613 I transactionid
+U 1869 K 134 1871 U transactiontag_l
+P 2046 F 312 2044 P custcode
+\ 2229 K 330 2227 \ caclass
+_ 2356 N 338 2376 _ filler
+##
+#1097 2
+#U
+L 7 B 97 5 L msgtyp
+[ 8 K 99 2 [ noofrecs_l
+T 23 J 101 23 T scripcode_l
+P 48 I 127 46 P slorderid_l
+P 91 F 109 87 P trgrate_l
+Y 131 O 103 130 Y lmtrate_l
+X 175 N 153 178 X qty_l
+W 238 M 107 230 W avaqty_l
+V 301 L 117 301 V retention_l
+U 374 K 127 372 U ordertag_l
+K 448 J 113 448 K type_c
+I 501 H 208 502 I buyorsell_c
+G 560 F 199 557 G dttime
+O 614 N 194 618 O dttime
+M 684 L 197 674 M dttime
+K 745 J 204 746 K dttime
+I 820 H 179 809 I dttime
+Q 882 P 182 886 Q dttime
+O 951 N 185 947 O clientid_ca
+] 1227 S 147 1238 ] custcode_l
+Y 1379 H 157 1368 Y caclass_s
+G 1490 C 153 1488 G filler
+O 1611 H 301 1609 O LocId
+T 1948 M 319 1942 T ActivityTime
+Q 2223 J 301 2239 Q filler3
+Q 2515 G 339 2502 Q filler4
+Z 2715 P 341 2726 Z filler5
+P 2958 O 303 2938 P Complianceid
+##
+#1132 2
+#U
+L 6 B 32 5 L msgtyp
+\ 5 K 34 7 \ replycode
+J 12 F 42 16 J filler
+U 32 K 58 29 U currsess
+K 30 J 52 27 K replymsg
+##
+#1170 2
+#U
+L 6 B 70 5 L msgtyp
+S 6 C 72 1 S noofrecs_l
+N 24 D 74 21 N scripcode_l
+L 46 E 100 47 L orderid_l
+P 86 F 82 85 P rate_l
+Q 127 G 76 125 Q originalqty_l
+R 176 H 126 174 R pendqty_l
+S 230 I 80 231 S retention_l
+T 294 J 90 293 T ordertag_l
+U 370 K 100 365 U ltid_l
+C 449 B 86 444 C type_c
+D 496 C 181 503 D buyorsell_c
+E 563 D 172 552 E dttime
+F 612 E 167 621 F dttime
+G 677 F 170 672 G dttime
+H 750 G 177 739 H dttime
+I 803 H 152 814 I dttime
+J 879 I 155 869 J dttime
+K 944 J 158 944 K clientid_ca
+U 1237 K 120 1231 U custcode_l
+S 1364 B 130 1378 S caclass_s
+G 1494 C 126 1473 G filler
+N 1608 D 274 1609 N mINqTY
+L 1778 E 268 1775 L LocId
+M 2026 F 266 2045 M ActivityTime
+N 2303 G 272 2293 N filler3
+R 2628 H 318 2614 R filler4
+S 2824 I 272 2835 S filler5
+K 3010 J 266 3019 K Complianceid
+##
+#1171 2
+#U
+L 7 B 71 5 L msgtyp
+W 7 G 73 2 W noofrecs_l
+V 25 L 75 22 V scripcode_l
+N 47 G 101 48 N quoteid_l
+P 87 F 83 86 P bidrate_l
+U 128 K 77 126 U bidrepqty_l
+Z 177 P 127 175 Z bidpendqty_l
+U 231 K 81 232 U bidavaqty_l
+Z 295 P 91 294 Z bidltid_l
+U 371 K 101 366 U offerrate_l
+P 453 F 87 450 P offerrepqty_l
+U 535 K 185 540 U offerpendqty_l
+P 639 F 195 630 P offeravaqty_l
+U 735 K 189 742 U offerltid_l
+P 849 F 175 846 P quotetag_l
+L 978 K 97 963 L dttime
+N 1044 M 104 1055 N dttime
+P 1137 O 107 1123 P dttime
+R 1220 Q 118 1218 R dttime
+T 1311 S 125 1303 T dttime
+L 1388 K 132 1396 L dttime
+G 1495 C 127 1474 G filler
+G 1617 F 275 1618 G buyclient_ca
+J 1943 I 293 1940 J sellclient_ca
+V 2311 L 311 2330 V buycustcode_l
+Q 2508 G 313 2498 Q sellcustcode_l
+] 2727 L 315 2717 ] buycaclass_s
+` 2877 O 271 2884 ` sellcaclass_s
+Y 3035 R 267 3044 Y LocId_ll
+##
+#1172 2
+#U
+L 6 B 72 5 L msgtyp
+[ 8 K 74 1 [ noofrecs_l
+T 22 J 76 23 T scripcode_l
+P 48 I 102 45 P orderid_l
+P 88 F 84 87 P rate_l
+Y 129 O 78 127 Y originalqty_l
+X 178 N 128 176 X pendqty_l
+W 232 M 82 233 W retention_l
+V 296 L 92 295 V ordertag_l
+U 372 K 102 367 U ltid_l
+K 451 J 88 446 K type_c
+D 498 C 183 505 D buyorsell_c
+G 565 F 174 554 G dttime
+J 614 I 169 623 J dttime
+M 679 L 172 674 M dttime
+P 752 O 179 741 P dttime
+I 805 H 154 816 I dttime
+L 881 K 157 871 L dttime
+O 946 N 160 946 O clientid_ca
+] 1239 S 122 1233 ] custcode_l
+Y 1366 H 132 1380 Y caclass_s
+G 1496 C 128 1475 G filler
+R 1610 H 276 1611 R mINqTY
+N 1780 G 270 1777 N LocId
+##
+#1173 2
+#U
+L 7 B 73 5 L msgtyp
+U 6 E 75 2 U noofrecs_l
+R 23 H 77 21 R scripcode_l
+R 49 K 103 46 R slorderid_l
+P 89 F 85 88 P trgrate_l
+S 130 I 79 128 S lmtrate_l
+V 179 L 129 177 V qty_l
+Y 233 O 83 234 Y avaqty_l
+\ 297 R 93 296 \ retention_l
+U 373 K 103 368 U ordertag_l
+E 452 D 89 447 E type_c
+I 499 H 184 506 I buyorsell_c
+M 566 L 175 555 M dttime
+G 615 F 170 624 G dttime
+K 680 J 173 675 K dttime
+O 736 N 180 742 O dttime
+I 806 H 155 800 I dttime
+M 882 L 158 872 M dttime
+Q 947 P 161 947 Q clientid_ca
+W 1240 M 123 1234 W custcode_l
+W 1367 F 133 1381 W caclass_s
+G 1474 C 129 1476 G filler
+Q 1615 J 277 1593 Q LocId
+L 1873 E 291 1870 L ActivityTime
+Q 2125 J 273 2144 Q filler3
+Y 2418 O 319 2408 Y filler4
+R 2631 H 321 2617 R filler5
+L 2807 K 275 2818 L Complianceid
+##
+#10004 2
+#U
+L 6 B 4 5 L msgtyp
+Y 9 I 6 1 Y noofrecs
+P 22 F 8 23 P msgtag
+W 38 M 34 33 W scripcode_l
+##
+#10005 2
+#U
+L 7 B 5 5 L msgtyp
+S 5 C 7 2 S noofrecs
+N 23 D 9 21 N msgtag
+V 36 E 35 40 V auctionno
+J 59 F 27 59 J filler
+Q 88 G 19 88 Q scripcode_l
+R 131 H 53 127 R rate
+S 180 I 55 178 S offqty
+T 235 J 49 235 T hightestoffrate
+U 300 K 27 298 U selqty
+L 375 B 29 371 L standardrate
+M 454 C 111 454 M closeoutrate
+E 551 D 105 549 E clientid_ca
+F 727 E 123 733 F scripname
+L 976 K 22 964 L delytype
+##
+#10006 2
+#U
+L 6 B 6 5 L msgtyp
+W 6 G 8 1 W noofrecs_l
+V 24 L 10 22 V tag
+X 37 G 36 41 X auctionno
+N 60 J 28 60 N filler
+N 84 M 20 86 N type_c
+M 127 L 61 129 M scripname
+U 237 K 16 235 U bdcno_l
+Z 300 P 26 300 Z scripcode_l
+U 373 K 36 371 U qty_l
+P 456 F 22 452 P auctionrate_l
+U 543 K 120 543 U auctioncommvalue_l
+P 640 F 130 638 P debit_l
+U 735 K 124 743 U standardrate
+P 852 F 110 846 P closeoutrate
+\ 970 K 32 969 \ debitpaise_s
+_ 1072 N 40 1069 _ creditpaise_s
+[ 1166 Q 40 1169 [ credit_l
+V 1308 L 42 1313 V bankcode_l
+R 1428 Q 68 1423 R bankname_ca
+##
+#10007 2
+#U
+L 7 B 7 5 L msgtyp
+[ 7 K 9 2 [ noofrecs_l
+T 25 J 11 23 T tag
+Z 38 I 37 42 Z auctionno
+R 61 N 29 61 R filler
+S 90 I 21 90 S scripcode_l
+R 133 H 55 129 R oppmemid_l
+R 139 Q 57 135 R oppmemname
+P 526 O 120 524 P scripname
+U 714 Q 127 708 U filler
+S 811 B 115 811 S subid_s
+K 916 G 23 912 K filler
+V 1025 L 35 1023 V qty_l
+U 1152 K 29 1160 U deliverorderid_l
+T 1301 J 15 1295 T bdcno_l
+S 1457 I 65 1452 S standardrate
+I 1631 H 11 1624 I clientid_ca
+N 1920 M 29 1921 N flag_c
+L 2046 K 36 2045 L delvtype_ca
+W 2213 M 13 2208 W bankcode_l
+C 2401 B 7 2392 C bankname_ca
+##
+#10008 2
+#U
+L 6 B 8 5 L msgtyp
+U 7 E 10 1 U noofrecs_l
+R 22 H 12 21 R tag
+U 37 K 38 33 U scripcode
+X 70 N 16 72 X offerid_l
+Q 103 G 18 97 Q rate_l
+T 150 J 68 154 T qty_l
+W 194 M 62 193 W offertag_l
+Q 267 P 24 256 Q datetime
+P 307 O 31 307 P datetime
+E 343 D 38 349 E datetime
+D 397 C 105 387 D datetime
+M 447 L 116 443 M datetime
+L 485 K 115 495 L datetime
+K 540 J 122 538 K delvtype_ca
+H 610 G 122 605 H clientid_ca
+##
+#10009 2
+#U
+L 7 B 9 5 L msgtyp
+Y 6 I 11 2 Y noofrecs_l
+P 23 F 13 22 P tag
+^ 40 M 39 40 ^ auctionno
+P 57 L 31 63 P filler
+U 92 K 23 86 U scripcode_l
+R 127 H 57 131 R bdcno_l
+Y 175 O 59 174 Y qtyauctioned_l
+V 239 L 53 230 V qtyclosedout_l
+] 304 S 31 302 ] aucrate_l
+P 367 F 33 375 P closeoutrate
+D 451 C 115 437 D scripname
+O 650 K 134 650 O filler
+##
+#10010 2
+#U
+L 6 B 10 5 L msgtyp
+S 7 C 12 1 S noofrecs_l
+N 24 D 14 23 N tag
+V 36 E 40 41 V auctionno
+J 58 F 32 59 J filler
+H 83 G 24 82 H buysellflag_c
+I 109 H 63 100 I entltype_ca
+S 140 I 72 139 S scripcode_l
+T 198 J 50 199 T oppmemberid_l
+L 215 K 52 212 L username_ca
+C 699 B 131 702 C scripname
+G 906 C 26 903 G filler
+U 1008 D 38 1011 U reason_s
+I 1127 E 34 1117 I filler
+P 1248 F 22 1242 P bdcnumber_l
+Q 1392 G 16 1387 Q closingrate_l
+R 1544 H 10 1555 R entlrate_l
+##
+#10011 2
+#U
+L 7 B 11 5 L msgtype
+W 2 G 13 2 W noofrecs
+V 25 L 15 21 V msgtag
+X 37 G 41 42 X aucno
+[ 59 J 33 60 [ settno
+N 95 M 25 96 N noticeno
+Z 177 P 67 174 Z scripcode
+U 233 K 21 232 U cutoffrate
+Z 295 P 31 296 Z hawalarate
+U 367 K 41 366 U closingrate
+P 449 F 27 446 P closeoutrate
+U 535 K 125 536 U FloorPrice
+P 631 F 135 630 P aucqty
+U 740 K 129 734 U mktlot
+W 851 F 115 849 W tick
+J 951 I 111 954 J scripid
+M 1202 L 53 1211 M scripname
+Q 1497 P 60 1484 Q groupname
+##
+#10012 2
+#U
+L 6 B 12 5 L msgtyp
+U 3 K 14 1 U memberid_l;
+T 22 J 16 22 T traderid_l;
+S 36 I 42 33 S termid_l;
+R 74 H 20 71 R noofrecs_l
+Q 100 G 22 101 Q tag
+##
+#10500 2
+#U
+L 6 B 0 5 L msgtyp
+M 2 C 2 1 M memberid_l;
+N 22 D 4 21 N traderid_l;
+O 34 E 30 33 O termid_l;
+P 70 F 8 69 P noofrecs_l
+Q 98 G 10 97 Q tag
+##
+#10501 2
+#U
+L 7 B 1 5 L msgtyp
+Q 3 G 3 2 Q memberid_l;
+V 23 L 5 22 V traderid_l;
+Q 35 G 31 34 Q traderid_l;
+V 71 L 9 70 V noofrecs_l
+Q 99 G 11 98 Q tag
+##
+#10901 2
+#U
+L 7 B 1 5 L msgtyp
+X 6 G 3 8 X cursession_s
+[ 13 J 11 17 N filler
+##
+#20010 2
+#U
+L 6 B 10 5 L msgtyp
+M 2 C 12 1 M scripcode_l
+E 21 D 14 16 E type
+F 30 E 37 33 F filler
+V 51 F 30 53 V noofrecs
+Q 90 G 24 85 Q msgtag
+O 116 H 58 117 O orderid
+S 197 I 64 195 S qty
+T 262 J 26 264 T rate
+##
+#20500 2
+#U
+L 6 B 0 5 L msgtyp
+M 3 C 2 1 M noofrecs_l
+N 22 D 4 22 N tag
+##
+#21501 2
+#U
+L 7 B 1 5 L msgtype_l
+W 7 G 3 2 W noofrecs
+V 23 L 5 21 V msgtag
+Q 35 G 31 34 Q scripcode
+V 73 L 9 70 V id6a7a_l
+Q 102 G 11 100 Q bankormembercode_l
+V 155 L 61 153 V qty_l
+X 206 Q 55 210 X Value_l
+Z 295 P 21 293 Z tradeid_l
+L 360 K 31 355 L contdate_ca
+D 522 C 16 517 D buyorsell_c
+F 574 E 119 570 F clientid_ca
+I 782 H 9 780 I Filler
+K 852 J 16 858 K confflag_c
+M 940 L 23 930 M dayflag_c
+O 1019 N 26 1020 O delvmethod_c
+Q 1100 P 37 1101 Q transactioncode_c
+S 1166 R 36 1164 S comment_ca
+K 1613 J 55 1627 K contractno_ca
+R 2215 Q 7 2199 R settdate_ca
+J 2548 I 8 2560 J settgroup_ca
+D 2754 C 253 2735 D scripgroup_ca
+H 2950 G 2 2945 H fill
+Z 3087 I 13 3102 Z settno_s
+M 3304 L 25 3277 M isincode_ca
+Q 3735 P 4 3752 Q fill
+R 3923 H 11 3906 R physicalqty_l
+W 4176 M 57 4180 W dmatnsdlqty_l
+\ 4451 R 55 4441 \ dmatcdsqty_l
+^ 4720 M 13 4718 ^ Typeofdeal_s
+W 4949 F 17 4941 W filler_s
+M 5162 I 29 5180 M Trdfiller_l
+##
+#21502 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#21503 2
+#U
+L 7 B 3 5 L msgtype_l
+U 9 E 5 2 U noofrecs
+R 25 H 7 23 R msgtag
+U 37 K 33 36 U scripcode
+X 75 N 11 72 X id6a7a_l
+Q 104 G 13 102 Q bankormembercode_l
+T 157 J 63 155 T qty_l
+T 208 M 57 212 T Value_l
+\ 297 R 23 295 \ tradeid_l
+L 362 K 33 357 L contdate_ca
+F 524 E 18 519 F buyorsell_c
+J 563 I 121 572 J clientid_ca
+G 784 F 11 769 G Filler_c
+K 854 J 18 860 K confflag_c
+O 942 N 25 932 O dayflag_c
+I 1021 H 28 1022 I delvmethod_c
+M 1102 L 39 1103 M transactioncode_c
+Q 1168 P 38 1166 Q comment_ca
+K 1615 J 57 1629 K contractno_ca
+T 2217 S 9 2201 T settdate_ca
+D 2550 C 10 2562 D settgroup_ca
+D 2756 C 255 2737 D scripgroup_ca
+N 2952 M 4 2947 N fill
+X 3089 G 15 3104 X settno_s
+O 3280 N 27 3279 O isincode_ca
+O 3737 N 6 3728 O fill
+R 3925 H 13 3908 R physicalqty_l
+U 4178 K 59 4182 U dmatnsdlqty_l
+X 4453 N 57 4443 X dmatcdsqty_l
+b 4722 Q 15 4720 b Typeofdeal_s
+U 4951 D 19 4943 U filler_s
+##
+#24001 2
+#U
+L 7 B 1 5 L msgtyp
+Q 3 G 3 2 Q termid_l
+M 20 L 5 17 M date
+O 29 N 28 30 O date
+G 44 F 19 41 G date
+I 61 H 22 58 I date
+K 76 J 41 77 K date
+M 99 L 40 94 M date
+R 113 N 63 122 R filler
+R 204 Q 39 194 R message_ca
+##
+#24002 2
+#U
+L 6 B 2 5 L msgtyp
+U 4 K 4 1 U termid_l
+K 21 J 6 18 K date
+N 30 M 29 31 N date
+G 45 F 20 42 G date
+J 62 I 23 59 J date
+M 77 L 42 78 M date
+P 100 O 41 95 P date
+V 114 R 64 123 V filler
+N 194 M 40 195 N message_ca
+##
+#24003 2
+#U
+L 7 B 3 5 L msgtyp
+O 2 E 5 2 O termid_l
+I 22 H 7 16 I date
+M 31 L 30 32 M date
+G 46 F 21 43 G date
+K 56 J 24 60 K date
+O 78 N 43 72 O date
+S 92 R 42 96 S date
+P 115 L 65 115 P filler
+T 195 S 41 196 T message_ca
+##
+#1520 2
+#U
+L 6 B 20 5 L msgtyp
+M 4 C 22 1 M noofrecs
+N 22 D 24 23 N tag
+##
+#1088 2
+#U
+L 6 B 88 5 L msgtyp
+O 4 E 90 1 O noofrecs
+R 22 H 92 23 R tag
+##
+#1521 2
+#U
+L 7 B 21 5 L msgtyp
+W 6 G 23 2 W noofrecs
+V 23 L 25 21 V scripcode
+Q 35 G 51 34 Q tradeid
+V 73 L 29 70 V rate_l
+Q 100 G 31 100 Q qty
+V 151 L 81 151 V oppmemberid
+[ 194 Q 75 194 \ opptraderid
+M 260 L 37 256 M datetime
+O 301 N 44 300 O datetime
+G 352 F 51 343 G datetime
+I 386 H 118 396 I datetime
+K 444 J 129 432 K datetime
+M 488 L 128 492 M datetime
+O 539 N 135 543 O clientid
+H 761 G 125 751 H transactiontype
+J 828 I 104 824 J buyorsell
+L 867 K 103 874 L OrderTimeStamp
+S 1307 L 57 1306 S transactionid
+U 1535 K 55 1526 U transactiontag_l
+P 1689 F 65 1694 P custcode
+\ 1851 K 59 1854 \ caclass
+U 1989 D 243 1986 U filler
+N 2147 G 235 2134 N ActivityTime
+M 2423 F 265 2430 M filler3
+Y 2707 O 271 2710 Y filler4
+T 2927 J 257 2926 T filler5
+P 3131 O 235 3126 P Complianceid
+##
+#2521 2
+#U
+L 7 B 21 5 L msgtyp
+W 7 G 23 2 W noofrecs
+V 23 L 25 22 V scripcode
+Q 35 G 51 34 Q tradeid
+V 71 L 29 70 V rate_l
+Q 99 G 31 98 Q qty
+V 151 L 81 150 V oppmemberid
+[ 195 Q 75 194 \ opptraderid
+M 260 L 37 257 M datetime
+O 300 N 44 300 O datetime
+G 344 F 51 342 G datetime
+I 398 H 118 388 I datetime
+K 436 J 129 444 K datetime
+M 483 L 128 484 M datetime
+O 547 N 135 538 O clientid
+H 758 G 125 759 H transactiontype
+J 820 I 104 821 J buyorsell
+L 879 K 103 866 L OrderTimeStamp
+S 1307 L 57 1318 S transactionid
+U 1527 K 55 1526 U transactiontag_l
+P 1699 F 65 1686 P custcode
+\ 1862 K 59 1864 \ caclass
+H 1981 D 243 1997 H filler
+##
+#3521 2
+#U
+L 7 B 21 5 L msgtyp
+W 8 G 23 2 W noofrecs
+V 23 L 25 23 V scripcode
+Q 35 G 51 34 Q tradeid
+V 75 L 29 70 V rate_l
+Q 98 G 31 102 Q qty
+V 151 L 81 149 V oppmemberid
+[ 196 Q 75 194 [ opptraderid
+M 260 L 37 258 M datetime
+O 299 N 44 300 O datetime
+G 348 F 51 341 G datetime
+I 397 H 118 392 I datetime
+K 442 J 129 443 K datetime
+M 493 L 128 490 M datetime
+O 539 N 135 548 O clientid
+H 755 G 125 751 H transactiontype
+J 830 I 104 818 J buyorsell
+L 872 K 103 876 L OrderTimeStamp
+S 1307 L 57 1311 S transactionid
+U 1540 K 55 1526 U transactiontag_l
+P 1687 F 65 1699 P custcode
+\ 1850 K 59 1852 \ caclass
+U 1997 D 243 1985 U ParID
+N 2147 G 235 2142 N ApplSeqNum
+M 2421 F 265 2430 M ActivityTime
+V 2705 O 271 2704 V filler3
+X 3043 N 253 3032 X filler4
+S 3258 I 239 3266 S filler5
+O 3469 N 233 3469 O Complianceid
+##
+#1522 2
+#U
+L 6 B 22 5 L msgtyp
+U 3 K 24 1 U scripcode
+K 21 J 26 17 K date
+N 30 M 49 31 N date
+G 47 F 40 42 G date
+J 59 I 43 61 J date
+M 77 L 62 75 M date
+P 93 O 61 95 P date
+S 36 R 84 34 S reason
+##
+#24004 2
+#U
+L 6 B 4 5 L msgtype
+S 3 I 6 1 S Termid
+G 19 F 8 17 G date
+L 32 K 31 29 L date
+G 47 F 22 44 G date
+L 57 K 25 61 L date
+Q 79 P 44 73 Q date
+L 93 K 43 97 L date
+Q 116 P 66 116 Q filler
+P 196 O 42 197 P message
+##
+#1526 2
+#U
+L 6 B 26 5 L msgtyp
+Q 4 G 28 1 Q scripcode
+##
+#1530 2
+#U
+L 6 B 30 5 L msgtyp
+M 2 C 32 1 M scripcode
+K 28 D 34 25 K orderid
+O 54 E 32 55 O ordertag
+P 86 F 42 85 P cnvtrate
+##
+#1531 2
+#U
+L 7 B 31 5 L msgtyp
+Q 3 G 33 2 Q scripcode
+S 29 L 35 26 S orderid
+U 55 K 33 56 U killedqty
+P 87 F 43 86 P ltid
+U 131 K 37 126 U killedqty
+##
+#1853 2
+#U
+L 7 B 53 5 L msgtyp
+u 9 E 55 8 u noofrecords
+P 13 L 63 17 P dummy
+S 33 I 79 30 S scripcode
+S 63 L 73 60 S orderid
+Q 103 G 63 102 Q pendqty
+T 155 J 113 154 T replinishqty
+W 202 M 107 198 W ltid
+Z 265 P 69 269 Z ordertag
+] 327 S 71 324 ] custcode
+S 405 B 73 408 S caclass
+M 473 I 157 466 M filler
+##
+#1856 2
+#U
+L 6 B 56 5 L msgtyp
+w 9 G 58 7 w noofrecords
+N 12 J 66 17 N dummy
+W 31 M 82 29 W scripcode
+O 60 H 76 58 O orderid
+Q 99 G 66 99 Q pendqty
+V 150 L 116 150 V replinishqty
+[ 196 Q 110 193 [ ltid
+V 268 L 72 263 V ordertag
+[ 330 Q 74 327 [ custcode
+S 408 B 76 411 S caclass
+I 476 E 160 469 I filler
+##
+#1902 2
+#U
+L 6 B 2 5 L msgtyp
+\ 4 K 4 7 \ sequenceno
+W 14 F 12 15 W filler
+\ 26 K 28 29 \ newscategory
+W 40 F 20 45 W filler
+U 63 K 20 57 U newsid
+K 80 J 54 78 K newshl
+##
+#1903 2
+#U
+L 7 B 3 5 L msgtyp
+V 5 E 5 8 V sequenceno
+| 17 L 13 16 | noofrec
+S 33 I 29 32 S scripcode
+V 55 L 23 56 V price
+##
+#1904 2
+#U
+L 6 B 4 5 L msgtyp
+Z 6 I 6 7 Z sequenceno
+x 14 H 14 17 x noofrec
+Q 34 G 30 29 Q scripcode
+X 56 N 24 57 X price
+##
+#1905 2
+#U
+L 7 B 5 5 L msgtyp
+T 4 C 7 8 T cursession_s
+##
+#1901 2
+#U
+L 7 B 1 5 L msgtyp
+X 6 G 3 8 X sequenceno
+z 15 J 11 17 z noofrecs
+W 31 M 27 30 W scripcode_l
+W 71 M 10 66 W buyrate_l
+X 87 N 16 72 s buyqty_l
+O 104 N 53 100 O Trend
+S 115 O 59 119 P Filler
+[ 143 Q 34 -135 P sellrate_l
+V 196 L 36 -191 Q sellqty_l
+S 173 I 46 -162 H ltrate_l
+O 133 E 79 134 O cumtradevol_l
+##
+#1906 2
+#U
+L 6 B 6 5 L msgtyp
+X 5 G 8 7 X sequenceno
+[ 14 J 16 16 [ tradingsession
+} 28 M 32 29 } noofrecs
+W 44 F 24 44 W filler
+S 60 I 24 61 S scripcode
+X 224 N 6 243 m openrate
+Y 257 O 20 -252 N closerate
+Z 300 P 26 -283 O highrate
+[ 325 Q 24 -320 P lowrate
+R 176 H 50 168 R nooftrades
+M 226 C 92 227 M tradedvolume
+R 296 H 86 301 R tradedvalue
+Q 423 G 116 423 Q ltradeqty
+V 512 L 118 510 V ltraderate
+S 488 I 128 -479 H totbuyqty_l
+T 534 J 70 -511 I totsellqty_l
+R 485 Q 128 492 R unit_c
+O 531 N 119 528 O trend
+L 589 K 114 576 L sixlakflag_c
+I 637 H 109 636 I alnnflag_c
+S 774 I 96 -743 H lowercktlmt
+T 808 J 166 -773 I uppercktlmt
+U 832 K 180 -819 J weightedavg
+V 878 L 186 839 l buyrate1
+W 47 M 157 34 M buyqty1
+R 8 H 162 17 U sellrate1
+Y 46 O 169 30 \ sellqty1
+T 22 J 174 21 J buyrate2
+[ 42 Q 181 47 Q buyqty2
+L 24 B 186 15 O sellrate2
+S 62 I 193 51 V sellqty2
+N 8 D 198 28 D buyrate3
+U 55 K 205 34 K buyqty3
+P 40 F 210 19 S sellrate3
+W 52 M 217 72 Z sellqty3
+R 12 H 222 21 H buyrate4
+Y 69 O 229 43 O buyqty4
+T 32 J 234 36 W sellrate4
+[ 65 Q 241 69 ^ sellqty4
+L 22 B 246 25 B buyrate5
+S 61 I 253 62 I buyqty5
+N 20 D 258 19 Q sellrate5
+U 57 K 265 54 X sellqty5
+##
+#1908 2
+#U
+L 6 B 8 5 L msgtyp
+V 4 E 10 7 V sequenceno
+] 12 L 18 15 ] hour
+Z 27 I 34 27 Z min
+W 40 F 26 46 W sec
+^ 64 M 26 63 ^ millisec
+##
+#1201 2
+#U
+L 7 B 1 5 L msgtyp
+W 8 G 3 2 W noofrecs_l
+V 23 L 5 22 V msgtag
+Q 35 G 31 34 Q scripcode
+V 71 L 9 70 V closerate
+X 104 G 11 104 X clientcode_s1
+N 133 J 51 139 N FILLER
+W 178 M 51 174 W pd_l1
+\ 231 R 45 233 \ sd1
+W 296 M 23 294 W pc1
+R 367 H 25 367 R sc1
+M 451 C 107 446 M vb1
+R 545 H 101 538 R sb1
+^ 625 M 127 638 ^ clientcode_s2
+J 701 F 103 704 J FILLER
+S 789 I 111 778 S pd_l2
+X 915 N 89 912 X sd2
+S 1022 I 91 1030 S pc2
+X 1159 N 45 1161 X sc2
+] 1294 S 55 1290 ] vb2
+N 1459 D 49 1449 N sb2
+Z 1601 I 51 1612 Z clientcode_s3
+P 1717 L 203 1724 P FILLER
+O 1847 E 219 1846 O pd_l3
+T 2027 J 197 2022 T sd3
+Y 2219 O 207 2210 Y pc3
+T 2423 J 193 2410 T sc3
+Y 2610 O 195 2622 Y vb3
+T 2807 J 205 2817 T sb3
+` 3039 O 199 3020 ` clientcode_s4
+L 3197 H 223 3206 L FILLER
+U 3359 K 215 3362 U pd_l4
+P 3601 F 177 3602 P sd4
+U 3837 K 179 3836 U pc4
+P 4099 F 181 4096 P sc4
+U 4355 K 175 4350 U vb4
+Z 4637 P 89 4630 Z sb4
+U 4913 K 91 4904 U cumpc
+Z 5175 P 109 5204 Z cumsc
+U 5470 K 103 5458 U cumpd
+P 5791 F 97 5777 P cumsd
+U 6106 K 99 6090 U cumvb
+P 6403 F 101 6429 P cumsb
+U 6737 K 415 6718 U grosspurch
+P 7051 F 425 7076 P grosssell
+U 7404 K 427 7382 U grossbdpurch
+Z 7735 P 445 7759 Z grossbdsell_l
+U 8107 K 439 8082 U netpos_l
+##
+#1601 2
+#U
+L 7 B 1 5 L msgtyp
+Q 4 G 3 2 Q noofrecs
+V 23 L 5 23 V tag
+##
+#25101 2
+#U
+C 9 B 1 5 L msgtyp
+H 12 G 3 2 Q scripcode
+M 20 L 5 16 M type
+R 31 N 28 32 R filler
+X 54 H 21 54 X noofrecs
+N 94 M 15 88 W msgtag
+I 110 H 49 119 O orderid
+R 204 Q 55 198 [ qty
+M 265 L 17 261 V rate
+##
+#25102 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#2507 2
+#U
+L 7 B 7 5 L msgtype_l
+U 4 K 9 2 U scripcode
+Q 29 J 11 27 Q slid_l
+Q 56 G 9 56 Q rate_l
+P 91 F 19 87 P qty_l
+Y 127 O 13 130 Y availableqty_l
+X 177 N 63 174 X ordertag_l
+N 232 M 17 227 N type_c
+L 274 K 24 269 L buyorsell_c
+T 319 S 27 313 T date
+H 364 G 38 360 H date
+F 410 E 109 407 F date
+N 448 M 116 455 N date
+L 499 K 111 495 L date
+J 560 I 122 548 J date
+H 606 G 121 608 H clientid_ca
+V 843 L 91 845 V custodian_l
+\ 970 K 101 960 \ caclass_s
+a 1051 P 93 1065 a retention_s
+R 1158 K 85 1156 R LocId
+##
+#26001 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 Q noofrecs
+V 23 L 5 21 V tag
+Q 35 G 31 34 Q scripcode
+S 77 L 9 74 S orderid
+U 129 K 7 128 U qty
+Z 175 P 57 176 Z rate
+U 230 K 11 230 U tradeid
+a 289 P 21 291 a year
+T 353 S 17 343 T month
+L 402 K 28 398 L day
+D 444 C 107 449 D convflag
+F 485 E 98 482 F clientid
+I 696 H 124 694 I mode
+K 760 J 99 762 K buyorsell
+P 834 L 110 828 P filler
+##
+#26002 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#50002 2
+#U
+L 6 B 2 5 L msgtype
+U 3 K 4 1 U noofrecs_l
+T 24 J 6 22 T msgtag
+##
+#1114 0
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S noofrecs
+P 24 F 18 22 P msgtag
+##
+#22001 0
+#U
+L 7 B 1 5 L msgtype
+Q 4 G 3 2 Q msgtag
+M 31 L 5 31 M Alias
+O 59 E 7 58 O NXActioId
+T 107 J 1 102 T bXActioId
+Y 138 O 3 142 Y gROSSLIMbuy
+T 199 J 5 197 T gROSSLIMsELL
+Y 255 O 15 250 Y NetValue
+T 327 J 25 330 T defbUY
+Y 395 O 27 394 Y DEFSELL
+T 491 J 13 486 T MAXQty
+O 575 E 119 574 O MAXvALUE
+##
+#22005 0
+#U
+L 7 B 5 5 L msgtype
+M 2 C 7 2 M msgtag
+T 19 D 9 21 T NOoFREC
+O 34 E 35 34 O sCRIPcODE
+P 73 F 13 69 P sCRIPBUYL
+Q 102 G 15 100 Q sCRIPSELL
+##
+#22015 0
+#U
+L 7 B 15 5 L msgtype
+M 3 C 17 2 M NOOFREC
+N 25 D 19 22 N msgtag
+##
+#22016 0
+#U
+L 6 B 16 5 L msgtype
+Q 4 G 18 1 Q msgtag
+\ 18 L 20 23 \ NOoFREC
+H 35 G 46 33 H GrpNAME
+S 76 L 24 74 S BUYVAL
+R 115 K 22 115 R SELLVAL
+##
+#22017 0
+#U
+L 7 B 17 5 L msgtype
+U 2 K 19 2 U msgtag
+T 23 J 21 21 T sCRIPcODE
+S 36 I 47 34 S BUYLIM
+R 73 H 25 71 R SSELLlM
+H 105 G 27 103 H aUD
+##
+#1177 2
+#U
+L 7 B 77 5 L msgtyp
+U 3 K 79 2 U noofrecs
+T 23 J 81 22 T tag
+##
+#1176 2
+#U
+L 6 B 76 5 L msgtype
+Q 2 G 78 1 Q BasketCode
+M 2 L 80 1 M BasketName
+Z 73 I 86 75 Z BASKETLot
+| 106 L 78 108 | nOOFREC
+Y 138 O 78 137 Y sCRIPcODE
+Q 202 J 80 201 Q mAKTlOT
+##
+#1524 2
+#U
+L 6 B 24 5 L msgtype
+S 2 I 26 1 S Termid
+G 19 F 28 16 G dttime
+L 32 K 51 29 L dttime
+G 43 F 42 44 G dttime
+L 61 K 45 57 L dttime
+Q 79 P 64 77 Q dttime
+L 95 K 63 97 L dttime
+Q 116 P 86 118 Q filler
+P 200 O 62 197 P message
+##
+#2202 2
+#U
+L 6 B 2 5 L msgtyp
+{ 7 K 4 7 { noofrecs
+J 14 F 12 15 J FILLER
+U 32 K 28 31 U SCRIPCODE;
+T 54 J 22 55 T OPENRATE;
+S 90 I 16 85 S HIGH;
+R 128 H 50 129 R LOW;
+[ 180 Q 52 175 [ CLOSE;
+Z 232 P 46 235 Z qty_l;
+V 300 O 24 299 V VALUE;
+C 409 B 22 402 C STARTHOUR;
+F 457 E 109 459 F STARTMIN
+I 511 H 100 509 I ENDHOUR
+L 572 K 103 565 L ENDMIN
+##
+#2203 2
+#U
+L 7 B 3 5 L msgtyp
+O 3 E 5 2 O noofrecs
+R 25 H 7 22 R tag
+##
+#2204 2
+#U
+L 6 B 4 5 L msgtyp
+S 4 I 6 1 S ScripCode
+V 18 F 8 23 V NoOfRecs
+W 38 M 34 33 W Qty
+T 72 J 12 73 T Rate
+##
+#2205 2
+#U
+L 7 B 5 5 L msgtyp
+M 2 C 7 2 M noofrecs
+N 23 D 9 21 N tag
+##
+#1190 2
+#U
+L 6 B 90 5 L msgtyp
+S 9 C 92 1 S noofrecs
+N 24 D 94 23 N msgTag
+V 36 E 120 41 V UniqueIdType
+J 58 F 112 59 J filler
+H 94 G 104 95 H SubBrokerId
+I 172 H 146 165 I ClientId
+J 258 I 92 265 J UniqueId
+K 537 J 204 540 K dateofIssue
+L 702 K 213 701 L dateofExpiry
+C 874 B 190 877 C PlaceofIssue
+D 1273 C 138 1279 D Remarks
+E 1683 D 286 1687 E dttime
+F 1839 E 285 1835 F dttime
+G 1997 F 308 1993 G dttime
+H 2146 G 303 2153 H dttime
+I 2309 H 330 2304 I dttime
+J 2478 I 337 2469 J dttime
+N 2638 J 344 2643 N filler
+##
+#1191 2
+#U
+L 7 B 91 5 L msgtyp
+Q 2 G 93 2 Q noofrecs
+V 25 L 95 21 V tag
+##
+#1854 2
+#U
+L 6 B 54 5 L msgtype
+##
+#1855 2
+#U
+L 7 B 55 5 L msgtype
+##
+#1528 2
+#U
+L 6 B 28 5 L msgtype
+U 8 E 30 1 U noofrecs
+I 66 H 32 66 I message
+S 273 I 102 269 S traderid
+V 378 L 96 376 V Xactionid
+##
+#1175 2
+#U
+L 7 B 75 5 L msgtyp
+M 4 C 77 2 M msgtag
+K 29 D 79 27 K baskordid
+L 58 E 77 60 L ordid
+P 107 F 75 101 P scrcode
+X 146 G 77 148 X replycode
+Y 187 H 133 189 Y ratediff
+J 207 I 85 208 J replytxt
+K 584 J 195 581 K date
+Q 667 P 202 664 Q date
+C 754 B 193 749 C date
+I 831 H 84 838 I date
+E 928 D 79 917 E date
+K 1007 J 78 1016 K date
+##
+#1179 2
+#U
+L 7 B 79 5 L msgtyp
+S 2 I 81 2 S msgtag
+M 29 F 83 25 M baskordid
+P 62 I 81 60 P ordid
+V 105 L 79 105 V scrcode
+Z 143 I 81 146 Z replycode
+Y 183 H 137 186 Y ratediff
+R 202 Q 89 204 R replytxt
+S 588 R 199 576 S date
+S 660 R 206 668 S date
+I 746 H 197 742 I date
+I 835 H 88 830 I date
+I 918 H 83 921 I date
+I 1011 H 82 1006 I date
+##
+#1174 2
+#U
+L 6 B 74 5 L msgtyp
+Y 7 I 76 1 Y noofrecs_l
+M 28 F 78 26 M basorderid_l
+P 62 I 76 59 P orderid_l
+V 106 L 74 105 V scripcode
+##
+#1124 2
+#U
+L 6 B 24 5 L msgtyp
+y 9 I 26 7 y noofrecs_l
+Y 12 H 34 17 Y Filler
+X 28 G 50 27 X Newscategory
+W 42 F 42 47 W filler
+Y 62 O 42 59 Y NewsID
+M 78 L 76 77 M NewsTitle
+##
+#1125 2
+#U
+L 7 B 25 5 L msgtyp
+M 2 C 27 2 M noofrecs
+N 23 D 29 21 N tag
+##
+#1185 2
+#U
+L 7 B 85 5 L msgtype
+S 7 C 87 2 S NOoFREC
+N 23 D 89 21 N msgtag
+O 34 E 115 34 O sCRIPcODE
+P 73 F 93 69 P scrVarRate
+Q 100 G 95 100 Q scrVarElmRate
+##
+#1186 2
+#U
+L 6 B 86 5 L msgtyp
+Q 3 G 88 1 Q noofrecs
+V 24 L 90 22 V tag
+##
+#1285 2
+#U
+L 7 B 85 5 L msgtype
+S 8 C 87 2 S NOoFREC
+N 23 D 89 22 N msgtag
+O 34 E 115 34 O sCRIPcODE
+P 71 F 93 69 P scrVarRate
+Q 102 G 95 98 Q scrVarElmRate
+I 152 H 145 148 I Identifier
+O 183 N 136 182 O Reserve
+[ 213 J 127 218 [ Reserve
+##
+#1286 2
+#U
+L 6 B 86 5 L msgtyp
+Q 4 G 88 1 Q noofrecs
+V 24 L 90 23 V tag
+##
+#4444 2
+#U
+L 6 B 44 5 L msgtyp
+Z 5 I 46 7 Z SeqNo
+x 14 H 54 16 x noofrecs
+Q 34 G 70 29 Q scripcode_l
+X 58 N 64 57 X VARPercent
+U 92 K 58 89 U ELMVARPercent
+##
+#1947 2
+#U
+L 7 B 47 5 L msgtyp
+\ 4 K 49 8 \ sequenceno
+v 14 F 57 15 v noofrecs
+\ 26 K 73 30 \ tradingsession
+G 46 F 65 42 G hour
+O 57 N 68 60 O min
+M 78 L 87 73 M sec
+K 97 J 86 98 K filler
+V 141 L 79 136 V IndexCode
+U 178 K 81 184 U High
+T 249 J 83 245 T Low
+S 316 I 141 308 S Open
+R 391 H 151 399 R Close
+Q 478 G 153 466 Q Indexvalue
+G 576 F 171 578 G IndexId_ca
+Q 715 P 164 718 Q FiLLER
+##
+#1948 2
+#U
+L 6 B 48 5 L msgtyp
+V 5 E 50 7 V sequenceno
+| 11 L 58 16 | noofrecs
+Z 27 I 74 27 Z tradingsession
+G 47 F 66 43 G hour
+P 58 O 69 61 P min
+O 79 N 88 74 O sec
+N 98 M 87 99 N filler
+\ 142 R 80 137 \ IndexCode
+U 179 K 82 185 U High
+N 250 D 84 246 N Low
+Q 317 G 142 309 Q Open
+T 392 J 152 400 T Close
+W 479 M 154 467 W Indexvalue
+G 577 F 172 579 G IndexId_ca
+N 716 M 165 719 N FiLLER
+##
+#22006 2
+#U
+L 6 B 6 5 L msgtyp
+Q 3 G 8 1 Q msgtag
+\ 20 L 10 22 \ noofrecs
+Q 35 G 36 35 Q ScripCode
+V 74 L 14 70 V ScripBuyLimit
+Q 103 G 16 101 Q ScripSellLimit
+##
+#1226 2
+#U
+L 6 B 26 5 L msgtyp
+w 9 G 28 7 w noofrecs
+[ 14 J 36 17 [ msgtag
+W 31 M 52 31 W scripcode_l
+##
+#1949 2
+#U
+L 7 B 49 5 L msgtyp
+Z 6 I 51 8 Z sequenceno
+x 15 H 59 17 x noofrecs
+Q 34 G 75 30 Q seriesid
+X 59 N 69 57 X openinterestqty
+R 93 K 63 94 R Openinterestval
+X 155 N 109 152 X openinterestchange
+L 199 K 103 198 L filler
+##
+#50004 2
+#U
+L 6 B 4 5 L msgtyp
+Y 7 I 6 1 Y noofrecs
+P 22 F 8 21 P msgtag
+^ 40 M 34 39 ^ settno
+] 56 L 26 63 ] filler
+U 89 K 18 85 U tradeid
+R 130 H 52 128 R scripcode
+Y 174 O 54 177 Y tradeid
+V 234 L 48 229 V rate
+] 303 S 26 297 ] qty
+P 366 F 28 374 P oppmemberid
+M 452 C 110 445 N opptraderid
+K 528 J 104 523 K TimeStamp
+L 863 K 18 863 L OrderTimeStamp
+M 1178 L 4 1182 M clientid
+L 1450 K 62 1444 L transactiontype
+Q 1553 P 5 1561 Q filler
+J 1718 I 6 1700 J buysell
+O 1827 N 13 1831 O filler
+X 1973 Q 30 1973 X transactionid
+T 2266 J 12 2248 T transactiontag
+Q 2436 G 14 2453 Q custodian
+U 2652 D 256 2645 U caclass
+^ 2814 M 244 2817 ^ filler
+S 2992 L 240 2989 S LocationId
+##
+#50005 2
+#U
+L 7 B 5 5 L msgtyp
+M 3 C 7 2 M noofrec
+N 23 D 9 22 N msgtag
+##
+#50010 2
+#U
+L 6 B 10 5 L msgtyp
+S 7 C 12 1 S noofrecs
+N 24 D 14 21 N msgtag
+V 36 E 40 41 V settno
+W 56 F 32 59 W filler
+Q 88 G 24 85 Q tradeid
+R 128 H 58 127 R scripcode
+S 180 I 60 175 S tradeid
+T 230 J 54 235 T rate
+U 298 K 32 293 U qty
+L 372 B 34 369 L oppmemberid
+M 458 C 116 451 N opptraderid
+E 520 D 110 529 E TimeStamp
+F 854 E 24 855 F OrderTimeStamp
+G 1184 F 10 1173 G clientid
+H 1456 G 68 1450 H transactiontype
+I 1559 H 11 1567 I filler
+J 1705 I 12 1706 J buysell
+K 1833 J 19 1818 K filler
+R 1979 K 36 1979 R transactionid
+L 2250 B 18 2254 L transactiontag
+M 2442 C 20 2437 M custodian
+U 2658 D 262 2651 U caclass
+V 2820 E 250 2823 V filler
+M 2998 F 246 2995 M LocationId
+##
+#51010 2
+#U
+L 6 B 10 5 L msgtyp
+S 8 C 12 1 S noofrecs
+N 24 D 14 22 N msgtag
+V 36 E 40 41 V settno
+W 60 F 32 59 W filler
+Q 87 G 24 89 Q tradeid
+R 128 H 58 126 R scripcode
+S 181 I 60 175 S tradeid
+T 230 J 54 236 T rate
+U 297 K 32 293 U qty
+L 376 B 34 368 L oppmemberid
+M 457 C 116 455 M opptraderid
+E 526 D 110 528 E TimeStamp
+F 864 E 24 861 F OrderTimeStamp
+G 1176 F 10 1183 G clientid
+H 1453 G 68 1442 H transactiontype
+I 1569 H 11 1564 I filler
+J 1717 I 12 1716 J buysell
+K 1833 J 19 1830 K filler
+R 1971 K 36 1979 R transactionid
+L 2260 B 18 2246 L transactiontag
+M 2453 C 20 2447 M custodian
+U 2650 D 262 2662 U caclass
+V 2820 E 250 2815 V filler
+M 3010 F 246 2995 M LocationId
+##
+#1311 2
+#U
+L 7 B 11 5 L msgtyp
+W 7 G 13 2 W noofrecs
+V 25 L 15 21 V msgtag
+Q 35 G 41 36 Q scripcode
+S 77 L 19 74 S orderid
+U 128 K 17 128 U rate
+Z 181 P 67 175 Z triggerrate
+U 236 K 21 236 U originalqty
+Z 295 P 31 299 Z pedaty
+U 368 K 41 366 U retention
+P 449 F 27 447 P ordertag
+U 545 K 125 536 U ltid
+G 636 F 135 635 G type
+I 696 H 134 700 I bsflag
+K 774 J 109 762 K dttime
+M 828 L 120 842 M dttime
+O 914 N 99 898 O dttime
+Q 970 P 106 986 Q dttime
+S 1058 R 97 1044 S dttime
+U 1131 T 84 1134 U dttime
+C 1227 B 79 1222 C clientid
+O 1518 E 65 1530 O custcode
+[ 1687 J 211 1675 [ caclass
+^ 1809 M 207 1808 ^ filler
+P 1937 F 203 1936 P minqty
+R 2125 K 205 2120 R locationid
+T 2421 J 203 2412 T traderid
+##
+#22003 2
+#U
+L 7 B 3 5 L msgtyp
+U 8 E 5 2 U noofrec
+R 25 H 7 22 R msgtag
+U 37 K 33 36 U traderid
+O 79 N 11 80 O alias
+U 140 K 5 138 U nxactionid
+X 201 N 7 199 X bxactionid
+[ 257 Q 17 252 [ grslimitbuy
+T 329 J 27 332 T grslimitsell
+W 397 M 29 396 W netval
+P 493 F 15 488 P defaultbuy
+S 577 I 121 576 S defaultsell
+V 687 L 115 684 V maxqty
+O 791 E 117 786 O maxval
+##
+#22004 2
+#U
+L 6 B 4 5 L msgtyp
+S 4 I 6 1 S noofrec
+P 22 F 8 23 P msgtag
+##
+#50001 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 W noofrec
+V 23 L 5 21 V msgtag
+Q 35 G 31 34 Q scripcode
+V 73 L 9 70 V tranid
+Q 98 G 11 100 Q memberid
+V 151 L 61 149 V qty_l
+[ 200 Q 55 194 [ rate
+] 257 L 17 265 ] settno
+` 316 O 21 306 ` filler
+I 391 H 25 387 I date
+J 617 I 123 622 J clientid
+##
+#50002 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrec
+T 24 J 6 22 T msgtag
+##
+#1163 2
+#U
+L 7 B 63 5 L msgtyp
+U 9 E 65 2 U noofrecord
+R 25 H 67 23 R msgtag
+\ 39 K 93 42 \ typeuser
+O 55 H 85 52 O userid
+N 124 M 71 105 N offtype
+R 146 Q 68 129 R offaddress
+L 721 K 129 719 L offcity
+P 1026 O 140 1022 P offstate
+] 1320 S 227 1322 ] offpincode
+C 1502 B 233 1496 C telfaxno
+M 1820 L 288 1826 M fname
+G 2232 F 303 2234 G mname
+K 2694 J 194 2688 K lname
+O 3168 N 245 3166 O usertype
+I 3567 H 246 3572 I sebiregno
+I 4020 H 217 4017 I mapinid
+M 4448 L 418 4456 M bdate
+Q 4968 P 443 4970 Q resiaddress
+U 6506 T 356 6502 U rescity
+E 7290 D 339 7276 E resstate
+L 8099 H 574 8106 L filler
+V 8501 L 325 8502 V respincode
+F 8986 E 331 8981 F actterminal
+J 9396 I 342 9391 J actdate
+N 10065 M 323 10075 N deactdate
+R 10764 Q 320 10748 R connmode
+P 11400 O 323 11409 P dttime
+T 11870 S 334 11847 T dttime
+N 12315 M 325 12319 N dttime
+H 12764 G 348 12766 H dttime
+L 13217 K 335 13217 L dttime
+F 13674 E 426 13672 F dttime
+J 14132 I 425 14134 J fillerb
+##
+#1164 2
+#U
+L 6 B 64 5 L msgtyp
+S 2 I 66 1 S noofrec
+P 22 F 68 21 P msgtag
+##
+#51501 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 W noofrecs
+V 23 L 5 21 V msgtag
+H 43 G 31 42 H ClientId_ca
+T 105 J 1 102 T Caclassvalue
+Y 140 O 3 140 Y ScripCode
+T 203 J 5 199 T SettPrice
+Y 253 O 15 254 Y BuyPosnQty
+T 327 J 25 328 T SellPosnQty
+Y 404 O 27 394 Y ExerciseQty
+T 495 J 13 495 T Filler
+##
+#51502 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrec
+T 24 J 6 22 T msgtag
+##
+#1169 2
+#U
+L 7 B 69 5 L msgtype
+y 8 I 71 8 y NoOfRecords
+R 11 H 79 11 R ScripCode
+##
+#2001 2
+#U
+L 7 B 1 5 L msgtype
+Q 2 G 3 2 Q Reserve
+V 23 L 5 21 V Psequence
+X 37 G 31 40 X Ssequence
+[ 59 J 23 60 [ hour
+^ 86 M 15 86 ^ minute
+a 109 P 55 117 a Reserve
+Z 143 I 63 144 Z Reserve
+] 177 L 39 182 ] Reserve
+` 226 O 47 220 ` Reserve
+Y 269 H 39 273 Y Reserve
+L 323 K 95 317 L Reserve
+N 364 M 86 360 N Reserve
+F 400 E 81 402 F Reserve
+##
+#2002 2
+#U
+L 6 B 2 5 L msgtype
+U 3 K 4 1 U Reserve
+T 24 J 6 22 T Psequence
+Z 38 I 32 41 Z Ssequence
+_ 60 N 24 61 _ hour
+Z 80 I 16 87 Z minute
+_ 110 N 56 111 _ Reserve
+Z 144 I 64 145 Z Reserve
+_ 178 N 40 183 _ Reserve
+d 216 S 48 221 d Reserve
+U 270 D 40 263 U Reserve
+Z 308 I 96 321 Z Reserve
+U 360 D 88 363 U Session
+S 429 I 112 421 S Reserve
+I 509 H 114 511 I Reserve
+L 569 K 129 559 L Reserve
+O 612 N 72 624 O Reserve
+##
+#2003 2
+#U
+L 7 B 3 5 L msgtype
+O 4 E 5 2 O Reserve
+R 25 H 7 23 R Psequence
+\ 39 K 33 42 \ Ssequence
+Y 61 H 25 62 Y hour
+` 81 O 17 88 ` minute
+] 111 L 57 112 ] Reserve
+Z 145 I 65 146 Z Reserve
+a 179 P 41 184 a Reserve
+^ 217 M 49 222 ^ Reserve
+[ 271 J 41 264 [ Reserve
+X 309 G 97 322 X Reserve
+U 361 D 89 364 U Session
+U 430 K 113 422 U Reserve
+O 510 N 115 512 O Reserve
+I 570 H 130 560 I Reserve
+M 613 L 73 625 M Reserve
+##
+#2007 2
+#U
+L 7 B 7 5 L msgtyp
+U 2 K 9 2 U sequenceno
+T 25 J 11 21 T filler_l
+Z 38 I 37 42 Z filler_s
+_ 59 N 29 61 _ crrHr
+Z 85 I 21 86 Z crrMi
+_ 115 N 61 116 _ crrSec
+Z 140 I 69 150 Z filler_s
+_ 183 N 45 179 _ filler_s
+d 221 S 53 226 d filler_s
+t 265 D 45 268 t noofrecs
+S 311 I 101 308 S scripcode
+N 731 D 123 662 c openrate
+O 790 E 121 -777 D closerate
+P 853 F 111 -830 E highrate
+Q 899 G 109 -895 F lowrate
+V 527 L 71 518 V nooftrades
+U 622 K 73 618 U tradedvolume
+T 733 J 75 737 T tradedvalue
+W 1082 M 81 1076 W ltradeqty
+L 1211 B 75 1217 L ltraderate
+O 1188 E 77 -1172 D totbuyqty_l
+P 1253 F 195 -1227 E totsellqty_l
+N 1022 M 173 1027 N unit_c
+L 1088 K 196 1087 L trend
+J 1162 I 191 1155 J sixlakflag_c
+R 1244 Q 186 1231 R Filler_c
+S 1624 I 165 -1602 H lowercktlmt
+T 1713 J 155 -1675 I uppercktlmt
+U 1761 K 153 -1714 J weightedavg
+I 1466 H 139 1463 I Filler_c
+G 1547 F 146 1544 G Filler_c
+E 1601 D 249 1630 E Filler_c
+Z 1728 I 249 1720 Z Filler_s
+_ 1863 N 257 1851 _ noofpricepts
+Q 2107 G 245 2088 g buyrate1
+Y 65 O 224 46 O buyqty1
+S 24 I 229 32 V sellrate1
+[ 51 Q 236 57 ^ sellqty1
+U 45 K 241 7 K buyrate2
+S 79 I 248 79 I buyqty2
+M 35 C 253 33 P sellrate2
+U 67 K 260 71 X sellqty2
+O 33 E 265 30 E buyrate3
+W 71 M 272 74 M buyqty3
+Q 39 G 277 32 T sellrate3
+Y 91 O 284 78 \ sellqty3
+S 53 I 289 41 I buyrate4
+[ 61 Q 296 97 Q buyqty4
+U 24 K 301 9 X sellrate4
+S 79 I 308 66 V sellqty4
+M 52 C 313 36 C buyrate5
+U 59 K 320 95 K buyqty5
+O 33 E 325 14 R sellrate5
+W 107 M 332 78 Z sellqty5
+##
+#2011 2
+#U
+L 7 B 11 5 L msgtype
+Q 3 G 13 2 Q Reserve
+V 25 L 15 22 V Psequence
+X 37 G 41 42 X Ssequence
+[ 57 J 33 60 [ hour
+^ 82 M 25 84 ^ minute
+a 111 P 65 113 a Reserve
+Z 144 I 73 146 Z Reserve
+] 177 L 49 183 ] Reserve
+` 225 O 57 220 ` Reserve
+x 269 H 49 272 x NoofRecord
+U 315 K 105 312 U IndexCode
+P 399 F 115 398 P IndexHigh
+U 467 K 117 474 U IndexLow
+P 577 F 135 566 P IndexOpen
+U 663 K 129 668 U PreviousIndexClose
+Z 787 P 91 778 Z IndexValue
+L 897 K 93 895 L IndexID
+T 1076 S 98 1078 T Reserve
+L 1159 K 89 1151 L Reserve
+D 1232 C 80 1236 D Reserve
+F 1316 E 75 1310 F Reserve
+Y 1427 H 207 1421 Y Reserve
+\ 1533 K 211 1536 \ Reserve
+##
+#2012 2
+#U
+L 6 B 12 5 L msgtype
+U 4 K 14 1 U Reserve
+T 22 J 16 23 T Psequence
+Z 38 I 42 39 Z Ssequence
+_ 58 N 34 61 _ hour
+Z 83 I 26 85 Z minute
+_ 112 N 66 114 _ Reserve
+Z 145 I 74 147 Z Reserve
+_ 178 N 50 184 _ Reserve
+d 226 S 58 221 d Reserve
+t 270 D 50 273 t NoofRecord
+S 316 I 106 313 S IndexCode
+R 400 H 116 399 R IndexHigh
+Q 468 G 118 475 Q IndexLow
+P 578 F 136 567 P IndexOpen
+Y 664 O 130 669 Y PreviousIndexClose
+X 788 N 92 779 X IndexValue
+N 898 M 94 896 N IndexID
+S 1077 R 99 1079 S Reserve
+L 1160 K 90 1152 L Reserve
+E 1233 D 81 1237 E Reserve
+H 1317 G 76 1311 H Reserve
+] 1428 L 208 1422 ] Reserve
+X 1534 G 212 1537 X Reserve
+##
+#1916 2
+#U
+L 6 B 16 5 L msgtype
+Q 4 G 18 1 Q SequenceNo
+] 16 L 20 21 ] TradingSession
+u 39 E 40 29 u NoOfRecs
+Y 50 H 36 52 Y Current
+\ 79 K 32 71 \ Current
+_ 100 N 68 104 _ Current
+b 138 Q 72 129 b Current
+[ 166 J 52 171 [ Process
+^ 204 M 48 203 ^ Filler
+P 254 F 52 247 P ScripCode
+U 311 K 110 313 U NoOfTrades
+P 402 F 120 394 P Volume
+U 477 K 122 477 U Value
+G 575 F 140 571 G TradeValueFlag
+N 628 M 131 629 N Trend
+K 683 J 90 684 K SixLakhFlag
+R 748 Q 93 741 R AllnoneFlag
+X 814 N 80 813 X LastTradeQty
+] 923 S 82 933 ] LastTradeRate
+U 1042 D 92 1048 U BpsLevel_s
+X 1145 G 88 1135 X Filler1_s
+K 1255 J 204 1239 K Filler2_c
+H 1328 G 195 1333 H Filler3_c
+O 1413 N 186 1408 O Filler4_c
+L 1502 K 189 1495 L Filler5_c
+Z 1266 P 188 1271 o OpenRate
+[ 1304 Q 162 -1286 P CloseRate
+\ 1376 R 168 -1344 Q HighRate
+] 1423 S 174 -1368 R LowRate
+P 1354 F 168 -1296 E TotBuyQty
+Q 1364 G 166 -1337 F TotSellQty
+V 1554 L 256 -1535 K Lower
+W 1616 M 262 -1573 L Upper
+X 1646 N 268 -1607 M Weighted
+Y 1715 O 242 1733 p BestBuyRate
+U 62 N 233 66 e BuyCumQty
+U 77 K 236 91 b BestAvgBuyRate
+\ 148 R 247 120 i NoOfBuyorders
+U 36 K 250 37 c BestSellRate
+O 60 H 257 71 ` SellCumQty
+O 104 E 260 109 ] BestAvgSellRate
+V 156 L 271 151 d NoOfSellorders
+O 32 E 274 24 \ BestBuyRate
+S 68 L 281 70 c BuyCumQty
+S 124 I 284 120 ` BestAvgBuyRate
+Z 180 P 295 174 g NoOfBuyorders
+S 11 I 298 44 a BestSellRate
+W 74 P 305 53 h SellCumQty
+W 125 M 308 114 e BestAvgSellRate
+T 200 J 319 179 b NoOfSellorders
+M 14 C 322 47 Z BestBuyRate
+Q 88 J 329 63 a BuyCumQty
+Q 150 G 332 131 ^ BestAvgBuyRate
+X 172 N 343 207 e NoOfBuyorders
+Q 41 G 346 15 _ BestSellRate
+U 52 N 353 94 f SellCumQty
+U 140 K 356 115 c BestAvgSellRate
+\ 236 R 367 201 j NoOfSellorders
+U 31 K 370 58 b BestBuyRate
+O 110 H 377 87 _ BuyCumQty
+O 146 E 380 176 \ BestAvgBuyRate
+V 244 L 391 210 c NoOfBuyorders
+O 37 E 394 62 ] BestSellRate
+S 76 L 401 97 d SellCumQty
+S 168 I 404 130 a BestAvgSellRate
+Z 216 P 415 236 h NoOfSellorders
+S 59 I 418 17 ` BestBuyRate
+W 104 P 425 118 g BuyCumQty
+W 206 M 428 169 d BestAvgBuyRate
+T 252 J 439 285 a NoOfBuyorders
+M 24 C 442 49 [ BestSellRate
+Q 132 J 449 95 b SellCumQty
+Q 185 G 452 217 _ BestAvgSellRate
+X 244 N 463 260 f NoOfSellorders
+##
+#1194 2
+#U
+L 6 B 94 5 L msgtype
+Y 6 I 96 1 Y NoOfRecords
+P 24 F 98 21 P TraderId
+W 38 M 124 35 W ScripCode
+T 70 J 102 73 T TradeId
+H 110 G 104 105 H NewClientId
+Q 197 P 98 196 Q BuyOrSell
+L 240 K 105 237 L Filler
+U 302 N 114 303 U TransactionId
+b 402 Q 120 403 b NewCAClass
+W 466 F 112 469 W Filler
+##
+#25001 2
+#U
+L 7 B 1 5 L msgtyp
+Q 4 G 3 2 Q msgtag
+V 23 L 5 23 V tm
+K 35 G 31 34 K filler
+S 79 L 9 74 S tmlimit
+\ 124 K 7 128 \ replycode
+_ 157 N 63 163 _ filler
+R 246 Q 55 238 R text
+##
+#25002 2
+#U
+L 6 B 2 5 L msgtyp
+U 2 K 4 1 U msgtag
+Q 28 J 6 25 Q cmlimit
+N 60 G 4 59 N cmlimitavl
+R 102 N 2 103 R filler
+] 147 M 4 137 ] noofrec
+V 200 L 6 202 V tmcode
+O 250 K 16 251 O filler
+Q 332 J 26 329 Q tmlimit
+X 452 Q 8 443 X tmlimitused
+K 576 D 6 579 K tmlimitade
+##
+#25003 2
+#U
+L 7 B 3 5 L msgtyp
+O 3 E 5 2 O msgtag
+R 25 H 7 22 R noofrec
+##
+#25005 2
+#U
+L 7 B 5 5 L msgtype
+M 2 C 7 2 M msgtag
+K 27 D 9 25 K Member_Exp
+I 54 E 7 54 I filler
+V 85 F 17 85 V NoofRecords
+Q 127 G 11 128 Q MemberId
+R 179 H 61 174 R TraderId
+P 237 I 15 238 P Client_Exps
+K 339 J 29 336 K Client_Id
+L 473 K 7 473 L Client_Type
+K 544 G 14 530 K filler
+##
+#25006 2
+#U
+L 6 B 6 5 L msgtype
+Q 3 G 8 1 Q msgtag
+V 24 L 10 22 V NumberofRecords
+##
+#25007 2
+#U
+L 7 B 7 5 L msgtype
+U 4 K 9 2 U msgtag
+T 25 J 11 23 T MemberId
+S 36 I 37 36 S TraderId
+x 72 H 15 69 x CollateralCount
+Q 97 M 19 94 Q filler
+W 161 P 67 156 W CollateralValue
+W 235 M 17 236 W Quantity
+M 298 L 27 293 M DepositType
+U 338 T 26 342 U CapitalType
+I 394 H 33 384 I AccountType
+G 433 F 108 435 G DepositoryCode
+J 539 I 108 547 J BankCode
+M 663 L 132 663 M ScripCode
+H 880 G 114 872 H ReferenceNumber
+P 1253 O 21 1269 P ExpiryDate
+N 1534 M 70 1530 N ClaimDate
+O 1805 K 19 1810 O Filler
+##
+#25008 2
+#U
+L 6 B 8 5 L msgtype
+O 2 E 10 1 O msgtag
+R 22 H 12 21 R NumberOfRecords
+##
+#25009 2
+#U
+L 7 B 9 5 L msgtype
+S 3 I 11 2 S msgtag
+P 23 F 13 22 P MemberId
+W 38 M 39 34 W TraderId
+z 68 J 17 71 z Portfoliorecordcount
+M 99 I 21 90 M filler
+Y 121 H 57 128 Y AssetId
+U 165 Q 69 154 U filler
+Z 207 P 49 204 Z IM%
+W 256 M 51 258 W ImPeShare
+T 327 J 37 331 T SpotPrice
+##
+#25010 2
+#U
+L 6 B 10 5 L MessageType
+M 4 C 12 1 M MessageTag
+N 24 D 14 23 N NumberofRecords
+##
+#2004 2
+#U
+L 6 B 4 5 L msgtype
+S 2 I 6 1 S Reserve
+P 22 F 8 21 P Psequence
+^ 40 M 34 39 ^ Ssequence
+] 56 L 26 63 ] hour
+\ 82 K 18 83 \ minute
+[ 112 J 58 113 [ Reserve
+Z 146 I 66 147 Z Reserve
+c 180 R 42 185 c Reserve
+b 218 Q 50 223 b Reserve
+W 260 F 42 265 W Reserve
+V 310 E 98 311 V NewsCategory
+U 362 D 90 365 U Reserve
+W 431 M 114 423 W NewsID
+K 470 J 116 474 K NewsHeadline
+L 1158 K 26 1144 L Reserve
+Q 1241 P 49 1247 Q Reserve
+L 1339 K 44 1331 L Reserve
+##
+#2013 2
+#U
+L 7 B 13 5 L msgtype
+O 2 E 15 2 O Reserve
+R 23 H 17 21 R Psequence
+\ 39 K 43 40 \ Ssequence
+Y 59 H 35 62 Y hour
+` 84 O 27 86 ` minute
+] 113 L 67 115 ] Reserve
+Z 146 I 75 148 Z Reserve
+a 179 P 51 185 a Reserve
+^ 216 M 59 222 ^ Reserve
+z 271 J 51 263 z NoofRecord
+Q 317 G 107 314 Q ScripCode
+T 401 J 117 400 T Price
+N 474 M 119 479 N Reserve
+H 534 G 126 521 H Traded
+L 580 K 137 583 L Reserve
+P 642 O 84 631 P Reserve
+##
+#2014 2
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S Reserve
+P 24 F 18 22 P Psequence
+^ 40 M 44 41 ^ Ssequence
+] 60 L 36 63 ] hour
+\ 85 K 28 87 \ minute
+[ 114 J 68 116 [ Reserve
+Z 147 I 76 149 Z Reserve
+c 180 R 52 186 c Reserve
+b 217 Q 60 223 b Reserve
+v 272 F 52 264 v NoofRecord
+O 318 E 108 315 O ScripCode
+V 402 L 118 401 V Price
+J 475 I 120 480 J Reserve
+O 535 N 127 522 O Traded
+J 581 I 138 584 J Reserve
+O 643 N 85 632 O Reserve
+##
+#2015 2
+#U
+L 7 B 15 5 L msgtype
+M 4 C 17 2 M Reserve
+N 25 D 19 23 N Psequence
+V 36 E 45 42 V Ssequence
+W 61 F 37 59 W hour
+X 86 G 29 88 X minute
+Y 115 H 69 117 Y Reserve
+Z 148 I 77 150 Z Reserve
+[ 181 J 53 187 [ Reserve
+\ 218 K 61 224 \ Reserve
+r 273 B 53 265 r NoofRecord
+M 306 C 109 316 M SeriesId
+N 403 D 119 389 N OIQuantity
+L 483 E 121 490 L OIValue
+P 637 F 135 626 P OIChange
+H 735 G 121 740 H Reserve
+R 855 H 99 846 R Reserve
+Z 953 I 109 972 Z Reserve
+[ 1059 J 101 1048 [ Reserve
+L 1163 K 93 1155 L Reserve
+H 1236 G 84 1240 H Reserve
+D 1320 C 79 1314 D Reserve
+##
+#2016 2
+#U
+L 6 B 16 5 L msgtype
+Q 2 G 18 1 Q Reserve
+V 22 L 20 21 V Psequence
+X 37 G 46 39 X Ssequence
+[ 56 J 38 60 [ hour
+^ 80 M 30 83 ^ minute
+a 108 P 70 111 a Reserve
+Z 140 I 78 143 Z Reserve
+] 182 L 54 179 ] Reserve
+` 219 O 62 225 ` Reserve
+x 262 H 54 266 x NoofRecord
+U 307 K 110 305 U ScripCode
+P 390 F 120 390 P VarRate
+U 472 K 122 465 U ElmVarRate
+P 566 F 140 571 P Reserve
+\ 670 K 134 663 \ Reserve
+_ 736 N 94 749 _ Reserve
+R 821 Q 102 816 R Reserve
+O 901 N 109 884 O Identifier
+L 954 K 80 965 L Reserve
+##
+#2022 2
+#U
+L 6 B 22 5 L msgtype
+U 2 K 24 1 U Reserve
+T 24 J 26 21 T Psequence
+Z 38 I 52 41 Z Ssequence
+_ 56 N 44 61 _ hour
+Z 86 I 36 83 Z minute
+_ 114 N 76 117 _ Second
+Z 146 I 84 149 Z millisecond
+_ 178 N 60 185 _ Reserve
+d 225 S 68 221 d Reserve
+t 268 D 60 272 t NoofRecord
+S 313 I 116 311 S ScripCode
+R 396 H 126 396 R VarRate
+X 480 G 128 477 X Reserve
+] 538 L 136 547 ] Reserve
+H 609 G 136 600 H Date
+K 825 J 105 832 K Filler
+##
+#25100 2
+#U
+L 6 B 0 5 L msgtype
+M 4 C 2 1 M MemberId
+N 22 D 4 23 N TraderId
+L 58 E 2 57 L TradingLimit
+M 108 F 0 105 M TrdLmtUsed
+H 175 G 62 171 H Timestamp
+I 247 H 12 245 I AlertFlag
+J 296 I 3 293 J Percentage
+##
+#4141 2
+#U
+L 7 B 41 5 L msgtype
+X 5 G 43 8 X SequenceNo
+[ 13 J 51 16 [ AucTradingSession
+} 26 M 67 28 } NoOfRecs
+W 41 F 59 44 W Auctionno
+J 57 I 59 55 J Noticeno
+L 146 K 92 142 L Filler
+W 175 M 91 178 W ScripCode
+\ 231 R 85 230 \ PremDisc
+W 299 M 63 294 W AucQty
+R 367 H 65 370 R CeilPrice
+S 401 I 143 422 h FloorPrice
+T 449 J 149 -427 I CutOffRate
+U 467 K 147 -459 J LastTradePrice
+R 467 H 157 -448 G CummQty
+W 548 M 167 586 o OfferRate
+S 23 I 138 27 V OfferQty
+S 24 I 143 1 V OfferRate
+U 17 K 150 36 X OfferQty
+U 10 K 155 4 X OfferRate
+M 23 C 162 27 P OfferQty
+M 7 C 167 7 P OfferRate
+O 41 E 174 21 R OfferQty
+O 22 E 179 18 R OfferRate
+Q 37 G 186 45 T OfferQty
+##
+#2017 2
+#U
+L 7 B 17 5 L msgtype
+U 3 K 19 2 U SequenceNo
+T 23 J 21 22 T PSeqNo
+Z 38 I 47 40 Z Filler
+_ 57 N 39 61 _ Hour
+Z 81 I 31 84 Z Minute
+_ 109 N 71 112 _ Second
+Z 141 I 79 144 Z Millisecond
+_ 183 N 55 180 _ Auctionno
+d 220 S 63 226 d AucTradingSession
+t 261 D 55 267 t NoOfRecs
+J 319 I 111 319 J Noticeno
+H 472 G 128 470 H Filler
+O 533 E 119 526 O ScripCode
+X 623 N 137 628 X PremDisc
+W 737 M 123 726 W AucQty
+V 839 L 101 848 V CeilPrice
+U 961 K 111 958 U FloorPrice
+T 1103 J 97 1088 T CutOffRate
+] 1223 S 67 1238 ] LastTradePrice
+R 1381 H 77 1366 R CummQty
+Q 1534 G 71 1532 Q Reserve
+W 1673 F 217 1691 W Reserve
+\ 1815 K 213 1794 \ Reserve
+G 1938 F 209 1937 G Reserve
+O 2045 N 216 2042 O Reserve
+M 2136 L 223 2151 M Reserve
+K 2258 J 258 2244 K Reserve
+\ 2365 R 269 2373 \ OfferRate1
+[ 2560 Q 263 2564 [ OfferQty1
+P 2767 F 249 2767 P OfferRate2
+O 2986 E 235 2982 O OfferQty2
+N 3217 D 181 3209 N OfferRate3
+W 3460 M 191 3448 W OfferQty3
+V 3679 L 177 3699 V OfferRate4
+U 3945 K 179 3926 U OfferQty4
+T 4185 J 189 4200 T OfferRate5
+S 4474 I 183 4448 S OfferQty5
+##
+#10521 2
+#U
+L 7 B 21 5 L msgtype
+W 7 G 23 2 W NoOfRecord
+V 23 L 25 21 V Filler
+Q 35 G 51 34 Q TraderId
+V 73 L 29 70 V ScripCode
+Q 98 G 31 100 Q OfferId
+V 151 L 81 149 V Rate
+[ 194 Q 75 194 [ Filler
+V 263 L 37 261 V ExecQty
+[ 327 Q 39 322 [ Tag
+C 412 B 41 405 C dttime
+E 456 D 128 462 E dttime
+G 514 F 119 508 G dttime
+I 566 H 122 568 I dttime
+K 628 J 141 622 K dttime
+M 691 L 140 686 M dttime
+O 745 N 99 754 O Delvtype
+R 844 Q 107 838 R ClientId
+K 1074 J 101 1088 K NoticeNo
+M 1350 L 74 1352 M Filler
+U 1445 D 69 1443 U AuctionNo
+X 1568 G 73 1558 X Filler
+##
+#10522 2
+#U
+L 6 B 22 5 L msgtype
+[ 8 K 24 1 [ NoOfRecord
+T 24 J 26 22 T Filler
+S 36 I 52 35 S TraderId
+R 74 H 30 71 R ScripCode
+Q 99 G 32 101 Q OfferId
+Z 152 P 82 150 Z Rate
+Y 195 O 76 195 Y Filler
+X 264 N 38 262 X ExecQty
+W 328 M 40 323 W Tag
+C 413 B 42 406 C dttime
+F 457 E 129 463 F dttime
+I 515 H 120 509 I dttime
+L 567 K 123 569 L dttime
+O 629 N 142 623 O dttime
+H 692 G 141 687 H dttime
+K 746 J 100 755 K Delvtype
+P 845 O 108 839 P ClientId
+K 1075 J 102 1089 K NoticeNo
+N 1351 M 75 1353 N Filler
+W 1446 F 70 1444 W AuctionNo
+\ 1569 K 74 1559 \ Filler
+##
+#10020 2
+#U
+L 6 B 20 5 L msgtype
+S 7 C 22 1 S NoOfRecord
+N 22 D 24 21 N Filler
+O 34 E 50 33 O TraderId
+P 70 F 28 69 P ScripCode
+Q 101 G 30 97 Q OfferId
+R 154 H 80 152 R Rate
+S 197 I 74 197 S Filler
+T 262 J 36 264 T ExecQty
+U 332 K 38 321 U dttime
+C 403 B 40 410 C dttime
+D 462 C 127 453 D dttime
+E 517 D 118 514 E dttime
+F 560 E 121 571 F dttime
+G 623 F 140 616 G dttime
+H 683 G 139 681 H dttime
+I 748 H 98 746 I Delvtype
+J 837 I 106 841 J ClientId
+K 1073 J 100 1081 K NoticeNo
+L 1353 K 73 1351 L Filler
+S 1450 B 68 1446 S AuctionNo
+T 1573 C 72 1563 T Filler
+##
+#10505 2
+#U
+L 7 B 5 5 L msgtype
+M 24 C 27 22 M NoOfRecord
+N 47 D 29 47 N msgtag
+##
+#1920 2
+#U
+L 6 B 20 5 L msgtype
+s 7 C 22 7 s NoOfRecords
+U 12 D 30 15 U ReserveField
+O 30 E 46 29 O ScripCode
+P 54 F 40 53 P Rate
+Q 88 G 34 85 Q Qty
+R 126 H 68 127 R AvailableQty
+S 177 I 70 173 S OrderTag
+T 230 J 64 232 T ReserveField
+U 300 K 42 293 U MktType
+L 366 B 44 371 L Filler1
+T 449 C 126 443 T Event
+U 506 D 118 516 U Errorcode
+V 572 E 118 577 V Retention
+W 644 F 142 647 W Filler
+N 746 G 126 729 N OrderId
+O 918 H 108 921 O Value
+P 1099 I 58 1109 P ValueUtilized
+Q 1306 J 56 1306 Q RRMValue
+R 1539 K 54 1529 R Filler1
+C 1769 B 52 1769 C dttime
+D 1881 C 59 1877 D dttime
+E 1983 D 242 1991 E dttime
+F 2114 E 229 2095 F dttime
+G 2233 F 224 2228 G dttime
+H 2329 G 223 2349 H dttime
+I 2460 H 214 2450 I Filler1
+J 2598 I 214 2611 J Filler2
+K 2744 J 222 2753 K Type
+L 2971 K 222 2941 L Message
+C 4199 B 76 4225 C CpCode
+D 4752 C 55 4747 D Filler1
+E 5022 D 112 5011 E Client
+L 5568 E 130 5553 L ActivityTime
+M 6006 F 144 6023 M FillerNew
+Q 6479 G 126 6457 Q FillerNew1
+R 6794 H 120 6806 R FillerNew2
+J 7131 I 50 7141 J ComplianceID
+##
+#1921 1
+#U
+L 7 B 21 5 L msgtyp
+w 8 G 23 8 w NoOfRecords
+[ 13 J 31 16 [ ReserveField
+W 31 M 47 30 W scripcode
+R 55 H 41 54 R AlertType
+W 89 M 35 86 W Percentage
+R 127 H 69 128 R Filler1
+W 178 M 71 174 W Filler2
+\ 231 R 65 233 \ ReserveField
+W 301 M 43 294 W SegmentType
+R 367 H 45 372 R Filler3
+T 450 C 127 444 T ProductType
+W 507 F 119 517 W Filler4
+Z 573 I 119 578 Z Filler5
+] 645 L 143 648 ] ClientType
+V 730 O 127 730 V FIller7
+U 919 N 109 905 U FIller8
+T 1100 M 59 1110 T FIller9
+S 1307 L 57 1307 S FIller10
+R 1540 K 55 1530 R Filler11
+K 1770 J 53 1770 K dttime
+M 1882 L 60 1878 M dttime
+E 1984 D 243 1992 E dttime
+G 2115 F 230 2096 G dttime
+I 2234 H 225 2229 I dttime
+K 2330 J 224 2350 K dttime
+M 2461 L 215 2451 M Filler12
+P 2599 O 215 2612 P Filler13
+S 2745 R 223 2754 S Filler14
+L 2972 K 223 2942 L Message
+C 4200 B 77 4226 C CpCode
+G 4753 F 56 4748 G Filler15
+K 5023 J 113 5012 K Client
+##
+#1149 2
+#U
+L 7 B 49 5 L msgtyp
+Y 7 I 51 2 Y noofrecs
+P 23 F 53 21 P msgtag
+W 38 M 79 34 W seriesid
+T 73 J 57 73 T openinterestqty
+N 111 G 59 112 N Openinterestval
+T 179 J 105 174 T openinterestchange
+[ 236 Q 59 234 [ Reserve
+_ 297 N 69 297 _ Filler2
+^ 351 M 65 350 ^ Filler3
+C 415 B 69 410 C Filler
+##
+#1150 2
+#U
+L 6 B 50 5 L msgtype
+M 3 C 52 1 M NoOfRecord
+N 24 D 54 22 N msgtag
+##
+#3233 0
+#U
+L 7 B 33 5 L msgtype
+U 8 E 35 2 U NoOfrec
+R 23 H 37 23 R scripcode
+U 37 K 63 34 U msgtag
+X 75 N 41 72 X Qty
+Q 104 G 43 102 Q Reason
+T 151 J 93 155 T Filler1
+W 196 M 87 194 W Filler2
+Z 265 P 49 263 Z Filler3
+] 332 S 51 324 ] Filler4
+I 415 B 53 419 I OrderId
+H 540 G 147 533 H Year
+L 604 K 154 597 L Month
+F 661 E 157 663 F Day
+J 718 I 136 722 J hour
+N 786 M 143 781 N min
+R 862 Q 118 851 R sec
+L 924 K 113 929 L filler5
+P 1006 O 124 993 P filler6
+T 1087 S 107 1077 T filler7
+D 1166 C 98 1166 D filler8
+##
+#1227 2
+#U
+L 7 B 27 5 L msgtyp
+{ 4 K 29 8 { noofrecs
+W 15 F 37 15 W filler
+U 32 K 53 32 U msgtag
+T 57 J 47 55 T scripcode_l
+##
+#2020 2
+#U
+L 6 B 20 5 L msgtyp
+M 3 C 22 1 M sequenceno
+N 22 D 24 22 N filler_l
+V 36 E 50 39 V filler_s
+W 60 F 42 59 W crrHr
+X 84 G 34 87 X crrMi
+Y 112 H 74 115 Y crrSec
+Z 144 I 82 147 Z filler_s
+[ 176 J 58 183 [ filler_s
+\ 223 K 66 219 \ filler_s
+r 266 B 58 270 r noofrecs
+M 311 C 114 309 M scripcode
+N 970 D 44 922 c openrate
+O 1056 E 50 -1038 D Prevcloserate
+P 1130 F 24 -1112 E highrate
+Q 1220 G 30 -1198 F lowrate
+R 522 H 84 531 R nooftrades
+S 616 I 86 613 S tradedvolume
+T 726 J 88 731 T tradedvalue
+U 1446 K 82 1441 U ltradeqty
+L 1624 B 60 1609 L ltraderate
+M 1537 C 74 1535 M CloseRate
+N 1770 D 232 -1743 C Reserved
+O 1866 E 238 -1838 D IndicativeEqPrice
+P 1848 F 240 -1805 E IndicativeEqQuantity
+N 1632 G 234 1627 N ReserveField
+R 1986 H 228 -1955 G totbuyqty_l
+S 2069 I 258 -2049 H totsellqty_l
+K 1245 J 152 1251 K unit_c
+L 1311 K 151 1317 L trend
+C 1387 B 174 1385 C sixlakflag_c
+D 1465 C 169 1463 D Filler_c
+N 2580 D 164 -2554 C lowercktlmt
+O 2671 E 170 -2627 D uppercktlmt
+P 2730 F 176 -2696 E weightedavg
+X 1702 G 246 1687 X MarketType
+Y 1806 H 254 1825 Y SessionNo
+J 1958 I 254 1930 J datetime
+K 2037 J 229 2045 K datetime
+L 2120 K 240 2126 L datetime
+C 2205 B 219 2213 C LTPMillisec
+D 2424 C 224 2381 D ReserveField
+U 2560 D 212 2565 U ReserveField
+V 2710 E 336 2705 V noofpricepts
+P 3568 F 364 3509 i buyrate1
+Q 89 G 291 88 G buyqty1
+R 94 H 298 139 H noofBidBuy1
+S 150 I 301 146 I FillerBuy1
+T 26 J 308 12 W sellrate1
+U 86 K 315 70 X sellqty1
+L 142 B 322 132 O noofBidSell1
+M 165 C 325 198 P FillerSell1
+N 28 D 332 6 D buyrate2
+O 91 E 339 77 E buyqty2
+P 110 F 346 148 F noofBidBuy2
+Q 188 G 349 171 G FillerBuy2
+R 54 H 356 25 U sellrate2
+S 77 I 363 107 V sellqty2
+T 154 J 370 130 W noofBidSell2
+U 190 K 373 219 X FillerSell2
+L 42 B 380 10 B buyrate3
+M 63 C 387 96 C buyqty3
+N 158 D 394 131 D noofBidBuy3
+O 192 E 397 224 E FillerBuy3
+P 46 F 404 8 S sellrate3
+Q 81 G 411 104 T sellqty3
+R 178 H 418 145 U noofBidSell3
+S 226 I 421 248 V FillerSell3
+T 66 J 428 21 J buyrate4
+U 99 K 435 129 K buyqty4
+L 142 B 442 174 B noofBidBuy4
+M 260 C 445 217 C FillerBuy4
+N 28 D 452 51 Q sellrate4
+O 149 E 459 95 R sellqty4
+P 190 F 466 220 S noofBidSell4
+Q 249 G 469 269 T FillerSell4
+R 76 H 476 23 H buyrate5
+S 120 I 483 144 I buyqty5
+T 174 J 490 198 J noofBidBuy5
+U 311 K 493 254 K FillerBuy5
+L 58 B 500 81 O sellrate5
+M 115 C 507 138 P sellqty5
+N 166 D 514 189 Q noofBidSell5
+O 320 E 517 258 R FillerSell5
+##
+#1925 2
+#U
+L 7 B 25 5 L msgtype
+M 4 C 27 2 M Reserve
+N 23 D 29 23 N Psequence
+V 36 E 55 40 V Ssequence
+W 61 F 47 59 W hour
+X 80 G 39 88 X minute
+Y 113 H 79 111 Y Reserve
+Z 148 I 87 148 Z Reserve
+[ 181 J 63 187 [ Reserve
+\ 216 K 71 224 \ Reserve
+S 265 B 63 263 S Reserve
+T 309 C 119 316 T Reserve
+U 367 D 111 364 U Session
+O 427 E 135 428 O Reserve
+G 512 F 137 509 G Reserve
+M 560 L 152 562 M Reserve
+I 625 H 95 615 I Reserve
+##
+#1922 2
+#U
+L 6 B 22 5 L msgtyp
+U 4 K 24 1 U msgtag
+z 19 J 26 21 z noofrecs
+V 36 E 46 31 V querytype
+[ 50 J 42 53 [ alerttype
+` 78 O 38 71 ` filler
+T 104 J 74 105 T tmcode
+S 143 I 84 139 S instcode
+\ 200 R 62 202 \ filler
+[ 258 Q 64 251 [ percntge
+M 332 F 50 337 M totalcolltrl
+J 445 C 128 435 J utilzdcolltl
+Q 590 J 142 596 Q unutlzdcolltl
+N 724 G 140 725 N filler
+_ 898 N 42 901 _ filler
+Z 995 I 46 991 Z capstatus
+_ 1102 N 58 1092 _ capstatusnew
+Z 1197 I 54 1203 Z clitype
+_ 1298 N 58 1302 _ filler
+d 1421 S 78 1407 d filler
+U 1528 D 74 1534 U filler
+Z 1655 I 70 1645 Z filler
+E 1765 D 234 1773 E segtype
+H 1886 G 241 1867 H rrmstatus
+K 1995 J 216 1990 K status
+N 2081 M 219 2101 N flag
+Q 2205 P 222 2189 Q prodtype
+J 2304 I 269 2315 J year
+M 2413 L 276 2416 M month
+P 2524 O 271 2527 P day
+I 2645 H 258 2640 I hour
+L 2768 K 249 2763 L min
+E 2901 D 176 2888 E sec
+H 3036 G 179 3023 H filler
+K 3104 J 166 3121 K replymsg
+L 4646 K 108 4622 L cpcode
+I 5248 H 95 5260 I clientid
+N 5819 M 89 5831 N filler
+##
+#1923 2
+#U
+L 7 B 23 5 L msgtype
+O 2 E 25 2 O NoOfRecord
+R 25 H 27 21 R msgtag
+##
+#1197 2
+#U
+L 7 B 97 5 L msgtype
+U 2 K 99 2 U NoOfRecord
+T 23 J 101 21 T msgtag
+##
+#1113 2
+#U
+L 7 B 13 5 L msgtyp
+U 7 E 15 2 U noofRec
+R 23 H 17 21 R msgtag
+\ 39 K 43 40 \ index
+I 62 H 35 59 I hr
+M 76 L 30 80 M min
+##
+#1114 2
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S NoOfRecord
+P 24 F 18 22 P msgtag
+##
+#1195 2
+#U
+L 7 B 95 5 L msgtyp
+S 7 C 97 2 S noofRec
+N 25 D 99 22 N traderid
+O 34 E 125 36 O scripcode
+P 71 F 103 69 P tradeid
+H 111 G 105 106 H newclient
+I 198 H 99 197 I buyorsell
+O 241 N 106 238 O filler
+Q 303 J 115 304 Q transactid
+\ 403 K 121 404 \ newca
+S 487 B 107 490 S filler
+##
+#21601 2
+#U
+L 7 B 1 5 L msgtype_l
+W 8 G 3 2 W noofrecs
+V 23 L 5 22 V msgtag
+Q 35 G 31 34 Q scripcode
+V 71 L 9 70 V id6a7a_l
+Q 104 G 11 98 Q bankormembercode_l
+V 151 L 61 155 V qty_l
+X 207 Q 55 206 X Value_l
+Z 295 P 21 294 Z tradeid_l
+L 361 K 31 355 L contdate_ca
+D 514 C 16 518 D buyorsell_c
+F 570 E 119 562 F clientid_ca
+I 784 H 9 776 I Filler
+K 847 J 16 860 K confflag_c
+M 928 L 23 925 M dayflag_c
+O 1017 N 26 1008 O delvmethod_c
+Q 1092 P 37 1099 Q transactioncode_c
+S 1171 R 36 1156 S comment_ca
+K 1613 J 55 1632 K contractno_ca
+R 2210 Q 7 2199 R settdate_ca
+J 2560 I 8 2555 J settgroup_ca
+D 2739 C 253 2747 D scripgroup_ca
+H 2930 G 2 2930 H fill
+Z 3087 I 13 3082 Z settno_s
+M 3300 L 25 3277 M isincode_ca
+Q 3727 P 4 3748 Q fill
+R 3911 H 11 3898 R physicalqty_l
+W 4189 M 57 4168 W dmatnsdlqty_l
+\ 4431 R 55 4454 \ dmatcdsqty_l
+^ 4727 M 13 4698 ^ Typeofdeal_s
+W 4921 F 17 4948 W filler_s
+M 5163 I 29 5152 M Trdfiller_l
+##
+#21602 2
+#U
+L 6 B 2 5 L msgtyp
+U 4 K 4 1 U noofrecs
+T 24 J 6 23 T tag
+##
+#21603 2
+#U
+L 7 B 3 5 L msgtype_l
+U 7 E 5 2 U noofrecs
+R 25 H 7 21 R msgtag
+U 37 K 33 36 U scripcode
+X 73 N 11 72 X id6a7a_l
+Q 99 G 13 100 Q bankormembercode_l
+T 153 J 63 150 T qty_l
+T 209 M 57 208 T Value_l
+\ 297 R 23 296 \ tradeid_l
+L 363 K 33 357 L contdate_ca
+F 516 E 18 520 F buyorsell_c
+J 572 I 121 564 J clientid_ca
+G 772 F 11 778 G Filler_c
+K 849 J 18 848 K confflag_c
+O 930 N 25 927 O dayflag_c
+I 1019 H 28 1010 I delvmethod_c
+M 1094 L 39 1101 M transactioncode_c
+Q 1154 P 38 1158 Q comment_ca
+K 1615 J 57 1615 K contractno_ca
+T 2212 S 9 2201 T settdate_ca
+D 2562 C 10 2557 D settgroup_ca
+D 2741 C 255 2749 D scripgroup_ca
+N 2932 M 4 2932 N fill
+X 3089 G 15 3084 X settno_s
+O 3302 N 27 3279 O isincode_ca
+O 3729 N 6 3750 O fill
+R 3913 H 13 3900 R physicalqty_l
+U 4191 K 59 4170 U dmatnsdlqty_l
+X 4433 N 57 4456 X dmatcdsqty_l
+b 4729 Q 15 4700 b Typeofdeal_s
+U 4923 D 19 4950 U filler_s
+##
+#1100 2
+#U
+L 6 B 0 5 L msgtyp
+M 4 C 2 1 M msgtag
+N 22 D 4 23 N bankcode
+u 39 E 30 39 u noofRec
+W 58 F 22 59 W filler
+Q 87 G 14 87 Q memberid
+I 87 H 48 81 I membername
+J 446 I 23 449 J accno
+K 627 J 126 626 K date
+L 712 K 121 713 L date
+C 811 B 108 800 C date
+D 900 C 19 901 D date
+E 995 D 26 992 E date
+F 1085 E 29 1089 F date
+M 1182 F 0 1174 M amount
+##
+#1399 2
+#U
+L 7 B 99 5 L msgtyp
+S 3 I 101 2 S noofrecs
+P 25 F 103 22 P tag
+##
+#1397 2
+#U
+L 7 B 97 5 L msgtyp
+U 4 K 99 2 U msgtag
+T 23 J 101 23 T bankcode
+J 17 I 127 13 J bankname
+H 218 G 142 216 H fillerca
+y 287 I 135 288 y noofRec
+_ 353 N 127 355 _ filler
+S 420 I 119 422 S memberid
+S 562 R 209 554 S membername
+Q 930 P 192 938 Q accno
+G 1225 F 167 1223 G fillerca
+##
+#1398 2
+#U
+L 6 B 98 5 L msgtyp
+O 2 E 100 1 O noofrecs
+R 24 H 102 21 R tag
+##
+#2021 2
+#U
+L 7 B 21 5 L msgtyp
+Q 4 G 23 2 Q sequenceno
+V 23 L 25 23 V filler_l
+X 37 G 51 40 X filler_s
+[ 61 J 43 60 [ crrHr
+^ 85 M 35 88 ^ crrMi
+a 113 P 75 116 a crrSec
+Z 145 I 83 148 Z filler_s
+] 177 L 59 184 ] filler_s
+` 224 O 67 220 ` filler_s
+x 267 H 59 271 x noofrecs
+S 312 K 115 310 S scripcode
+R 1019 H 49 943 g openrate
+S 1101 I 47 -1089 H Prevcloserate
+T 1187 J 21 -1167 I highrate
+U 1273 K 35 -1257 J lowrate
+X 587 N 89 596 X nooftrades
+S 693 I 99 690 S tradedvolume
+X 799 N 85 804 X tradedvalue
+U 1531 K 55 1526 U ltradeqty
+P 1705 F 65 1690 P ltraderate
+S 1614 I 71 1612 S CloseRate
+R 1859 H 229 -1830 G Reserved
+S 1951 I 243 -1929 H IndicativeEqPrice
+P 1945 F 213 -1900 E IndicativeEqQuantity
+V 1733 O 231 1728 V ReserveField
+R 2091 H 225 -2058 G totbuyqty_l
+S 2186 I 263 -2156 H totsellqty_l
+S 1358 R 173 1364 S unit_c
+U 1428 T 180 1434 U trend
+C 1508 B 155 1506 C sixlakflag_c
+E 1590 D 158 1588 E Filler_c
+R 2709 H 169 -2681 G lowercktlmt
+S 2796 I 167 -2758 H uppercktlmt
+T 2867 J 173 -2831 I weightedavg
+Z 1843 I 251 1828 Z MarketType
+] 1951 L 259 1970 ] SessionNo
+P 2107 O 251 2079 P datetime
+R 2190 Q 242 2198 R datetime
+T 2277 S 229 2283 T datetime
+L 2366 K 224 2374 L LTPMillisec
+F 2546 E 221 2546 F ReserveField
+Y 2729 H 209 2691 Y ReserveField
+\ 2883 K 341 2878 \ noofpricepts
+T 3745 J 369 3658 m buyrate1
+R 43 H 292 89 H buyqty1
+T 95 J 299 93 J noofBidBuy1
+V 151 L 302 147 L FillerBuy1
+T 27 J 309 13 W sellrate1
+V 87 L 316 71 Y sellqty1
+N 143 D 323 133 Q noofBidSell1
+P 166 F 326 199 S FillerSell1
+N 29 D 333 7 D buyrate2
+P 92 F 340 78 F buyqty2
+R 111 H 347 149 H noofBidBuy2
+T 189 J 350 172 J FillerBuy2
+R 55 H 357 26 U sellrate2
+T 78 J 364 108 W sellqty2
+V 155 L 371 131 Y noofBidSell2
+X 191 N 374 220 [ FillerSell2
+L 43 B 381 11 B buyrate3
+N 64 D 388 97 D buyqty3
+P 159 F 395 132 F noofBidBuy3
+R 193 H 398 225 H FillerBuy3
+P 47 F 405 9 S sellrate3
+R 82 H 412 105 U sellqty3
+T 179 J 419 146 W noofBidSell3
+V 227 L 422 249 Y FillerSell3
+T 67 J 429 22 J buyrate4
+V 100 L 436 130 L buyqty4
+N 143 D 443 175 D noofBidBuy4
+P 261 F 446 218 F FillerBuy4
+N 29 D 453 52 Q sellrate4
+P 150 F 460 96 S sellqty4
+R 191 H 467 221 U noofBidSell4
+T 250 J 470 270 W FillerSell4
+R 77 H 477 24 H buyrate5
+T 121 J 484 145 J buyqty5
+V 175 L 491 199 L noofBidBuy5
+X 312 N 494 255 N FillerBuy5
+L 59 B 501 82 O sellrate5
+N 116 D 508 139 Q sellqty5
+P 167 F 515 190 S noofBidSell5
+R 321 H 518 259 U FillerSell5
+##
+#1927 2
+#U
+L 7 B 27 5 L msgtyp
+L 8 K 29 5 L LastFragment
+J 16 I 36 11 J MassActionReason
+H 2 G 47 10 H timestamp
+I 105 H 29 109 I Pad2
+T 136 M 29 134 T scripcode
+T 229 J 27 223 T productID
+S 287 I 29 292 S Filler
+\ 365 R 55 358 \ Filler
+[ 440 Q 33 444 [ Filler
+W 527 F 35 525 W PartitionID
+{ 600 K 143 600 { noofrecs_l
+M 691 F 139 684 M orderid_l
+T 849 M 41 850 T filler
+##
+#1087 2
+#U
+L 7 B 87 5 L msgtyp
+L 8 K 89 5 L LastFragment
+J 16 I 96 11 J MassActionReason
+H 2 G 107 10 H timestamp
+I 105 H 89 109 I Pad2
+T 136 M 89 134 T scripcode
+T 229 J 87 223 T productID
+S 293 I 89 292 S Filler
+\ 365 R 115 364 \ Filler
+[ 447 Q 93 444 [ Filler
+W 527 F 95 532 W PartitionID
+{ 605 K 203 600 { noofrecs_l
+M 691 F 199 689 M orderid_l
+T 849 M 101 850 T filler
+##
+#2018 2
+#U
+L 6 B 18 5 L msgtype
+U 8 E 20 1 U NoOfRecord
+R 24 H 22 23 R ScripCode
+U 37 K 48 35 U OpenRate
+X 72 N 26 72 X HighRate
+Q 100 G 28 99 Q LowRate
+T 152 J 78 151 T ClosingRate
+W 196 M 72 195 W Qty
+W 270 P 34 267 W Value
+L 368 K 48 368 L dttime
+K 415 J 39 415 K dttime
+J 468 I 122 464 J dttime
+I 521 H 117 519 I dttime
+##
+#9050 2
+#U
+L 6 B 50 5 L msgnum
+M 4 C 52 1 M OrderRate
+N 24 D 54 23 N maxSlots
+O 34 E 80 35 O filler_l
+W 66 F 58 67 W filler_s
+X 100 G 62 91 X filler_s
+##
+#9051 2
+#U
+L 7 B 51 5 L msgnum
+Q 2 G 53 2 Q OrderRate
+V 25 L 55 21 V maxSlots
+Q 35 G 81 36 Q filler_l
+] 67 L 59 68 ] filler_s
+` 94 O 63 92 ` filler_s
+##
+#50 2
+#U
+L 6 B 50 5 L msgnum
+M 4 C 52 1 M OrderRate
+N 24 D 54 23 N maxSlots
+O 34 E 80 35 O filler_l
+W 66 F 58 67 W filler_s
+X 95 G 62 91 X filler_s
+##
+#51 2
+#U
+L 7 B 51 5 L msgnum
+Q 2 G 53 2 Q OrderRate
+V 25 L 55 21 V maxSlots
+Q 35 G 81 36 Q filler_l
+] 67 L 59 68 ] filler_s
+` 96 O 63 92 ` filler_s
+##
+#5000 2
+#U
+L 6 B 0 5 L msgnum
+M 4 C 2 1 M memberid
+N 22 D 4 23 N OffsetPrev
+O 34 E 30 33 O OffsetCur
+P 72 F 8 69 P ApplOffset
+N 112 G 10 111 N GwSec
+O 162 H 56 163 O GwMin
+P 251 I 14 245 P GwHr
+Q 362 J 28 366 Q GwMinmin
+R 484 K 2 477 R GwMinmax
+L 614 B 0 611 L TraderCount
+M 718 C 2 717 M TopSlotVal
+K 828 D 12 833 K TotalOrderCount
+O 991 E 2 987 O TradeCount
+M 1138 F 4 1134 M NoOfSecsActive
+N 1316 G 2 1321 N NwSec
+O 1560 H 0 1547 O NwMin
+P 1765 I 14 1775 P NwHr
+Q 2026 J 28 2028 Q NwMinmin
+R 2276 K 10 2273 R NwMinmax
+I 2576 B 248 2571 I ImlReqSec
+J 2859 C 246 2855 J ImlReqMin
+K 3186 D 20 3186 K ImlLReqHr
+L 3490 E 18 3497 L ImlReqMinmin
+M 3858 F 48 3849 M ImlReqMinmax
+N 4199 G 62 4201 N ImlRepSec
+O 4602 H 44 4590 O ImlRepMin
+P 4974 I 26 4977 P ImlRepHr
+Q 5406 J 104 5397 Q ImlRepMinmin
+R 5803 K 102 5813 R ImlRepMinmax
+L 6254 B 100 6254 L TPSSndFailCount
+M 6587 C 110 6577 M NTASndFailCount
+##
+#10019 2
+#U
+L 7 B 19 5 L MsgType
+S 4 I 21 2 S msgtag
+W 19 F 23 21 W ReplyCode
+V 38 E 43 32 V SessionNo
+O 31 N 39 29 O ReplyText
+##
+#2026 2
+#U
+L 6 B 26 5 L msgtyp
+Q 3 G 28 1 Q filler_l
+V 24 L 30 22 V filler_l
+X 37 G 56 41 X filler_s
+[ 60 J 48 60 [ Hour
+^ 83 M 40 87 ^ Minute
+a 110 P 80 114 a Second
+Z 141 I 88 145 Z Millisecond
+] 182 L 64 180 ] filler_s
+` 218 O 72 225 ` filler_s
+x 272 H 64 265 x noofrecs
+U 317 K 120 315 U scripcode
+P 400 F 130 400 P OpenRate
+U 467 K 132 475 U Prevcloserate
+P 576 F 150 566 P highrate
+U 661 K 144 667 U lowrate
+Z 784 P 106 776 Z nooftrades
+U 894 K 108 891 U tradedvolume
+Z 1020 P 110 1025 Z tradedvalue
+U 1148 K 104 1143 U ltradeqty
+P 1288 F 82 1295 P ltraderate
+U 1428 K 84 1427 U CloseRate
+G 1597 F 230 1586 G unit_c
+W 1686 M 221 1694 W lowercktlmt
+R 1878 H 247 1854 R uppercktlmt
+W 2032 M 225 2054 W weightedavg
+Y 2224 H 227 2210 Y MarketType
+\ 2374 K 271 2358 \ SessionNo
+O 2511 N 267 2517 O LTPHour
+L 2624 K 270 2626 L LTPMinute
+I 2743 H 265 2741 I LTPSecond
+F 2866 E 256 2864 F LTPMillisec
+##
+#2300 2
+#U
+L 6 B 0 5 L msgtyp
+J 16 C 2 13 J SendingTime
+N 30 D 0 31 N filler_l
+O 54 E 2 53 O MatchingEngineTradeDate
+P 88 F 12 85 P TradeServicesTradeDate
+Q 130 G 6 127 Q OrderServicesTradeDate
+Y 172 H 56 175 Y PartitionId
+J 218 I 52 214 J MatchingEngineStatus
+K 251 J 47 253 K TradeManagerStatus
+L 292 K 22 288 L OrderManagerStatus
+C 341 B 29 331 C LastFragment
+D 389 C 96 382 D Filler_c
+##
+#1091 2
+#U
+L 7 B 91 5 L msgtyp
+W 8 G 93 2 W noofrecs_l
+V 25 L 95 23 V scripcode_l
+N 47 G 121 48 N quoteid_l
+P 91 F 103 86 P bidrate_l
+U 132 K 97 130 U bidrepqty_l
+Z 177 P 147 179 Z bidpendqty_l
+U 232 K 101 232 U bidavaqty_l
+Z 295 P 111 295 Z bidltid_l
+U 368 K 121 366 U offerrate_l
+P 457 F 107 447 P offerrepqty_l
+U 546 K 205 544 U offerpendqty_l
+P 643 F 215 641 P offeravaqty_l
+U 745 K 209 746 U offerltid_l
+P 849 F 195 856 P quotetag_l
+L 966 K 117 963 L dttime
+N 1054 M 124 1043 N dttime
+P 1133 O 127 1133 P dttime
+R 1220 Q 138 1214 R dttime
+T 1315 S 145 1303 T dttime
+L 1396 K 152 1400 L dttime
+G 1484 C 147 1482 G filler
+G 1609 F 295 1607 G buyclient_ca
+J 1938 I 313 1932 J sellclient_ca
+V 2335 L 331 2325 V buycustcode_l
+Q 2509 G 333 2522 Q sellcustcode_l
+] 2731 L 335 2718 ] buycaclass_s
+` 2884 O 291 2888 ` sellcaclass_s
+Y 3045 R 287 3051 Y LocId_ll
+##
+#1092 2
+#U
+L 6 B 92 5 L msgtyp
+[ 6 K 94 1 [ noofrecs_l
+T 22 J 96 21 T scripcode_l
+P 48 I 122 45 P orderid_l
+P 86 F 104 87 P rate_l
+Y 126 O 98 125 Y originalqty_l
+X 178 N 148 173 X pendqty_l
+W 233 M 102 233 W retention_l
+V 296 L 112 296 V ordertag_l
+U 369 K 122 367 U ltid_l
+K 443 J 108 443 K type_c
+D 496 C 203 497 D buyorsell_c
+G 555 F 194 552 G dttime
+J 624 I 189 613 J dttime
+M 679 L 192 684 M dttime
+P 740 O 199 741 P dttime
+I 815 H 174 804 I dttime
+L 877 K 177 881 L dttime
+O 946 N 180 942 O clientid_ca
+] 1222 S 142 1233 ] custcode_l
+Y 1374 H 152 1363 Y caclass_s
+G 1485 C 148 1483 G filler
+R 1602 H 296 1600 R mINqTY
+N 1775 G 290 1769 N LocId
+##
+#1094 2
+#U
+L 6 B 94 5 L msgtyp
+Y 8 I 96 1 Y noofrecs_l
+P 24 F 98 23 P scripcode_l
+T 50 M 124 47 T orderid_l
+P 88 F 106 89 P rate_l
+W 128 M 100 127 W originalqty_l
+T 180 J 150 175 T pendqty_l
+[ 235 Q 104 235 [ retention_l
+X 298 N 114 298 X ordertag_l
+U 371 K 124 369 U ltid_l
+I 445 H 110 445 I type_c
+D 498 C 205 499 D buyorsell_c
+I 557 H 196 554 I dttime
+N 626 M 191 615 N dttime
+I 681 H 194 686 I dttime
+N 742 M 201 743 N dttime
+I 817 H 176 806 I dttime
+N 879 M 179 883 N dttime
+S 948 R 182 944 S clientid_ca
+[ 1224 Q 144 1235 [ custcode_l
+U 1376 D 154 1365 U caclass_s
+G 1487 C 150 1485 G filler
+V 1604 L 298 1602 V mINqTY
+P 1777 I 292 1771 P LocId
+##
+#1085 2
+#U
+L 7 B 85 5 L msgtyp
+S 8 C 87 2 S noofrecs
+N 23 D 89 23 N scripcode
+O 34 E 115 34 O tradeid
+P 75 F 93 69 P rate_l
+Q 98 G 95 102 Q qty
+R 155 H 145 149 R oppmemberid
+S 199 I 139 198 S opptraderid
+K 264 J 101 261 K datetime
+Q 305 P 108 304 Q datetime
+C 348 B 115 347 C datetime
+I 392 H 182 392 I datetime
+E 442 D 193 438 E datetime
+K 487 J 192 490 K datetime
+G 551 F 199 542 G clientid
+H 767 G 189 763 H transactiontype
+N 824 M 168 830 N buyorsell
+J 868 I 167 870 J OrderTimeStamp
+Q 1311 J 121 1307 Q transactionid
+U 1540 K 119 1530 U transactiontag_l
+L 1693 B 129 1699 L custcode
+T 1852 C 123 1858 T caclass
+U 1985 D 307 1987 U ParID
+L 2136 E 299 2130 V ApplSeqNum
+##
+#1095 2
+#U
+L 7 B 95 5 L msgtyp
+S 6 C 97 2 S noofrecs
+N 25 D 99 21 N scripcode
+O 34 E 125 36 O tradeid
+P 73 F 103 69 P rate_l
+Q 101 G 105 100 Q qty
+R 157 H 155 152 R oppmemberid
+S 200 I 149 200 T opptraderid
+K 264 J 111 262 K datetime
+Q 304 P 118 304 Q datetime
+C 346 B 125 346 C datetime
+I 389 H 192 390 I datetime
+E 438 D 203 435 E datetime
+K 482 J 202 486 K datetime
+G 545 F 209 537 G clientid
+H 760 G 199 757 H transactiontype
+N 834 M 178 823 N buyorsell
+J 878 I 177 880 J OrderTimeStamp
+Q 1321 J 131 1317 Q transactionid
+U 1529 K 129 1540 U transactiontag_l
+L 1703 B 139 1688 L custcode
+T 1862 C 133 1868 T caclass
+H 1995 D 317 1997 H filler
+##
+#1096 2
+#U
+L 6 B 96 5 L msgtyp
+W 7 G 98 1 W noofrecs
+V 22 L 100 22 V Member
+Q 35 G 126 33 Q Trader
+V 74 L 104 70 V scripcode
+Q 102 G 106 101 Q tradeid
+V 150 L 156 153 V rate_l
+[ 201 Q 150 193 [ qty
+V 268 L 112 268 V oppmemberid
+[ 329 Q 114 327 [ opptraderid
+C 407 B 116 407 C datetime
+J 456 I 203 457 J datetime
+G 511 F 194 508 G datetime
+N 561 M 197 565 N datetime
+K 627 J 216 617 K datetime
+H 684 G 215 685 H datetime
+O 766 N 174 757 O clientid
+R 1002 Q 188 1002 R transactiontype
+O 1081 N 183 1075 O buyorsell
+L 1126 K 174 1137 L OrderTimeStamp
+I 1628 B 136 1613 I transactionid
+U 1869 K 134 1871 U transactiontag_l
+P 2046 F 312 2044 P custcode
+\ 2229 K 330 2227 \ caclass
+_ 2356 N 338 2376 _ filler
+##
+#1097 2
+#U
+L 7 B 97 5 L msgtyp
+[ 8 K 99 2 [ noofrecs_l
+T 23 J 101 23 T scripcode_l
+P 48 I 127 46 P slorderid_l
+P 91 F 109 87 P trgrate_l
+Y 131 O 103 130 Y lmtrate_l
+X 175 N 153 178 X qty_l
+W 238 M 107 230 W avaqty_l
+V 301 L 117 301 V retention_l
+U 374 K 127 372 U ordertag_l
+K 448 J 113 448 K type_c
+I 501 H 208 502 I buyorsell_c
+G 560 F 199 557 G dttime
+O 614 N 194 618 O dttime
+M 684 L 197 674 M dttime
+K 745 J 204 746 K dttime
+I 820 H 179 809 I dttime
+Q 882 P 182 886 Q dttime
+O 951 N 185 947 O clientid_ca
+] 1227 S 147 1238 ] custcode_l
+Y 1379 H 157 1368 Y caclass_s
+G 1490 C 153 1488 G filler
+O 1611 H 301 1609 O LocId
+L 1872 E 315 1866 L ActivityTime
+S 2127 L 297 2143 S filler3
+S 2423 I 343 2410 S filler4
+R 2611 H 345 2622 R filler5
+R 2818 Q 299 2798 R Complianceid
+##
+#1132 2
+#U
+L 6 B 32 5 L msgtyp
+\ 5 K 34 7 \ replycode
+J 12 F 42 16 J filler
+U 32 K 58 29 U currsess
+K 30 J 52 27 K replymsg
+##
+#1170 2
+#U
+L 6 B 70 5 L msgtyp
+S 6 C 72 1 S noofrecs_l
+N 24 D 74 21 N scripcode_l
+L 46 E 100 47 L orderid_l
+P 86 F 82 85 P rate_l
+Q 127 G 76 125 Q originalqty_l
+R 176 H 126 174 R pendqty_l
+S 230 I 80 231 S retention_l
+T 294 J 90 293 T ordertag_l
+U 370 K 100 365 U ltid_l
+C 449 B 86 444 C type_c
+D 496 C 181 503 D buyorsell_c
+E 563 D 172 552 E dttime
+F 612 E 167 621 F dttime
+G 677 F 170 672 G dttime
+H 750 G 177 739 H dttime
+I 803 H 152 814 I dttime
+J 879 I 155 869 J dttime
+K 944 J 158 944 K clientid_ca
+U 1237 K 120 1231 U custcode_l
+S 1364 B 130 1378 S caclass_s
+G 1494 C 126 1473 G filler
+N 1608 D 274 1609 N mINqTY
+L 1778 E 268 1775 L LocId
+##
+#1171 2
+#U
+L 7 B 71 5 L msgtyp
+W 7 G 73 2 W noofrecs_l
+V 25 L 75 22 V scripcode_l
+N 47 G 101 48 N quoteid_l
+P 87 F 83 86 P bidrate_l
+U 128 K 77 126 U bidrepqty_l
+Z 177 P 127 175 Z bidpendqty_l
+U 231 K 81 232 U bidavaqty_l
+Z 295 P 91 294 Z bidltid_l
+U 371 K 101 366 U offerrate_l
+P 453 F 87 450 P offerrepqty_l
+U 535 K 185 540 U offerpendqty_l
+P 639 F 195 630 P offeravaqty_l
+U 735 K 189 742 U offerltid_l
+P 849 F 175 846 P quotetag_l
+L 978 K 97 963 L dttime
+N 1044 M 104 1055 N dttime
+P 1137 O 107 1123 P dttime
+R 1220 Q 118 1218 R dttime
+T 1311 S 125 1303 T dttime
+L 1388 K 132 1396 L dttime
+G 1495 C 127 1474 G filler
+G 1617 F 275 1618 G buyclient_ca
+J 1943 I 293 1940 J sellclient_ca
+V 2311 L 311 2330 V buycustcode_l
+Q 2508 G 313 2498 Q sellcustcode_l
+] 2727 L 315 2717 ] buycaclass_s
+` 2877 O 271 2884 ` sellcaclass_s
+Y 3035 R 267 3044 Y LocId_ll
+##
+#1172 2
+#U
+L 6 B 72 5 L msgtyp
+[ 8 K 74 1 [ noofrecs_l
+T 22 J 76 23 T scripcode_l
+P 48 I 102 45 P orderid_l
+P 88 F 84 87 P rate_l
+Y 129 O 78 127 Y originalqty_l
+X 178 N 128 176 X pendqty_l
+W 232 M 82 233 W retention_l
+V 296 L 92 295 V ordertag_l
+U 372 K 102 367 U ltid_l
+K 451 J 88 446 K type_c
+D 498 C 183 505 D buyorsell_c
+G 565 F 174 554 G dttime
+J 614 I 169 623 J dttime
+M 679 L 172 674 M dttime
+P 752 O 179 741 P dttime
+I 805 H 154 816 I dttime
+L 881 K 157 871 L dttime
+O 946 N 160 946 O clientid_ca
+] 1239 S 122 1233 ] custcode_l
+Y 1366 H 132 1380 Y caclass_s
+G 1496 C 128 1475 G filler
+R 1610 H 276 1611 R mINqTY
+N 1780 G 270 1777 N LocId
+##
+#1173 2
+#U
+L 7 B 73 5 L msgtyp
+U 6 E 75 2 U noofrecs_l
+R 23 H 77 21 R scripcode_l
+R 49 K 103 46 R slorderid_l
+P 89 F 85 88 P trgrate_l
+S 130 I 79 128 S lmtrate_l
+V 179 L 129 177 V qty_l
+Y 233 O 83 234 Y avaqty_l
+\ 297 R 93 296 \ retention_l
+U 373 K 103 368 U ordertag_l
+E 452 D 89 447 E type_c
+I 499 H 184 506 I buyorsell_c
+M 566 L 175 555 M dttime
+G 615 F 170 624 G dttime
+K 680 J 173 675 K dttime
+O 736 N 180 742 O dttime
+I 806 H 155 800 I dttime
+M 882 L 158 872 M dttime
+Q 947 P 161 947 Q clientid_ca
+W 1240 M 123 1234 W custcode_l
+W 1367 F 133 1381 W caclass_s
+G 1474 C 129 1476 G filler
+Q 1615 J 277 1593 Q LocId
+##
+#10004 2
+#U
+L 6 B 4 5 L msgtyp
+Y 9 I 6 1 Y noofrecs
+P 22 F 8 23 P msgtag
+W 38 M 34 33 W scripcode_l
+##
+#10005 2
+#U
+L 7 B 5 5 L msgtyp
+S 5 C 7 2 S noofrecs
+N 23 D 9 21 N msgtag
+V 36 E 35 40 V auctionno
+J 59 F 27 59 J filler
+Q 88 G 19 88 Q scripcode_l
+R 131 H 53 127 R rate
+S 180 I 55 178 S offqty
+T 235 J 49 235 T hightestoffrate
+U 300 K 27 298 U selqty
+L 375 B 29 371 L standardrate
+M 454 C 111 454 M closeoutrate
+E 551 D 105 549 E clientid_ca
+F 727 E 123 733 F scripname
+L 976 K 22 964 L delytype
+##
+#10006 2
+#U
+L 6 B 6 5 L msgtyp
+W 6 G 8 1 W noofrecs_l
+V 24 L 10 22 V tag
+X 37 G 36 41 X auctionno
+N 60 J 28 60 N filler
+N 84 M 20 86 N type_c
+M 127 L 61 129 M scripname
+U 237 K 16 235 U bdcno_l
+Z 300 P 26 300 Z scripcode_l
+U 373 K 36 371 U qty_l
+P 456 F 22 452 P auctionrate_l
+U 543 K 120 543 U auctioncommvalue_l
+P 640 F 130 638 P debit_l
+U 735 K 124 743 U standardrate
+P 852 F 110 846 P closeoutrate
+\ 970 K 32 969 \ debitpaise_s
+_ 1072 N 40 1069 _ creditpaise_s
+[ 1166 Q 40 1169 [ credit_l
+V 1308 L 42 1313 V bankcode_l
+R 1428 Q 68 1423 R bankname_ca
+##
+#10007 2
+#U
+L 7 B 7 5 L msgtyp
+[ 7 K 9 2 [ noofrecs_l
+T 25 J 11 23 T tag
+Z 38 I 37 42 Z auctionno
+R 61 N 29 61 R filler
+S 90 I 21 90 S scripcode_l
+R 133 H 55 129 R oppmemid_l
+R 139 Q 57 135 R oppmemname
+P 526 O 120 524 P scripname
+U 714 Q 127 708 U filler
+S 811 B 115 811 S subid_s
+K 916 G 23 912 K filler
+V 1025 L 35 1023 V qty_l
+U 1152 K 29 1160 U deliverorderid_l
+T 1301 J 15 1295 T bdcno_l
+S 1457 I 65 1452 S standardrate
+I 1631 H 11 1624 I clientid_ca
+N 1920 M 29 1921 N flag_c
+L 2046 K 36 2045 L delvtype_ca
+W 2213 M 13 2208 W bankcode_l
+C 2401 B 7 2392 C bankname_ca
+##
+#10008 2
+#U
+L 6 B 8 5 L msgtyp
+U 7 E 10 1 U noofrecs_l
+R 22 H 12 21 R tag
+U 37 K 38 33 U scripcode
+X 70 N 16 72 X offerid_l
+Q 103 G 18 97 Q rate_l
+T 150 J 68 154 T qty_l
+W 194 M 62 193 W offertag_l
+Q 267 P 24 256 Q datetime
+P 307 O 31 307 P datetime
+E 343 D 38 349 E datetime
+D 397 C 105 387 D datetime
+M 447 L 116 443 M datetime
+L 485 K 115 495 L datetime
+K 540 J 122 538 K delvtype_ca
+H 610 G 122 605 H clientid_ca
+##
+#10009 2
+#U
+L 7 B 9 5 L msgtyp
+Y 6 I 11 2 Y noofrecs_l
+P 23 F 13 22 P tag
+^ 40 M 39 40 ^ auctionno
+P 57 L 31 63 P filler
+U 92 K 23 86 U scripcode_l
+R 127 H 57 131 R bdcno_l
+Y 175 O 59 174 Y qtyauctioned_l
+V 239 L 53 230 V qtyclosedout_l
+] 304 S 31 302 ] aucrate_l
+P 367 F 33 375 P closeoutrate
+D 451 C 115 437 D scripname
+O 650 K 134 650 O filler
+##
+#10010 2
+#U
+L 6 B 10 5 L msgtyp
+S 7 C 12 1 S noofrecs_l
+N 24 D 14 23 N tag
+V 36 E 40 41 V auctionno
+J 58 F 32 59 J filler
+H 83 G 24 82 H buysellflag_c
+I 109 H 63 100 I entltype_ca
+S 140 I 72 139 S scripcode_l
+T 198 J 50 199 T oppmemberid_l
+L 215 K 52 212 L username_ca
+C 699 B 131 702 C scripname
+G 906 C 26 903 G filler
+U 1008 D 38 1011 U reason_s
+I 1127 E 34 1117 I filler
+P 1248 F 22 1242 P bdcnumber_l
+Q 1392 G 16 1387 Q closingrate_l
+R 1544 H 10 1555 R entlrate_l
+##
+#10011 2
+#U
+L 7 B 11 5 L msgtype
+W 2 G 13 2 W noofrecs
+V 25 L 15 21 V msgtag
+X 37 G 41 42 X aucno
+[ 59 J 33 60 [ settno
+N 95 M 25 96 N noticeno
+Z 177 P 67 174 Z scripcode
+U 233 K 21 232 U cutoffrate
+Z 295 P 31 296 Z hawalarate
+U 367 K 41 366 U closingrate
+P 449 F 27 446 P closeoutrate
+U 535 K 125 536 U FloorPrice
+P 631 F 135 630 P aucqty
+U 740 K 129 734 U mktlot
+W 851 F 115 849 W tick
+J 951 I 111 954 J scripid
+M 1202 L 53 1211 M scripname
+Q 1497 P 60 1484 Q groupname
+##
+#10012 2
+#U
+L 6 B 12 5 L msgtyp
+U 3 K 14 1 U memberid_l;
+T 22 J 16 22 T traderid_l;
+S 36 I 42 33 S termid_l;
+R 74 H 20 71 R noofrecs_l
+Q 100 G 22 101 Q tag
+##
+#10500 2
+#U
+L 6 B 0 5 L msgtyp
+M 2 C 2 1 M memberid_l;
+N 22 D 4 21 N traderid_l;
+O 34 E 30 33 O termid_l;
+P 70 F 8 69 P noofrecs_l
+Q 98 G 10 97 Q tag
+##
+#10501 2
+#U
+L 7 B 1 5 L msgtyp
+Q 3 G 3 2 Q memberid_l;
+V 23 L 5 22 V traderid_l;
+Q 35 G 31 34 Q traderid_l;
+V 71 L 9 70 V noofrecs_l
+Q 99 G 11 98 Q tag
+##
+#10901 2
+#U
+L 7 B 1 5 L msgtyp
+X 6 G 3 8 X cursession_s
+[ 13 J 11 17 N filler
+##
+#20010 2
+#U
+L 6 B 10 5 L msgtyp
+M 2 C 12 1 M scripcode_l
+E 21 D 14 16 E type
+F 30 E 37 33 F filler
+V 51 F 30 53 V noofrecs
+Q 90 G 24 85 Q msgtag
+O 116 H 58 117 O orderid
+S 197 I 64 195 S qty
+T 262 J 26 264 T rate
+##
+#20500 2
+#U
+L 6 B 0 5 L msgtyp
+M 3 C 2 1 M noofrecs_l
+N 22 D 4 22 N tag
+##
+#21501 2
+#U
+L 7 B 1 5 L msgtype_l
+W 7 G 3 2 W noofrecs
+V 23 L 5 21 V msgtag
+Q 35 G 31 34 Q scripcode
+V 73 L 9 70 V id6a7a_l
+Q 102 G 11 100 Q bankormembercode_l
+V 155 L 61 153 V qty_l
+X 206 Q 55 210 X Value_l
+Z 295 P 21 293 Z tradeid_l
+L 360 K 31 355 L contdate_ca
+D 522 C 16 517 D buyorsell_c
+F 574 E 119 570 F clientid_ca
+I 782 H 9 780 I Filler
+K 852 J 16 858 K confflag_c
+M 940 L 23 930 M dayflag_c
+O 1019 N 26 1020 O delvmethod_c
+Q 1100 P 37 1101 Q transactioncode_c
+S 1166 R 36 1164 S comment_ca
+K 1613 J 55 1627 K contractno_ca
+R 2215 Q 7 2199 R settdate_ca
+J 2548 I 8 2560 J settgroup_ca
+D 2754 C 253 2735 D scripgroup_ca
+H 2950 G 2 2945 H fill
+Z 3087 I 13 3102 Z settno_s
+M 3304 L 25 3277 M isincode_ca
+Q 3735 P 4 3752 Q fill
+R 3923 H 11 3906 R physicalqty_l
+W 4176 M 57 4180 W dmatnsdlqty_l
+\ 4451 R 55 4441 \ dmatcdsqty_l
+^ 4720 M 13 4718 ^ Typeofdeal_s
+W 4949 F 17 4941 W filler_s
+M 5162 I 29 5180 M Trdfiller_l
+##
+#21502 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#21503 2
+#U
+L 7 B 3 5 L msgtype_l
+U 9 E 5 2 U noofrecs
+R 25 H 7 23 R msgtag
+U 37 K 33 36 U scripcode
+X 75 N 11 72 X id6a7a_l
+Q 104 G 13 102 Q bankormembercode_l
+T 157 J 63 155 T qty_l
+T 208 M 57 212 T Value_l
+\ 297 R 23 295 \ tradeid_l
+L 362 K 33 357 L contdate_ca
+F 524 E 18 519 F buyorsell_c
+J 563 I 121 572 J clientid_ca
+G 784 F 11 769 G Filler_c
+K 854 J 18 860 K confflag_c
+O 942 N 25 932 O dayflag_c
+I 1021 H 28 1022 I delvmethod_c
+M 1102 L 39 1103 M transactioncode_c
+Q 1168 P 38 1166 Q comment_ca
+K 1615 J 57 1629 K contractno_ca
+T 2217 S 9 2201 T settdate_ca
+D 2550 C 10 2562 D settgroup_ca
+D 2756 C 255 2737 D scripgroup_ca
+N 2952 M 4 2947 N fill
+X 3089 G 15 3104 X settno_s
+O 3280 N 27 3279 O isincode_ca
+O 3737 N 6 3728 O fill
+R 3925 H 13 3908 R physicalqty_l
+U 4178 K 59 4182 U dmatnsdlqty_l
+X 4453 N 57 4443 X dmatcdsqty_l
+b 4722 Q 15 4720 b Typeofdeal_s
+U 4951 D 19 4943 U filler_s
+##
+#24001 2
+#U
+L 7 B 1 5 L msgtyp
+Q 3 G 3 2 Q termid_l
+M 20 L 5 17 M date
+O 29 N 28 30 O date
+G 44 F 19 41 G date
+I 61 H 22 58 I date
+K 76 J 41 77 K date
+M 99 L 40 94 M date
+R 113 N 63 122 R filler
+R 204 Q 39 194 R message_ca
+##
+#24002 2
+#U
+L 6 B 2 5 L msgtyp
+U 4 K 4 1 U termid_l
+K 21 J 6 18 K date
+N 30 M 29 31 N date
+G 45 F 20 42 G date
+J 62 I 23 59 J date
+M 77 L 42 78 M date
+P 100 O 41 95 P date
+V 114 R 64 123 V filler
+N 194 M 40 195 N message_ca
+##
+#24003 2
+#U
+L 7 B 3 5 L msgtyp
+O 2 E 5 2 O termid_l
+I 22 H 7 16 I date
+M 31 L 30 32 M date
+G 46 F 21 43 G date
+K 56 J 24 60 K date
+O 78 N 43 72 O date
+S 92 R 42 96 S date
+P 115 L 65 115 P filler
+T 195 S 41 196 T message_ca
+##
+#1520 2
+#U
+L 6 B 20 5 L msgtyp
+M 4 C 22 1 M noofrecs
+N 22 D 24 23 N tag
+##
+#1088 2
+#U
+L 6 B 88 5 L msgtyp
+O 4 E 90 1 O noofrecs
+R 22 H 92 23 R tag
+##
+#1521 2
+#U
+L 7 B 21 5 L msgtyp
+W 6 G 23 2 W noofrecs
+V 23 L 25 21 V scripcode
+Q 35 G 51 34 Q tradeid
+V 73 L 29 70 V rate_l
+Q 100 G 31 100 Q qty
+V 151 L 81 151 V oppmemberid
+[ 194 Q 75 194 \ opptraderid
+M 260 L 37 256 M datetime
+O 301 N 44 300 O datetime
+G 352 F 51 343 G datetime
+I 386 H 118 396 I datetime
+K 444 J 129 432 K datetime
+M 488 L 128 492 M datetime
+O 539 N 135 543 O clientid
+H 761 G 125 751 H transactiontype
+J 828 I 104 824 J buyorsell
+L 867 K 103 874 L OrderTimeStamp
+S 1307 L 57 1306 S transactionid
+U 1535 K 55 1526 U transactiontag_l
+P 1689 F 65 1694 P custcode
+\ 1851 K 59 1854 \ caclass
+H 1989 D 243 1986 H filler
+##
+#2521 2
+#U
+L 7 B 21 5 L msgtyp
+W 7 G 23 2 W noofrecs
+V 23 L 25 22 V scripcode
+Q 35 G 51 34 Q tradeid
+V 71 L 29 70 V rate_l
+Q 99 G 31 98 Q qty
+V 151 L 81 150 V oppmemberid
+[ 195 Q 75 194 \ opptraderid
+M 260 L 37 257 M datetime
+O 300 N 44 300 O datetime
+G 344 F 51 342 G datetime
+I 398 H 118 388 I datetime
+K 436 J 129 444 K datetime
+M 483 L 128 484 M datetime
+O 547 N 135 538 O clientid
+H 758 G 125 759 H transactiontype
+J 820 I 104 821 J buyorsell
+L 879 K 103 866 L OrderTimeStamp
+S 1307 L 57 1318 S transactionid
+U 1527 K 55 1526 U transactiontag_l
+P 1699 F 65 1686 P custcode
+\ 1862 K 59 1864 \ caclass
+H 1981 D 243 1997 H filler
+##
+#3521 2
+#U
+L 7 B 21 5 L msgtyp
+W 8 G 23 2 W noofrecs
+V 23 L 25 23 V scripcode
+Q 35 G 51 34 Q tradeid
+V 75 L 29 70 V rate_l
+Q 98 G 31 102 Q qty
+V 151 L 81 149 V oppmemberid
+[ 196 Q 75 194 [ opptraderid
+M 260 L 37 258 M datetime
+O 299 N 44 300 O datetime
+G 348 F 51 341 G datetime
+I 397 H 118 392 I datetime
+K 442 J 129 443 K datetime
+M 493 L 128 490 M datetime
+O 539 N 135 548 O clientid
+H 755 G 125 751 H transactiontype
+J 830 I 104 818 J buyorsell
+L 872 K 103 876 L OrderTimeStamp
+S 1307 L 57 1311 S transactionid
+U 1540 K 55 1526 U transactiontag_l
+P 1687 F 65 1699 P custcode
+\ 1850 K 59 1852 \ caclass
+U 1997 D 243 1985 U ParID
+N 2147 G 235 2142 N ApplSeqNum
+##
+#1522 2
+#U
+L 6 B 22 5 L msgtyp
+U 3 K 24 1 U scripcode
+K 21 J 26 17 K date
+N 30 M 49 31 N date
+G 47 F 40 42 G date
+J 59 I 43 61 J date
+M 77 L 62 75 M date
+P 93 O 61 95 P date
+S 36 R 84 34 S reason
+##
+#24004 2
+#U
+L 6 B 4 5 L msgtype
+S 3 I 6 1 S Termid
+G 19 F 8 17 G date
+L 32 K 31 29 L date
+G 47 F 22 44 G date
+L 57 K 25 61 L date
+Q 79 P 44 73 Q date
+L 93 K 43 97 L date
+Q 116 P 66 116 Q filler
+P 196 O 42 197 P message
+##
+#1526 2
+#U
+L 6 B 26 5 L msgtyp
+Q 4 G 28 1 Q scripcode
+##
+#1530 2
+#U
+L 6 B 30 5 L msgtyp
+M 2 C 32 1 M scripcode
+K 28 D 34 25 K orderid
+O 54 E 32 55 O ordertag
+P 86 F 42 85 P cnvtrate
+##
+#1531 2
+#U
+L 7 B 31 5 L msgtyp
+Q 3 G 33 2 Q scripcode
+S 29 L 35 26 S orderid
+U 55 K 33 56 U killedqty
+P 87 F 43 86 P ltid
+U 131 K 37 126 U killedqty
+##
+#1853 2
+#U
+L 7 B 53 5 L msgtyp
+u 9 E 55 8 u noofrecords
+P 13 L 63 17 P dummy
+S 33 I 79 30 S scripcode
+S 63 L 73 60 S orderid
+Q 103 G 63 102 Q pendqty
+T 155 J 113 154 T replinishqty
+W 202 M 107 198 W ltid
+Z 265 P 69 269 Z ordertag
+] 327 S 71 324 ] custcode
+S 405 B 73 408 S caclass
+M 473 I 157 466 M filler
+##
+#1856 2
+#U
+L 6 B 56 5 L msgtyp
+w 9 G 58 7 w noofrecords
+N 12 J 66 17 N dummy
+W 31 M 82 29 W scripcode
+O 60 H 76 58 O orderid
+Q 99 G 66 99 Q pendqty
+V 150 L 116 150 V replinishqty
+[ 196 Q 110 193 [ ltid
+V 268 L 72 263 V ordertag
+[ 330 Q 74 327 [ custcode
+S 408 B 76 411 S caclass
+I 476 E 160 469 I filler
+##
+#1902 2
+#U
+L 6 B 2 5 L msgtyp
+\ 4 K 4 7 \ sequenceno
+W 14 F 12 15 W filler
+\ 26 K 28 29 \ newscategory
+W 40 F 20 45 W filler
+U 63 K 20 57 U newsid
+K 80 J 54 78 K newshl
+##
+#1903 2
+#U
+L 7 B 3 5 L msgtyp
+V 5 E 5 8 V sequenceno
+| 17 L 13 16 | noofrec
+S 33 I 29 32 S scripcode
+V 55 L 23 56 V price
+##
+#1904 2
+#U
+L 6 B 4 5 L msgtyp
+Z 6 I 6 7 Z sequenceno
+x 14 H 14 17 x noofrec
+Q 34 G 30 29 Q scripcode
+X 56 N 24 57 X price
+##
+#1905 2
+#U
+L 7 B 5 5 L msgtyp
+T 4 C 7 8 T cursession_s
+##
+#1901 2
+#U
+L 7 B 1 5 L msgtyp
+X 6 G 3 8 X sequenceno
+z 15 J 11 17 z noofrecs
+W 31 M 27 30 W scripcode_l
+W 71 M 10 66 W buyrate_l
+X 87 N 16 72 s buyqty_l
+O 104 N 53 100 O Trend
+S 115 O 59 119 P Filler
+[ 143 Q 34 -135 P sellrate_l
+V 196 L 36 -191 Q sellqty_l
+S 173 I 46 -162 H ltrate_l
+O 133 E 79 134 O cumtradevol_l
+##
+#1906 2
+#U
+L 6 B 6 5 L msgtyp
+X 5 G 8 7 X sequenceno
+[ 14 J 16 16 [ tradingsession
+} 28 M 32 29 } noofrecs
+W 44 F 24 44 W filler
+S 60 I 24 61 S scripcode
+X 224 N 6 243 m openrate
+Y 257 O 20 -252 N closerate
+Z 300 P 26 -283 O highrate
+[ 325 Q 24 -320 P lowrate
+R 176 H 50 168 R nooftrades
+M 226 C 92 227 M tradedvolume
+R 296 H 86 301 R tradedvalue
+Q 423 G 116 423 Q ltradeqty
+V 512 L 118 510 V ltraderate
+S 488 I 128 -479 H totbuyqty_l
+T 534 J 70 -511 I totsellqty_l
+R 485 Q 128 492 R unit_c
+O 531 N 119 528 O trend
+L 589 K 114 576 L sixlakflag_c
+I 637 H 109 636 I alnnflag_c
+S 774 I 96 -743 H lowercktlmt
+T 808 J 166 -773 I uppercktlmt
+U 832 K 180 -819 J weightedavg
+V 878 L 186 839 l buyrate1
+W 47 M 157 34 M buyqty1
+R 8 H 162 17 U sellrate1
+Y 46 O 169 30 \ sellqty1
+T 22 J 174 21 J buyrate2
+[ 42 Q 181 47 Q buyqty2
+L 24 B 186 15 O sellrate2
+S 62 I 193 51 V sellqty2
+N 8 D 198 28 D buyrate3
+U 55 K 205 34 K buyqty3
+P 40 F 210 19 S sellrate3
+W 52 M 217 72 Z sellqty3
+R 12 H 222 21 H buyrate4
+Y 69 O 229 43 O buyqty4
+T 32 J 234 36 W sellrate4
+[ 65 Q 241 69 ^ sellqty4
+L 22 B 246 25 B buyrate5
+S 61 I 253 62 I buyqty5
+N 20 D 258 19 Q sellrate5
+U 57 K 265 54 X sellqty5
+##
+#1908 2
+#U
+L 6 B 8 5 L msgtyp
+V 4 E 10 7 V sequenceno
+] 12 L 18 15 ] hour
+Z 27 I 34 27 Z min
+W 40 F 26 46 W sec
+^ 64 M 26 63 ^ millisec
+##
+#1201 2
+#U
+L 7 B 1 5 L msgtyp
+W 8 G 3 2 W noofrecs_l
+V 23 L 5 22 V msgtag
+Q 35 G 31 34 Q scripcode
+V 71 L 9 70 V closerate
+X 104 G 11 104 X clientcode_s1
+N 133 J 51 139 N FILLER
+W 178 M 51 174 W pd_l1
+\ 231 R 45 233 \ sd1
+W 296 M 23 294 W pc1
+R 367 H 25 367 R sc1
+M 451 C 107 446 M vb1
+R 545 H 101 538 R sb1
+^ 625 M 127 638 ^ clientcode_s2
+J 701 F 103 704 J FILLER
+S 789 I 111 778 S pd_l2
+X 915 N 89 912 X sd2
+S 1022 I 91 1030 S pc2
+X 1159 N 45 1161 X sc2
+] 1294 S 55 1290 ] vb2
+N 1459 D 49 1449 N sb2
+Z 1601 I 51 1612 Z clientcode_s3
+P 1717 L 203 1724 P FILLER
+O 1847 E 219 1846 O pd_l3
+T 2027 J 197 2022 T sd3
+Y 2219 O 207 2210 Y pc3
+T 2423 J 193 2410 T sc3
+Y 2610 O 195 2622 Y vb3
+T 2807 J 205 2817 T sb3
+` 3039 O 199 3020 ` clientcode_s4
+L 3197 H 223 3206 L FILLER
+U 3359 K 215 3362 U pd_l4
+P 3601 F 177 3602 P sd4
+U 3837 K 179 3836 U pc4
+P 4099 F 181 4096 P sc4
+U 4355 K 175 4350 U vb4
+Z 4637 P 89 4630 Z sb4
+U 4913 K 91 4904 U cumpc
+Z 5175 P 109 5204 Z cumsc
+U 5470 K 103 5458 U cumpd
+P 5791 F 97 5777 P cumsd
+U 6106 K 99 6090 U cumvb
+P 6403 F 101 6429 P cumsb
+U 6737 K 415 6718 U grosspurch
+P 7051 F 425 7076 P grosssell
+U 7404 K 427 7382 U grossbdpurch
+Z 7735 P 445 7759 Z grossbdsell_l
+U 8107 K 439 8082 U netpos_l
+##
+#1601 2
+#U
+L 7 B 1 5 L msgtyp
+Q 4 G 3 2 Q noofrecs
+V 23 L 5 23 V tag
+##
+#25101 2
+#U
+C 9 B 1 5 L msgtyp
+H 12 G 3 2 Q scripcode
+M 20 L 5 16 M type
+R 31 N 28 32 R filler
+X 54 H 21 54 X noofrecs
+N 94 M 15 88 W msgtag
+I 110 H 49 119 O orderid
+R 204 Q 55 198 [ qty
+M 265 L 17 261 V rate
+##
+#25102 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#2507 2
+#U
+L 7 B 7 5 L msgtype_l
+U 4 K 9 2 U scripcode
+Q 29 J 11 27 Q slid_l
+Q 56 G 9 56 Q rate_l
+P 91 F 19 87 P qty_l
+Y 127 O 13 130 Y availableqty_l
+X 177 N 63 174 X ordertag_l
+N 232 M 17 227 N type_c
+L 274 K 24 269 L buyorsell_c
+T 319 S 27 313 T date
+H 364 G 38 360 H date
+F 410 E 109 407 F date
+N 448 M 116 455 N date
+L 499 K 111 495 L date
+J 560 I 122 548 J date
+H 606 G 121 608 H clientid_ca
+V 843 L 91 845 V custodian_l
+\ 970 K 101 960 \ caclass_s
+a 1051 P 93 1065 a retention_s
+R 1158 K 85 1156 R LocId
+##
+#26001 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 Q noofrecs
+V 23 L 5 21 V tag
+Q 35 G 31 34 Q scripcode
+S 77 L 9 74 S orderid
+U 129 K 7 128 U qty
+Z 175 P 57 176 Z rate
+U 230 K 11 230 U tradeid
+a 289 P 21 291 a year
+T 353 S 17 343 T month
+L 402 K 28 398 L day
+D 444 C 107 449 D convflag
+F 485 E 98 482 F clientid
+I 696 H 124 694 I mode
+K 760 J 99 762 K buyorsell
+P 834 L 110 828 P filler
+##
+#26002 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrecs
+T 24 J 6 22 T tag
+##
+#50002 2
+#U
+L 6 B 2 5 L msgtype
+U 3 K 4 1 U noofrecs_l
+T 24 J 6 22 T msgtag
+##
+#1114 0
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S noofrecs
+P 24 F 18 22 P msgtag
+##
+#22001 0
+#U
+L 7 B 1 5 L msgtype
+Q 4 G 3 2 Q msgtag
+M 31 L 5 31 M Alias
+O 59 E 7 58 O NXActioId
+T 107 J 1 102 T bXActioId
+Y 138 O 3 142 Y gROSSLIMbuy
+T 199 J 5 197 T gROSSLIMsELL
+Y 255 O 15 250 Y NetValue
+T 327 J 25 330 T defbUY
+Y 395 O 27 394 Y DEFSELL
+T 491 J 13 486 T MAXQty
+O 575 E 119 574 O MAXvALUE
+##
+#22005 0
+#U
+L 7 B 5 5 L msgtype
+M 2 C 7 2 M msgtag
+T 19 D 9 21 T NOoFREC
+O 34 E 35 34 O sCRIPcODE
+P 73 F 13 69 P sCRIPBUYL
+Q 102 G 15 100 Q sCRIPSELL
+##
+#22015 0
+#U
+L 7 B 15 5 L msgtype
+M 3 C 17 2 M NOOFREC
+N 25 D 19 22 N msgtag
+##
+#22016 0
+#U
+L 6 B 16 5 L msgtype
+Q 4 G 18 1 Q msgtag
+\ 18 L 20 23 \ NOoFREC
+H 35 G 46 33 H GrpNAME
+S 76 L 24 74 S BUYVAL
+R 115 K 22 115 R SELLVAL
+##
+#22017 0
+#U
+L 7 B 17 5 L msgtype
+U 2 K 19 2 U msgtag
+T 23 J 21 21 T sCRIPcODE
+S 36 I 47 34 S BUYLIM
+R 73 H 25 71 R SSELLlM
+H 105 G 27 103 H aUD
+##
+#1177 2
+#U
+L 7 B 77 5 L msgtyp
+U 3 K 79 2 U noofrecs
+T 23 J 81 22 T tag
+##
+#1176 2
+#U
+L 6 B 76 5 L msgtype
+Q 2 G 78 1 Q BasketCode
+M 2 L 80 1 M BasketName
+Z 73 I 86 75 Z BASKETLot
+| 106 L 78 108 | nOOFREC
+Y 138 O 78 137 Y sCRIPcODE
+Q 202 J 80 201 Q mAKTlOT
+##
+#1524 2
+#U
+L 6 B 24 5 L msgtype
+S 2 I 26 1 S Termid
+G 19 F 28 16 G dttime
+L 32 K 51 29 L dttime
+G 43 F 42 44 G dttime
+L 61 K 45 57 L dttime
+Q 79 P 64 77 Q dttime
+L 95 K 63 97 L dttime
+Q 116 P 86 118 Q filler
+P 200 O 62 197 P message
+##
+#2202 2
+#U
+L 6 B 2 5 L msgtyp
+{ 7 K 4 7 { noofrecs
+J 14 F 12 15 J FILLER
+U 32 K 28 31 U SCRIPCODE;
+T 54 J 22 55 T OPENRATE;
+S 90 I 16 85 S HIGH;
+R 128 H 50 129 R LOW;
+[ 180 Q 52 175 [ CLOSE;
+Z 232 P 46 235 Z qty_l;
+V 300 O 24 299 V VALUE;
+C 409 B 22 402 C STARTHOUR;
+F 457 E 109 459 F STARTMIN
+I 511 H 100 509 I ENDHOUR
+L 572 K 103 565 L ENDMIN
+##
+#2203 2
+#U
+L 7 B 3 5 L msgtyp
+O 3 E 5 2 O noofrecs
+R 25 H 7 22 R tag
+##
+#2204 2
+#U
+L 6 B 4 5 L msgtyp
+S 4 I 6 1 S ScripCode
+V 18 F 8 23 V NoOfRecs
+W 38 M 34 33 W Qty
+T 72 J 12 73 T Rate
+##
+#2205 2
+#U
+L 7 B 5 5 L msgtyp
+M 2 C 7 2 M noofrecs
+N 23 D 9 21 N tag
+##
+#1190 2
+#U
+L 6 B 90 5 L msgtyp
+S 9 C 92 1 S noofrecs
+N 24 D 94 23 N msgTag
+V 36 E 120 41 V UniqueIdType
+J 58 F 112 59 J filler
+H 94 G 104 95 H SubBrokerId
+I 172 H 146 165 I ClientId
+J 258 I 92 265 J UniqueId
+K 537 J 204 540 K dateofIssue
+L 702 K 213 701 L dateofExpiry
+C 874 B 190 877 C PlaceofIssue
+D 1273 C 138 1279 D Remarks
+E 1683 D 286 1687 E dttime
+F 1839 E 285 1835 F dttime
+G 1997 F 308 1993 G dttime
+H 2146 G 303 2153 H dttime
+I 2309 H 330 2304 I dttime
+J 2478 I 337 2469 J dttime
+N 2638 J 344 2643 N filler
+##
+#1191 2
+#U
+L 7 B 91 5 L msgtyp
+Q 2 G 93 2 Q noofrecs
+V 25 L 95 21 V tag
+##
+#1854 2
+#U
+L 6 B 54 5 L msgtype
+##
+#1855 2
+#U
+L 7 B 55 5 L msgtype
+##
+#1528 2
+#U
+L 6 B 28 5 L msgtype
+U 8 E 30 1 U noofrecs
+I 66 H 32 66 I message
+S 273 I 102 269 S traderid
+V 378 L 96 376 V Xactionid
+##
+#1175 2
+#U
+L 7 B 75 5 L msgtyp
+M 4 C 77 2 M msgtag
+K 29 D 79 27 K baskordid
+L 58 E 77 60 L ordid
+P 107 F 75 101 P scrcode
+X 146 G 77 148 X replycode
+Y 187 H 133 189 Y ratediff
+J 207 I 85 208 J replytxt
+K 584 J 195 581 K date
+Q 667 P 202 664 Q date
+C 754 B 193 749 C date
+I 831 H 84 838 I date
+E 928 D 79 917 E date
+K 1007 J 78 1016 K date
+##
+#1179 2
+#U
+L 7 B 79 5 L msgtyp
+S 2 I 81 2 S msgtag
+M 29 F 83 25 M baskordid
+P 62 I 81 60 P ordid
+V 105 L 79 105 V scrcode
+Z 143 I 81 146 Z replycode
+Y 183 H 137 186 Y ratediff
+R 202 Q 89 204 R replytxt
+S 588 R 199 576 S date
+S 660 R 206 668 S date
+I 746 H 197 742 I date
+I 835 H 88 830 I date
+I 918 H 83 921 I date
+I 1011 H 82 1006 I date
+##
+#1174 2
+#U
+L 6 B 74 5 L msgtyp
+Y 7 I 76 1 Y noofrecs_l
+M 28 F 78 26 M basorderid_l
+P 62 I 76 59 P orderid_l
+V 106 L 74 105 V scripcode
+##
+#1124 2
+#U
+L 6 B 24 5 L msgtyp
+y 9 I 26 7 y noofrecs_l
+Y 12 H 34 17 Y Filler
+X 28 G 50 27 X Newscategory
+W 42 F 42 47 W filler
+Y 62 O 42 59 Y NewsID
+M 78 L 76 77 M NewsTitle
+##
+#1125 2
+#U
+L 7 B 25 5 L msgtyp
+M 2 C 27 2 M noofrecs
+N 23 D 29 21 N tag
+##
+#1185 2
+#U
+L 7 B 85 5 L msgtype
+S 7 C 87 2 S NOoFREC
+N 23 D 89 21 N msgtag
+O 34 E 115 34 O sCRIPcODE
+P 73 F 93 69 P scrVarRate
+Q 100 G 95 100 Q scrVarElmRate
+##
+#1186 2
+#U
+L 6 B 86 5 L msgtyp
+Q 3 G 88 1 Q noofrecs
+V 24 L 90 22 V tag
+##
+#1285 2
+#U
+L 7 B 85 5 L msgtype
+S 8 C 87 2 S NOoFREC
+N 23 D 89 22 N msgtag
+O 34 E 115 34 O sCRIPcODE
+P 71 F 93 69 P scrVarRate
+Q 102 G 95 98 Q scrVarElmRate
+I 152 H 145 148 I Identifier
+O 183 N 136 182 O Reserve
+[ 213 J 127 218 [ Reserve
+##
+#1286 2
+#U
+L 6 B 86 5 L msgtyp
+Q 4 G 88 1 Q noofrecs
+V 24 L 90 23 V tag
+##
+#4444 2
+#U
+L 6 B 44 5 L msgtyp
+Z 5 I 46 7 Z SeqNo
+x 14 H 54 16 x noofrecs
+Q 34 G 70 29 Q scripcode_l
+X 58 N 64 57 X VARPercent
+U 92 K 58 89 U ELMVARPercent
+##
+#1947 2
+#U
+L 7 B 47 5 L msgtyp
+\ 4 K 49 8 \ sequenceno
+v 14 F 57 15 v noofrecs
+\ 26 K 73 30 \ tradingsession
+G 46 F 65 42 G hour
+O 57 N 68 60 O min
+M 78 L 87 73 M sec
+K 97 J 86 98 K filler
+V 141 L 79 136 V IndexCode
+U 178 K 81 184 U High
+T 249 J 83 245 T Low
+S 316 I 141 308 S Open
+R 391 H 151 399 R Close
+Q 478 G 153 466 Q Indexvalue
+G 576 F 171 578 G IndexId_ca
+Q 715 P 164 718 Q FiLLER
+##
+#1948 2
+#U
+L 6 B 48 5 L msgtyp
+V 5 E 50 7 V sequenceno
+| 11 L 58 16 | noofrecs
+Z 27 I 74 27 Z tradingsession
+G 47 F 66 43 G hour
+P 58 O 69 61 P min
+O 79 N 88 74 O sec
+N 98 M 87 99 N filler
+\ 142 R 80 137 \ IndexCode
+U 179 K 82 185 U High
+N 250 D 84 246 N Low
+Q 317 G 142 309 Q Open
+T 392 J 152 400 T Close
+W 479 M 154 467 W Indexvalue
+G 577 F 172 579 G IndexId_ca
+N 716 M 165 719 N FiLLER
+##
+#22006 2
+#U
+L 6 B 6 5 L msgtyp
+Q 3 G 8 1 Q msgtag
+\ 20 L 10 22 \ noofrecs
+Q 35 G 36 35 Q ScripCode
+V 74 L 14 70 V ScripBuyLimit
+Q 103 G 16 101 Q ScripSellLimit
+##
+#1226 2
+#U
+L 6 B 26 5 L msgtyp
+w 9 G 28 7 w noofrecs
+[ 14 J 36 17 [ msgtag
+W 31 M 52 31 W scripcode_l
+##
+#1949 2
+#U
+L 7 B 49 5 L msgtyp
+Z 6 I 51 8 Z sequenceno
+x 15 H 59 17 x noofrecs
+Q 34 G 75 30 Q seriesid
+X 59 N 69 57 X openinterestqty
+R 93 K 63 94 R Openinterestval
+X 155 N 109 152 X openinterestchange
+L 199 K 103 198 L filler
+##
+#50004 2
+#U
+L 6 B 4 5 L msgtyp
+Y 7 I 6 1 Y noofrecs
+P 22 F 8 21 P msgtag
+^ 40 M 34 39 ^ settno
+] 56 L 26 63 ] filler
+U 89 K 18 85 U tradeid
+R 130 H 52 128 R scripcode
+Y 174 O 54 177 Y tradeid
+V 234 L 48 229 V rate
+] 303 S 26 297 ] qty
+P 366 F 28 374 P oppmemberid
+M 452 C 110 445 N opptraderid
+K 528 J 104 523 K TimeStamp
+L 863 K 18 863 L OrderTimeStamp
+M 1178 L 4 1182 M clientid
+L 1450 K 62 1444 L transactiontype
+Q 1553 P 5 1561 Q filler
+J 1718 I 6 1700 J buysell
+O 1827 N 13 1831 O filler
+X 1973 Q 30 1973 X transactionid
+T 2266 J 12 2248 T transactiontag
+Q 2436 G 14 2453 Q custodian
+U 2652 D 256 2645 U caclass
+^ 2814 M 244 2817 ^ filler
+S 2992 L 240 2989 S LocationId
+##
+#50005 2
+#U
+L 7 B 5 5 L msgtyp
+M 3 C 7 2 M noofrec
+N 23 D 9 22 N msgtag
+##
+#50010 2
+#U
+L 6 B 10 5 L msgtyp
+S 7 C 12 1 S noofrecs
+N 24 D 14 21 N msgtag
+V 36 E 40 41 V settno
+W 56 F 32 59 W filler
+Q 88 G 24 85 Q tradeid
+R 128 H 58 127 R scripcode
+S 180 I 60 175 S tradeid
+T 230 J 54 235 T rate
+U 298 K 32 293 U qty
+L 372 B 34 369 L oppmemberid
+M 458 C 116 451 N opptraderid
+E 520 D 110 529 E TimeStamp
+F 854 E 24 855 F OrderTimeStamp
+G 1184 F 10 1173 G clientid
+H 1456 G 68 1450 H transactiontype
+I 1559 H 11 1567 I filler
+J 1705 I 12 1706 J buysell
+K 1833 J 19 1818 K filler
+R 1979 K 36 1979 R transactionid
+L 2250 B 18 2254 L transactiontag
+M 2442 C 20 2437 M custodian
+U 2658 D 262 2651 U caclass
+V 2820 E 250 2823 V filler
+M 2998 F 246 2995 M LocationId
+##
+#51010 2
+#U
+L 6 B 10 5 L msgtyp
+S 8 C 12 1 S noofrecs
+N 24 D 14 22 N msgtag
+V 36 E 40 41 V settno
+W 60 F 32 59 W filler
+Q 87 G 24 89 Q tradeid
+R 128 H 58 126 R scripcode
+S 181 I 60 175 S tradeid
+T 230 J 54 236 T rate
+U 297 K 32 293 U qty
+L 376 B 34 368 L oppmemberid
+M 457 C 116 455 M opptraderid
+E 526 D 110 528 E TimeStamp
+F 864 E 24 861 F OrderTimeStamp
+G 1176 F 10 1183 G clientid
+H 1453 G 68 1442 H transactiontype
+I 1569 H 11 1564 I filler
+J 1717 I 12 1716 J buysell
+K 1833 J 19 1830 K filler
+R 1971 K 36 1979 R transactionid
+L 2260 B 18 2246 L transactiontag
+M 2453 C 20 2447 M custodian
+U 2650 D 262 2662 U caclass
+V 2820 E 250 2815 V filler
+M 3010 F 246 2995 M LocationId
+##
+#1311 2
+#U
+L 7 B 11 5 L msgtyp
+W 7 G 13 2 W noofrecs
+V 25 L 15 21 V msgtag
+Q 35 G 41 36 Q scripcode
+S 77 L 19 74 S orderid
+U 128 K 17 128 U rate
+Z 181 P 67 175 Z triggerrate
+U 236 K 21 236 U originalqty
+Z 295 P 31 299 Z pedaty
+U 368 K 41 366 U retention
+P 449 F 27 447 P ordertag
+U 545 K 125 536 U ltid
+G 636 F 135 635 G type
+I 696 H 134 700 I bsflag
+K 774 J 109 762 K dttime
+M 828 L 120 842 M dttime
+O 914 N 99 898 O dttime
+Q 970 P 106 986 Q dttime
+S 1058 R 97 1044 S dttime
+U 1131 T 84 1134 U dttime
+C 1227 B 79 1222 C clientid
+O 1518 E 65 1530 O custcode
+[ 1687 J 211 1675 [ caclass
+^ 1809 M 207 1808 ^ filler
+P 1937 F 203 1936 P minqty
+R 2125 K 205 2120 R locationid
+T 2421 J 203 2412 T traderid
+##
+#22003 2
+#U
+L 7 B 3 5 L msgtyp
+U 8 E 5 2 U noofrec
+R 25 H 7 22 R msgtag
+U 37 K 33 36 U traderid
+O 79 N 11 80 O alias
+U 140 K 5 138 U nxactionid
+X 201 N 7 199 X bxactionid
+[ 257 Q 17 252 [ grslimitbuy
+T 329 J 27 332 T grslimitsell
+W 397 M 29 396 W netval
+P 493 F 15 488 P defaultbuy
+S 577 I 121 576 S defaultsell
+V 687 L 115 684 V maxqty
+O 791 E 117 786 O maxval
+##
+#22004 2
+#U
+L 6 B 4 5 L msgtyp
+S 4 I 6 1 S noofrec
+P 22 F 8 23 P msgtag
+##
+#50001 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 W noofrec
+V 23 L 5 21 V msgtag
+Q 35 G 31 34 Q scripcode
+V 73 L 9 70 V tranid
+Q 98 G 11 100 Q memberid
+V 151 L 61 149 V qty_l
+[ 200 Q 55 194 [ rate
+] 257 L 17 265 ] settno
+` 316 O 21 306 ` filler
+I 391 H 25 387 I date
+J 617 I 123 622 J clientid
+##
+#50002 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrec
+T 24 J 6 22 T msgtag
+##
+#1163 2
+#U
+L 7 B 63 5 L msgtyp
+U 9 E 65 2 U noofrecord
+R 25 H 67 23 R msgtag
+\ 39 K 93 42 \ typeuser
+O 55 H 85 52 O userid
+N 124 M 71 105 N offtype
+R 146 Q 68 129 R offaddress
+L 721 K 129 719 L offcity
+P 1026 O 140 1022 P offstate
+] 1320 S 227 1322 ] offpincode
+C 1502 B 233 1496 C telfaxno
+M 1820 L 288 1826 M fname
+G 2232 F 303 2234 G mname
+K 2694 J 194 2688 K lname
+O 3168 N 245 3166 O usertype
+I 3567 H 246 3572 I sebiregno
+I 4020 H 217 4017 I mapinid
+M 4448 L 418 4456 M bdate
+Q 4968 P 443 4970 Q resiaddress
+U 6506 T 356 6502 U rescity
+E 7290 D 339 7276 E resstate
+L 8099 H 574 8106 L filler
+V 8501 L 325 8502 V respincode
+F 8986 E 331 8981 F actterminal
+J 9396 I 342 9391 J actdate
+N 10065 M 323 10075 N deactdate
+R 10764 Q 320 10748 R connmode
+P 11400 O 323 11409 P dttime
+T 11870 S 334 11847 T dttime
+N 12315 M 325 12319 N dttime
+H 12764 G 348 12766 H dttime
+L 13217 K 335 13217 L dttime
+F 13674 E 426 13672 F dttime
+J 14132 I 425 14134 J fillerb
+##
+#1164 2
+#U
+L 6 B 64 5 L msgtyp
+S 2 I 66 1 S noofrec
+P 22 F 68 21 P msgtag
+##
+#51501 2
+#U
+L 7 B 1 5 L msgtyp
+W 7 G 3 2 W noofrecs
+V 23 L 5 21 V msgtag
+H 43 G 31 42 H ClientId_ca
+T 105 J 1 102 T Caclassvalue
+Y 140 O 3 140 Y ScripCode
+T 203 J 5 199 T SettPrice
+Y 253 O 15 254 Y BuyPosnQty
+T 327 J 25 328 T SellPosnQty
+Y 404 O 27 394 Y ExerciseQty
+T 495 J 13 495 T Filler
+##
+#51502 2
+#U
+L 6 B 2 5 L msgtyp
+U 3 K 4 1 U noofrec
+T 24 J 6 22 T msgtag
+##
+#1169 2
+#U
+L 7 B 69 5 L msgtype
+y 8 I 71 8 y NoOfRecords
+R 11 H 79 11 R ScripCode
+##
+#2001 2
+#U
+L 7 B 1 5 L msgtype
+Q 2 G 3 2 Q Reserve
+V 23 L 5 21 V Psequence
+X 37 G 31 40 X Ssequence
+[ 59 J 23 60 [ hour
+^ 86 M 15 86 ^ minute
+a 109 P 55 117 a Reserve
+Z 143 I 63 144 Z Reserve
+] 177 L 39 182 ] Reserve
+` 226 O 47 220 ` Reserve
+Y 269 H 39 273 Y Reserve
+L 323 K 95 317 L Reserve
+N 364 M 86 360 N Reserve
+F 400 E 81 402 F Reserve
+##
+#2002 2
+#U
+L 6 B 2 5 L msgtype
+U 3 K 4 1 U Reserve
+T 24 J 6 22 T Psequence
+Z 38 I 32 41 Z Ssequence
+_ 60 N 24 61 _ hour
+Z 80 I 16 87 Z minute
+_ 110 N 56 111 _ Reserve
+Z 144 I 64 145 Z Reserve
+_ 178 N 40 183 _ Reserve
+d 216 S 48 221 d Reserve
+U 270 D 40 263 U Reserve
+Z 308 I 96 321 Z Reserve
+U 360 D 88 363 U Session
+S 429 I 112 421 S Reserve
+I 509 H 114 511 I Reserve
+L 569 K 129 559 L Reserve
+O 612 N 72 624 O Reserve
+##
+#2003 2
+#U
+L 7 B 3 5 L msgtype
+O 4 E 5 2 O Reserve
+R 25 H 7 23 R Psequence
+\ 39 K 33 42 \ Ssequence
+Y 61 H 25 62 Y hour
+` 81 O 17 88 ` minute
+] 111 L 57 112 ] Reserve
+Z 145 I 65 146 Z Reserve
+a 179 P 41 184 a Reserve
+^ 217 M 49 222 ^ Reserve
+[ 271 J 41 264 [ Reserve
+X 309 G 97 322 X Reserve
+U 361 D 89 364 U Session
+U 430 K 113 422 U Reserve
+O 510 N 115 512 O Reserve
+I 570 H 130 560 I Reserve
+M 613 L 73 625 M Reserve
+##
+#2007 2
+#U
+L 7 B 7 5 L msgtyp
+U 2 K 9 2 U sequenceno
+T 25 J 11 21 T filler_l
+Z 38 I 37 42 Z filler_s
+_ 59 N 29 61 _ crrHr
+Z 85 I 21 86 Z crrMi
+_ 115 N 61 116 _ crrSec
+Z 140 I 69 150 Z filler_s
+_ 183 N 45 179 _ filler_s
+d 221 S 53 226 d filler_s
+t 265 D 45 268 t noofrecs
+S 311 I 101 308 S scripcode
+N 731 D 123 662 c openrate
+O 790 E 121 -777 D closerate
+P 853 F 111 -830 E highrate
+Q 899 G 109 -895 F lowrate
+V 527 L 71 518 V nooftrades
+U 622 K 73 618 U tradedvolume
+T 733 J 75 737 T tradedvalue
+W 1082 M 81 1076 W ltradeqty
+L 1211 B 75 1217 L ltraderate
+O 1188 E 77 -1172 D totbuyqty_l
+P 1253 F 195 -1227 E totsellqty_l
+N 1022 M 173 1027 N unit_c
+L 1088 K 196 1087 L trend
+J 1162 I 191 1155 J sixlakflag_c
+R 1244 Q 186 1231 R Filler_c
+S 1624 I 165 -1602 H lowercktlmt
+T 1713 J 155 -1675 I uppercktlmt
+U 1761 K 153 -1714 J weightedavg
+I 1466 H 139 1463 I Filler_c
+G 1547 F 146 1544 G Filler_c
+E 1601 D 249 1630 E Filler_c
+Z 1728 I 249 1720 Z Filler_s
+_ 1863 N 257 1851 _ noofpricepts
+Q 2107 G 245 2088 g buyrate1
+Y 65 O 224 46 O buyqty1
+S 24 I 229 32 V sellrate1
+[ 51 Q 236 57 ^ sellqty1
+U 45 K 241 7 K buyrate2
+S 79 I 248 79 I buyqty2
+M 35 C 253 33 P sellrate2
+U 67 K 260 71 X sellqty2
+O 33 E 265 30 E buyrate3
+W 71 M 272 74 M buyqty3
+Q 39 G 277 32 T sellrate3
+Y 91 O 284 78 \ sellqty3
+S 53 I 289 41 I buyrate4
+[ 61 Q 296 97 Q buyqty4
+U 24 K 301 9 X sellrate4
+S 79 I 308 66 V sellqty4
+M 52 C 313 36 C buyrate5
+U 59 K 320 95 K buyqty5
+O 33 E 325 14 R sellrate5
+W 107 M 332 78 Z sellqty5
+##
+#2011 2
+#U
+L 7 B 11 5 L msgtype
+Q 3 G 13 2 Q Reserve
+V 25 L 15 22 V Psequence
+X 37 G 41 42 X Ssequence
+[ 57 J 33 60 [ hour
+^ 82 M 25 84 ^ minute
+a 111 P 65 113 a Reserve
+Z 144 I 73 146 Z Reserve
+] 177 L 49 183 ] Reserve
+` 225 O 57 220 ` Reserve
+x 269 H 49 272 x NoofRecord
+U 315 K 105 312 U IndexCode
+P 399 F 115 398 P IndexHigh
+U 467 K 117 474 U IndexLow
+P 577 F 135 566 P IndexOpen
+U 663 K 129 668 U PreviousIndexClose
+Z 787 P 91 778 Z IndexValue
+L 897 K 93 895 L IndexID
+T 1076 S 98 1078 T Reserve
+L 1159 K 89 1151 L Reserve
+D 1232 C 80 1236 D Reserve
+F 1316 E 75 1310 F Reserve
+Y 1427 H 207 1421 Y Reserve
+\ 1533 K 211 1536 \ Reserve
+##
+#2012 2
+#U
+L 6 B 12 5 L msgtype
+U 4 K 14 1 U Reserve
+T 22 J 16 23 T Psequence
+Z 38 I 42 39 Z Ssequence
+_ 58 N 34 61 _ hour
+Z 83 I 26 85 Z minute
+_ 112 N 66 114 _ Reserve
+Z 145 I 74 147 Z Reserve
+_ 178 N 50 184 _ Reserve
+d 226 S 58 221 d Reserve
+t 270 D 50 273 t NoofRecord
+S 316 I 106 313 S IndexCode
+R 400 H 116 399 R IndexHigh
+Q 468 G 118 475 Q IndexLow
+P 578 F 136 567 P IndexOpen
+Y 664 O 130 669 Y PreviousIndexClose
+X 788 N 92 779 X IndexValue
+N 898 M 94 896 N IndexID
+S 1077 R 99 1079 S Reserve
+L 1160 K 90 1152 L Reserve
+E 1233 D 81 1237 E Reserve
+H 1317 G 76 1311 H Reserve
+] 1428 L 208 1422 ] Reserve
+X 1534 G 212 1537 X Reserve
+##
+#1916 2
+#U
+L 6 B 16 5 L msgtype
+Q 4 G 18 1 Q SequenceNo
+] 16 L 20 21 ] TradingSession
+u 39 E 40 29 u NoOfRecs
+Y 50 H 36 52 Y Current
+\ 79 K 32 71 \ Current
+_ 100 N 68 104 _ Current
+b 138 Q 72 129 b Current
+[ 166 J 52 171 [ Process
+^ 204 M 48 203 ^ Filler
+P 254 F 52 247 P ScripCode
+U 311 K 110 313 U NoOfTrades
+P 402 F 120 394 P Volume
+U 477 K 122 477 U Value
+G 575 F 140 571 G TradeValueFlag
+N 628 M 131 629 N Trend
+K 683 J 90 684 K SixLakhFlag
+R 748 Q 93 741 R AllnoneFlag
+X 814 N 80 813 X LastTradeQty
+] 923 S 82 933 ] LastTradeRate
+U 1042 D 92 1048 U BpsLevel_s
+X 1145 G 88 1135 X Filler1_s
+K 1255 J 204 1239 K Filler2_c
+H 1328 G 195 1333 H Filler3_c
+O 1413 N 186 1408 O Filler4_c
+L 1502 K 189 1495 L Filler5_c
+Z 1266 P 188 1271 o OpenRate
+[ 1304 Q 162 -1286 P CloseRate
+\ 1376 R 168 -1344 Q HighRate
+] 1423 S 174 -1368 R LowRate
+P 1354 F 168 -1296 E TotBuyQty
+Q 1364 G 166 -1337 F TotSellQty
+V 1554 L 256 -1535 K Lower
+W 1616 M 262 -1573 L Upper
+X 1646 N 268 -1607 M Weighted
+Y 1715 O 242 1733 p BestBuyRate
+U 62 N 233 66 e BuyCumQty
+U 77 K 236 91 b BestAvgBuyRate
+\ 148 R 247 120 i NoOfBuyorders
+U 36 K 250 37 c BestSellRate
+O 60 H 257 71 ` SellCumQty
+O 104 E 260 109 ] BestAvgSellRate
+V 156 L 271 151 d NoOfSellorders
+O 32 E 274 24 \ BestBuyRate
+S 68 L 281 70 c BuyCumQty
+S 124 I 284 120 ` BestAvgBuyRate
+Z 180 P 295 174 g NoOfBuyorders
+S 11 I 298 44 a BestSellRate
+W 74 P 305 53 h SellCumQty
+W 125 M 308 114 e BestAvgSellRate
+T 200 J 319 179 b NoOfSellorders
+M 14 C 322 47 Z BestBuyRate
+Q 88 J 329 63 a BuyCumQty
+Q 150 G 332 131 ^ BestAvgBuyRate
+X 172 N 343 207 e NoOfBuyorders
+Q 41 G 346 15 _ BestSellRate
+U 52 N 353 94 f SellCumQty
+U 140 K 356 115 c BestAvgSellRate
+\ 236 R 367 201 j NoOfSellorders
+U 31 K 370 58 b BestBuyRate
+O 110 H 377 87 _ BuyCumQty
+O 146 E 380 176 \ BestAvgBuyRate
+V 244 L 391 210 c NoOfBuyorders
+O 37 E 394 62 ] BestSellRate
+S 76 L 401 97 d SellCumQty
+S 168 I 404 130 a BestAvgSellRate
+Z 216 P 415 236 h NoOfSellorders
+S 59 I 418 17 ` BestBuyRate
+W 104 P 425 118 g BuyCumQty
+W 206 M 428 169 d BestAvgBuyRate
+T 252 J 439 285 a NoOfBuyorders
+M 24 C 442 49 [ BestSellRate
+Q 132 J 449 95 b SellCumQty
+Q 185 G 452 217 _ BestAvgSellRate
+X 244 N 463 260 f NoOfSellorders
+##
+#1194 2
+#U
+L 6 B 94 5 L msgtype
+Y 6 I 96 1 Y NoOfRecords
+P 24 F 98 21 P TraderId
+W 38 M 124 35 W ScripCode
+T 70 J 102 73 T TradeId
+H 110 G 104 105 H NewClientId
+Q 197 P 98 196 Q BuyOrSell
+L 240 K 105 237 L Filler
+U 302 N 114 303 U TransactionId
+b 402 Q 120 403 b NewCAClass
+W 466 F 112 469 W Filler
+##
+#25001 2
+#U
+L 7 B 1 5 L msgtyp
+Q 4 G 3 2 Q msgtag
+V 23 L 5 23 V tm
+K 35 G 31 34 K filler
+S 79 L 9 74 S tmlimit
+\ 124 K 7 128 \ replycode
+_ 157 N 63 163 _ filler
+R 246 Q 55 238 R text
+##
+#25002 2
+#U
+L 6 B 2 5 L msgtyp
+U 2 K 4 1 U msgtag
+Q 28 J 6 25 Q cmlimit
+N 60 G 4 59 N cmlimitavl
+R 102 N 2 103 R filler
+] 147 M 4 137 ] noofrec
+V 200 L 6 202 V tmcode
+O 250 K 16 251 O filler
+Q 332 J 26 329 Q tmlimit
+X 452 Q 8 443 X tmlimitused
+K 576 D 6 579 K tmlimitade
+##
+#25003 2
+#U
+L 7 B 3 5 L msgtyp
+O 3 E 5 2 O msgtag
+R 25 H 7 22 R noofrec
+##
+#25005 2
+#U
+L 7 B 5 5 L msgtype
+M 2 C 7 2 M msgtag
+K 27 D 9 25 K Member_Exp
+I 54 E 7 54 I filler
+V 85 F 17 85 V NoofRecords
+Q 127 G 11 128 Q MemberId
+R 179 H 61 174 R TraderId
+P 237 I 15 238 P Client_Exps
+K 339 J 29 336 K Client_Id
+L 473 K 7 473 L Client_Type
+K 544 G 14 530 K filler
+##
+#25006 2
+#U
+L 6 B 6 5 L msgtype
+Q 3 G 8 1 Q msgtag
+V 24 L 10 22 V NumberofRecords
+##
+#25007 2
+#U
+L 7 B 7 5 L msgtype
+U 4 K 9 2 U msgtag
+T 25 J 11 23 T MemberId
+S 36 I 37 36 S TraderId
+x 72 H 15 69 x CollateralCount
+Q 97 M 19 94 Q filler
+W 161 P 67 156 W CollateralValue
+W 235 M 17 236 W Quantity
+M 298 L 27 293 M DepositType
+U 338 T 26 342 U CapitalType
+I 394 H 33 384 I AccountType
+G 433 F 108 435 G DepositoryCode
+J 539 I 108 547 J BankCode
+M 663 L 132 663 M ScripCode
+H 880 G 114 872 H ReferenceNumber
+P 1253 O 21 1269 P ExpiryDate
+N 1534 M 70 1530 N ClaimDate
+O 1805 K 19 1810 O Filler
+##
+#25008 2
+#U
+L 6 B 8 5 L msgtype
+O 2 E 10 1 O msgtag
+R 22 H 12 21 R NumberOfRecords
+##
+#25009 2
+#U
+L 7 B 9 5 L msgtype
+S 3 I 11 2 S msgtag
+P 23 F 13 22 P MemberId
+W 38 M 39 34 W TraderId
+z 68 J 17 71 z Portfoliorecordcount
+M 99 I 21 90 M filler
+Y 121 H 57 128 Y AssetId
+U 165 Q 69 154 U filler
+Z 207 P 49 204 Z IM%
+W 256 M 51 258 W ImPeShare
+T 327 J 37 331 T SpotPrice
+##
+#25010 2
+#U
+L 6 B 10 5 L MessageType
+M 4 C 12 1 M MessageTag
+N 24 D 14 23 N NumberofRecords
+##
+#2004 2
+#U
+L 6 B 4 5 L msgtype
+S 2 I 6 1 S Reserve
+P 22 F 8 21 P Psequence
+^ 40 M 34 39 ^ Ssequence
+] 56 L 26 63 ] hour
+\ 82 K 18 83 \ minute
+[ 112 J 58 113 [ Reserve
+Z 146 I 66 147 Z Reserve
+c 180 R 42 185 c Reserve
+b 218 Q 50 223 b Reserve
+W 260 F 42 265 W Reserve
+V 310 E 98 311 V NewsCategory
+U 362 D 90 365 U Reserve
+W 431 M 114 423 W NewsID
+K 470 J 116 474 K NewsHeadline
+L 1158 K 26 1144 L Reserve
+Q 1241 P 49 1247 Q Reserve
+L 1339 K 44 1331 L Reserve
+##
+#2013 2
+#U
+L 7 B 13 5 L msgtype
+O 2 E 15 2 O Reserve
+R 23 H 17 21 R Psequence
+\ 39 K 43 40 \ Ssequence
+Y 59 H 35 62 Y hour
+` 84 O 27 86 ` minute
+] 113 L 67 115 ] Reserve
+Z 146 I 75 148 Z Reserve
+a 179 P 51 185 a Reserve
+^ 216 M 59 222 ^ Reserve
+z 271 J 51 263 z NoofRecord
+Q 317 G 107 314 Q ScripCode
+T 401 J 117 400 T Price
+N 474 M 119 479 N Reserve
+H 534 G 126 521 H Traded
+L 580 K 137 583 L Reserve
+P 642 O 84 631 P Reserve
+##
+#2014 2
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S Reserve
+P 24 F 18 22 P Psequence
+^ 40 M 44 41 ^ Ssequence
+] 60 L 36 63 ] hour
+\ 85 K 28 87 \ minute
+[ 114 J 68 116 [ Reserve
+Z 147 I 76 149 Z Reserve
+c 180 R 52 186 c Reserve
+b 217 Q 60 223 b Reserve
+v 272 F 52 264 v NoofRecord
+O 318 E 108 315 O ScripCode
+V 402 L 118 401 V Price
+J 475 I 120 480 J Reserve
+O 535 N 127 522 O Traded
+J 581 I 138 584 J Reserve
+O 643 N 85 632 O Reserve
+##
+#2015 2
+#U
+L 7 B 15 5 L msgtype
+M 4 C 17 2 M Reserve
+N 25 D 19 23 N Psequence
+V 36 E 45 42 V Ssequence
+W 61 F 37 59 W hour
+X 86 G 29 88 X minute
+Y 115 H 69 117 Y Reserve
+Z 148 I 77 150 Z Reserve
+[ 181 J 53 187 [ Reserve
+\ 218 K 61 224 \ Reserve
+r 273 B 53 265 r NoofRecord
+M 306 C 109 316 M SeriesId
+N 403 D 119 389 N OIQuantity
+L 483 E 121 490 L OIValue
+P 637 F 135 626 P OIChange
+H 735 G 121 740 H Reserve
+R 855 H 99 846 R Reserve
+Z 953 I 109 972 Z Reserve
+[ 1059 J 101 1048 [ Reserve
+L 1163 K 93 1155 L Reserve
+H 1236 G 84 1240 H Reserve
+D 1320 C 79 1314 D Reserve
+##
+#2016 2
+#U
+L 6 B 16 5 L msgtype
+Q 2 G 18 1 Q Reserve
+V 22 L 20 21 V Psequence
+X 37 G 46 39 X Ssequence
+[ 56 J 38 60 [ hour
+^ 80 M 30 83 ^ minute
+a 108 P 70 111 a Reserve
+Z 140 I 78 143 Z Reserve
+] 182 L 54 179 ] Reserve
+` 219 O 62 225 ` Reserve
+x 262 H 54 266 x NoofRecord
+U 307 K 110 305 U ScripCode
+P 390 F 120 390 P VarRate
+U 472 K 122 465 U ElmVarRate
+P 566 F 140 571 P Reserve
+\ 670 K 134 663 \ Reserve
+_ 736 N 94 749 _ Reserve
+R 821 Q 102 816 R Reserve
+O 901 N 109 884 O Identifier
+L 954 K 80 965 L Reserve
+##
+#2022 2
+#U
+L 6 B 22 5 L msgtype
+U 2 K 24 1 U Reserve
+T 24 J 26 21 T Psequence
+Z 38 I 52 41 Z Ssequence
+_ 56 N 44 61 _ hour
+Z 86 I 36 83 Z minute
+_ 114 N 76 117 _ Second
+Z 146 I 84 149 Z millisecond
+_ 178 N 60 185 _ Reserve
+d 225 S 68 221 d Reserve
+t 268 D 60 272 t NoofRecord
+S 313 I 116 311 S ScripCode
+R 396 H 126 396 R VarRate
+X 480 G 128 477 X Reserve
+] 538 L 136 547 ] Reserve
+H 609 G 136 600 H Date
+K 825 J 105 832 K Filler
+##
+#25100 2
+#U
+L 6 B 0 5 L msgtype
+M 4 C 2 1 M MemberId
+N 22 D 4 23 N TraderId
+L 58 E 2 57 L TradingLimit
+M 108 F 0 105 M TrdLmtUsed
+H 175 G 62 171 H Timestamp
+I 247 H 12 245 I AlertFlag
+J 296 I 3 293 J Percentage
+##
+#4141 2
+#U
+L 7 B 41 5 L msgtype
+X 5 G 43 8 X SequenceNo
+[ 13 J 51 16 [ AucTradingSession
+} 26 M 67 28 } NoOfRecs
+W 41 F 59 44 W Auctionno
+J 57 I 59 55 J Noticeno
+L 146 K 92 142 L Filler
+W 175 M 91 178 W ScripCode
+\ 231 R 85 230 \ PremDisc
+W 299 M 63 294 W AucQty
+R 367 H 65 370 R CeilPrice
+S 401 I 143 422 h FloorPrice
+T 449 J 149 -427 I CutOffRate
+U 467 K 147 -459 J LastTradePrice
+R 467 H 157 -448 G CummQty
+W 548 M 167 586 o OfferRate
+S 23 I 138 27 V OfferQty
+S 24 I 143 1 V OfferRate
+U 17 K 150 36 X OfferQty
+U 10 K 155 4 X OfferRate
+M 23 C 162 27 P OfferQty
+M 7 C 167 7 P OfferRate
+O 41 E 174 21 R OfferQty
+O 22 E 179 18 R OfferRate
+Q 37 G 186 45 T OfferQty
+##
+#2017 2
+#U
+L 7 B 17 5 L msgtype
+U 3 K 19 2 U SequenceNo
+T 23 J 21 22 T PSeqNo
+Z 38 I 47 40 Z Filler
+_ 57 N 39 61 _ Hour
+Z 81 I 31 84 Z Minute
+_ 109 N 71 112 _ Second
+Z 141 I 79 144 Z Millisecond
+_ 183 N 55 180 _ Auctionno
+d 220 S 63 226 d AucTradingSession
+t 261 D 55 267 t NoOfRecs
+J 319 I 111 319 J Noticeno
+H 472 G 128 470 H Filler
+O 533 E 119 526 O ScripCode
+X 623 N 137 628 X PremDisc
+W 737 M 123 726 W AucQty
+V 839 L 101 848 V CeilPrice
+U 961 K 111 958 U FloorPrice
+T 1103 J 97 1088 T CutOffRate
+] 1223 S 67 1238 ] LastTradePrice
+R 1381 H 77 1366 R CummQty
+Q 1534 G 71 1532 Q Reserve
+W 1673 F 217 1691 W Reserve
+\ 1815 K 213 1794 \ Reserve
+G 1938 F 209 1937 G Reserve
+O 2045 N 216 2042 O Reserve
+M 2136 L 223 2151 M Reserve
+K 2258 J 258 2244 K Reserve
+\ 2365 R 269 2373 \ OfferRate1
+[ 2560 Q 263 2564 [ OfferQty1
+P 2767 F 249 2767 P OfferRate2
+O 2986 E 235 2982 O OfferQty2
+N 3217 D 181 3209 N OfferRate3
+W 3460 M 191 3448 W OfferQty3
+V 3679 L 177 3699 V OfferRate4
+U 3945 K 179 3926 U OfferQty4
+T 4185 J 189 4200 T OfferRate5
+S 4474 I 183 4448 S OfferQty5
+##
+#10521 2
+#U
+L 7 B 21 5 L msgtype
+W 7 G 23 2 W NoOfRecord
+V 23 L 25 21 V Filler
+Q 35 G 51 34 Q TraderId
+V 73 L 29 70 V ScripCode
+Q 98 G 31 100 Q OfferId
+V 151 L 81 149 V Rate
+[ 194 Q 75 194 [ Filler
+V 263 L 37 261 V ExecQty
+[ 327 Q 39 322 [ Tag
+C 412 B 41 405 C dttime
+E 456 D 128 462 E dttime
+G 514 F 119 508 G dttime
+I 566 H 122 568 I dttime
+K 628 J 141 622 K dttime
+M 691 L 140 686 M dttime
+O 745 N 99 754 O Delvtype
+R 844 Q 107 838 R ClientId
+K 1074 J 101 1088 K NoticeNo
+M 1350 L 74 1352 M Filler
+U 1445 D 69 1443 U AuctionNo
+X 1568 G 73 1558 X Filler
+##
+#10522 2
+#U
+L 6 B 22 5 L msgtype
+[ 8 K 24 1 [ NoOfRecord
+T 24 J 26 22 T Filler
+S 36 I 52 35 S TraderId
+R 74 H 30 71 R ScripCode
+Q 99 G 32 101 Q OfferId
+Z 152 P 82 150 Z Rate
+Y 195 O 76 195 Y Filler
+X 264 N 38 262 X ExecQty
+W 328 M 40 323 W Tag
+C 413 B 42 406 C dttime
+F 457 E 129 463 F dttime
+I 515 H 120 509 I dttime
+L 567 K 123 569 L dttime
+O 629 N 142 623 O dttime
+H 692 G 141 687 H dttime
+K 746 J 100 755 K Delvtype
+P 845 O 108 839 P ClientId
+K 1075 J 102 1089 K NoticeNo
+N 1351 M 75 1353 N Filler
+W 1446 F 70 1444 W AuctionNo
+\ 1569 K 74 1559 \ Filler
+##
+#10020 2
+#U
+L 6 B 20 5 L msgtype
+S 7 C 22 1 S NoOfRecord
+N 22 D 24 21 N Filler
+O 34 E 50 33 O TraderId
+P 70 F 28 69 P ScripCode
+Q 101 G 30 97 Q OfferId
+R 154 H 80 152 R Rate
+S 197 I 74 197 S Filler
+T 262 J 36 264 T ExecQty
+U 332 K 38 321 U dttime
+C 403 B 40 410 C dttime
+D 462 C 127 453 D dttime
+E 517 D 118 514 E dttime
+F 560 E 121 571 F dttime
+G 623 F 140 616 G dttime
+H 683 G 139 681 H dttime
+I 748 H 98 746 I Delvtype
+J 837 I 106 841 J ClientId
+K 1073 J 100 1081 K NoticeNo
+L 1353 K 73 1351 L Filler
+S 1450 B 68 1446 S AuctionNo
+T 1573 C 72 1563 T Filler
+##
+#10505 2
+#U
+L 7 B 5 5 L msgtype
+M 24 C 27 22 M NoOfRecord
+N 47 D 29 47 N msgtag
+##
+#1920 2
+#U
+L 6 B 20 5 L msgtype
+s 7 C 22 7 s NoOfRecords
+U 12 D 30 15 U ReserveField
+O 30 E 46 29 O ScripCode
+P 54 F 40 53 P Rate
+Q 88 G 34 85 Q Qty
+R 126 H 68 127 R AvailableQty
+S 177 I 70 173 S OrderTag
+T 230 J 64 232 T ReserveField
+U 300 K 42 293 U MktType
+L 366 B 44 371 L Filler1
+T 449 C 126 443 T Event
+U 506 D 118 516 U Errorcode
+V 572 E 118 577 V Retention
+W 644 F 142 647 W Filler
+N 746 G 126 729 N OrderId
+O 918 H 108 921 O Value
+P 1099 I 58 1109 P ValueUtilized
+Q 1306 J 56 1306 Q RRMValue
+R 1539 K 54 1529 R Filler1
+C 1769 B 52 1769 C dttime
+D 1881 C 59 1877 D dttime
+E 1983 D 242 1991 E dttime
+F 2114 E 229 2095 F dttime
+G 2233 F 224 2228 G dttime
+H 2329 G 223 2349 H dttime
+I 2460 H 214 2450 I Filler1
+J 2598 I 214 2611 J Filler2
+K 2744 J 222 2753 K Type
+L 2971 K 222 2941 L Message
+C 4199 B 76 4225 C CpCode
+D 4752 C 55 4747 D Filler1
+E 5022 D 112 5011 E Client
+##
+#1921 1
+#U
+L 7 B 21 5 L msgtyp
+w 8 G 23 8 w NoOfRecords
+[ 13 J 31 16 [ ReserveField
+W 31 M 47 30 W scripcode
+R 55 H 41 54 R AlertType
+W 89 M 35 86 W Percentage
+R 127 H 69 128 R Filler1
+W 178 M 71 174 W Filler2
+\ 231 R 65 233 \ ReserveField
+W 301 M 43 294 W SegmentType
+R 367 H 45 372 R Filler3
+T 450 C 127 444 T ProductType
+W 507 F 119 517 W Filler4
+Z 573 I 119 578 Z Filler5
+] 645 L 143 648 ] ClientType
+V 730 O 127 730 V FIller7
+U 919 N 109 905 U FIller8
+T 1100 M 59 1110 T FIller9
+S 1307 L 57 1307 S FIller10
+R 1540 K 55 1530 R Filler11
+K 1770 J 53 1770 K dttime
+M 1882 L 60 1878 M dttime
+E 1984 D 243 1992 E dttime
+G 2115 F 230 2096 G dttime
+I 2234 H 225 2229 I dttime
+K 2330 J 224 2350 K dttime
+M 2461 L 215 2451 M Filler12
+P 2599 O 215 2612 P Filler13
+S 2745 R 223 2754 S Filler14
+L 2972 K 223 2942 L Message
+C 4200 B 77 4226 C CpCode
+G 4753 F 56 4748 G Filler15
+K 5023 J 113 5012 K Client
+##
+#1149 2
+#U
+L 7 B 49 5 L msgtyp
+Y 7 I 51 2 Y noofrecs
+P 23 F 53 21 P msgtag
+W 38 M 79 34 W seriesid
+T 73 J 57 73 T openinterestqty
+N 111 G 59 112 N Openinterestval
+T 179 J 105 174 T openinterestchange
+[ 236 Q 59 234 [ Reserve
+_ 297 N 69 297 _ Filler2
+^ 351 M 65 350 ^ Filler3
+C 415 B 69 410 C Filler
+##
+#1150 2
+#U
+L 6 B 50 5 L msgtype
+M 3 C 52 1 M NoOfRecord
+N 24 D 54 22 N msgtag
+##
+#3233 0
+#U
+L 7 B 33 5 L msgtype
+U 8 E 35 2 U NoOfrec
+R 23 H 37 23 R scripcode
+U 37 K 63 34 U msgtag
+X 75 N 41 72 X Qty
+Q 104 G 43 102 Q Reason
+T 151 J 93 155 T Filler1
+W 196 M 87 194 W Filler2
+Z 265 P 49 263 Z Filler3
+] 332 S 51 324 ] Filler4
+I 415 B 53 419 I OrderId
+H 540 G 147 533 H Year
+L 604 K 154 597 L Month
+F 661 E 157 663 F Day
+J 718 I 136 722 J hour
+N 786 M 143 781 N min
+R 862 Q 118 851 R sec
+L 924 K 113 929 L filler5
+P 1006 O 124 993 P filler6
+T 1087 S 107 1077 T filler7
+D 1166 C 98 1166 D filler8
+##
+#1227 2
+#U
+L 7 B 27 5 L msgtyp
+{ 4 K 29 8 { noofrecs
+W 15 F 37 15 W filler
+U 32 K 53 32 U msgtag
+T 57 J 47 55 T scripcode_l
+##
+#2020 2
+#U
+L 6 B 20 5 L msgtyp
+M 3 C 22 1 M sequenceno
+N 22 D 24 22 N filler_l
+V 36 E 50 39 V filler_s
+W 60 F 42 59 W crrHr
+X 84 G 34 87 X crrMi
+Y 112 H 74 115 Y crrSec
+Z 144 I 82 147 Z filler_s
+[ 176 J 58 183 [ filler_s
+\ 223 K 66 219 \ filler_s
+r 266 B 58 270 r noofrecs
+M 311 C 114 309 M scripcode
+N 970 D 44 922 c openrate
+O 1056 E 50 -1038 D Prevcloserate
+P 1130 F 24 -1112 E highrate
+Q 1220 G 30 -1198 F lowrate
+R 522 H 84 531 R nooftrades
+S 616 I 86 613 S tradedvolume
+T 726 J 88 731 T tradedvalue
+U 1446 K 82 1441 U ltradeqty
+L 1624 B 60 1609 L ltraderate
+M 1537 C 74 1535 M CloseRate
+N 1770 D 232 -1743 C Reserved
+O 1866 E 238 -1838 D IndicativeEqPrice
+P 1848 F 240 -1805 E IndicativeEqQuantity
+N 1632 G 234 1627 N ReserveField
+R 1986 H 228 -1955 G totbuyqty_l
+S 2069 I 258 -2049 H totsellqty_l
+K 1245 J 152 1251 K unit_c
+L 1311 K 151 1317 L trend
+C 1387 B 174 1385 C sixlakflag_c
+D 1465 C 169 1463 D Filler_c
+N 2580 D 164 -2554 C lowercktlmt
+O 2671 E 170 -2627 D uppercktlmt
+P 2730 F 176 -2696 E weightedavg
+X 1702 G 246 1687 X MarketType
+Y 1806 H 254 1825 Y SessionNo
+J 1958 I 254 1930 J datetime
+K 2037 J 229 2045 K datetime
+L 2120 K 240 2126 L datetime
+C 2205 B 219 2213 C LTPMillisec
+D 2424 C 224 2381 D ReserveField
+U 2560 D 212 2565 U ReserveField
+V 2710 E 336 2705 V noofpricepts
+P 3568 F 364 3509 i buyrate1
+Q 89 G 291 88 G buyqty1
+R 94 H 298 139 H noofBidBuy1
+S 150 I 301 146 I FillerBuy1
+T 26 J 308 12 W sellrate1
+U 86 K 315 70 X sellqty1
+L 142 B 322 132 O noofBidSell1
+M 165 C 325 198 P FillerSell1
+N 28 D 332 6 D buyrate2
+O 91 E 339 77 E buyqty2
+P 110 F 346 148 F noofBidBuy2
+Q 188 G 349 171 G FillerBuy2
+R 54 H 356 25 U sellrate2
+S 77 I 363 107 V sellqty2
+T 154 J 370 130 W noofBidSell2
+U 190 K 373 219 X FillerSell2
+L 42 B 380 10 B buyrate3
+M 63 C 387 96 C buyqty3
+N 158 D 394 131 D noofBidBuy3
+O 192 E 397 224 E FillerBuy3
+P 46 F 404 8 S sellrate3
+Q 81 G 411 104 T sellqty3
+R 178 H 418 145 U noofBidSell3
+S 226 I 421 248 V FillerSell3
+T 66 J 428 21 J buyrate4
+U 99 K 435 129 K buyqty4
+L 142 B 442 174 B noofBidBuy4
+M 260 C 445 217 C FillerBuy4
+N 28 D 452 51 Q sellrate4
+O 149 E 459 95 R sellqty4
+P 190 F 466 220 S noofBidSell4
+Q 249 G 469 269 T FillerSell4
+R 76 H 476 23 H buyrate5
+S 120 I 483 144 I buyqty5
+T 174 J 490 198 J noofBidBuy5
+U 311 K 493 254 K FillerBuy5
+L 58 B 500 81 O sellrate5
+M 115 C 507 138 P sellqty5
+N 166 D 514 189 Q noofBidSell5
+O 320 E 517 258 R FillerSell5
+##
+#1925 2
+#U
+L 7 B 25 5 L msgtype
+M 4 C 27 2 M Reserve
+N 23 D 29 23 N Psequence
+V 36 E 55 40 V Ssequence
+W 61 F 47 59 W hour
+X 80 G 39 88 X minute
+Y 113 H 79 111 Y Reserve
+Z 148 I 87 148 Z Reserve
+[ 181 J 63 187 [ Reserve
+\ 216 K 71 224 \ Reserve
+S 265 B 63 263 S Reserve
+T 309 C 119 316 T Reserve
+U 367 D 111 364 U Session
+O 427 E 135 428 O Reserve
+G 512 F 137 509 G Reserve
+M 560 L 152 562 M Reserve
+I 625 H 95 615 I Reserve
+##
+#1922 2
+#U
+L 6 B 22 5 L msgtyp
+U 4 K 24 1 U msgtag
+z 19 J 26 21 z noofrecs
+V 36 E 46 31 V querytype
+[ 50 J 42 53 [ alerttype
+` 78 O 38 71 ` filler
+T 104 J 74 105 T tmcode
+S 143 I 84 139 S instcode
+\ 200 R 62 202 \ filler
+[ 258 Q 64 251 [ percntge
+M 332 F 50 337 M totalcolltrl
+J 445 C 128 435 J utilzdcolltl
+Q 590 J 142 596 Q unutlzdcolltl
+N 724 G 140 725 N filler
+_ 898 N 42 901 _ filler
+Z 995 I 46 991 Z capstatus
+_ 1102 N 58 1092 _ capstatusnew
+Z 1197 I 54 1203 Z clitype
+_ 1298 N 58 1302 _ filler
+d 1421 S 78 1407 d filler
+U 1528 D 74 1534 U filler
+Z 1655 I 70 1645 Z filler
+E 1765 D 234 1773 E segtype
+H 1886 G 241 1867 H rrmstatus
+K 1995 J 216 1990 K status
+N 2081 M 219 2101 N flag
+Q 2205 P 222 2189 Q prodtype
+J 2304 I 269 2315 J year
+M 2413 L 276 2416 M month
+P 2524 O 271 2527 P day
+I 2645 H 258 2640 I hour
+L 2768 K 249 2763 L min
+E 2901 D 176 2888 E sec
+H 3036 G 179 3023 H filler
+K 3104 J 166 3121 K replymsg
+L 4646 K 108 4622 L cpcode
+I 5248 H 95 5260 I clientid
+N 5819 M 89 5831 N filler
+##
+#1923 2
+#U
+L 7 B 23 5 L msgtype
+O 2 E 25 2 O NoOfRecord
+R 25 H 27 21 R msgtag
+##
+#1197 2
+#U
+L 7 B 97 5 L msgtype
+U 2 K 99 2 U NoOfRecord
+T 23 J 101 21 T msgtag
+##
+#1113 2
+#U
+L 7 B 13 5 L msgtyp
+U 7 E 15 2 U noofRec
+R 23 H 17 21 R msgtag
+\ 39 K 43 40 \ index
+I 62 H 35 59 I hr
+M 76 L 30 80 M min
+##
+#1114 2
+#U
+L 6 B 14 5 L msgtype
+S 3 I 16 1 S NoOfRecord
+P 24 F 18 22 P msgtag
+##
+#1195 2
+#U
+L 7 B 95 5 L msgtyp
+S 7 C 97 2 S noofRec
+N 25 D 99 22 N traderid
+O 34 E 125 36 O scripcode
+P 71 F 103 69 P tradeid
+H 111 G 105 106 H newclient
+I 198 H 99 197 I buyorsell
+O 241 N 106 238 O filler
+Q 303 J 115 304 Q transactid
+\ 403 K 121 404 \ newca
+S 487 B 107 490 S filler
+##
+#21601 2
+#U
+L 7 B 1 5 L msgtype_l
+W 8 G 3 2 W noofrecs
+V 23 L 5 22 V msgtag
+Q 35 G 31 34 Q scripcode
+V 71 L 9 70 V id6a7a_l
+Q 104 G 11 98 Q bankormembercode_l
+V 151 L 61 155 V qty_l
+X 207 Q 55 206 X Value_l
+Z 295 P 21 294 Z tradeid_l
+L 361 K 31 355 L contdate_ca
+D 514 C 16 518 D buyorsell_c
+F 570 E 119 562 F clientid_ca
+I 784 H 9 776 I Filler
+K 847 J 16 860 K confflag_c
+M 928 L 23 925 M dayflag_c
+O 1017 N 26 1008 O delvmethod_c
+Q 1092 P 37 1099 Q transactioncode_c
+S 1171 R 36 1156 S comment_ca
+K 1613 J 55 1632 K contractno_ca
+R 2210 Q 7 2199 R settdate_ca
+J 2560 I 8 2555 J settgroup_ca
+D 2739 C 253 2747 D scripgroup_ca
+H 2930 G 2 2930 H fill
+Z 3087 I 13 3082 Z settno_s
+M 3300 L 25 3277 M isincode_ca
+Q 3727 P 4 3748 Q fill
+R 3911 H 11 3898 R physicalqty_l
+W 4189 M 57 4168 W dmatnsdlqty_l
+\ 4431 R 55 4454 \ dmatcdsqty_l
+^ 4727 M 13 4698 ^ Typeofdeal_s
+W 4921 F 17 4948 W filler_s
+M 5163 I 29 5152 M Trdfiller_l
+##
+#21602 2
+#U
+L 6 B 2 5 L msgtyp
+U 4 K 4 1 U noofrecs
+T 24 J 6 23 T tag
+##
+#21603 2
+#U
+L 7 B 3 5 L msgtype_l
+U 7 E 5 2 U noofrecs
+R 25 H 7 21 R msgtag
+U 37 K 33 36 U scripcode
+X 73 N 11 72 X id6a7a_l
+Q 99 G 13 100 Q bankormembercode_l
+T 153 J 63 150 T qty_l
+T 209 M 57 208 T Value_l
+\ 297 R 23 296 \ tradeid_l
+L 363 K 33 357 L contdate_ca
+F 516 E 18 520 F buyorsell_c
+J 572 I 121 564 J clientid_ca
+G 772 F 11 778 G Filler_c
+K 849 J 18 848 K confflag_c
+O 930 N 25 927 O dayflag_c
+I 1019 H 28 1010 I delvmethod_c
+M 1094 L 39 1101 M transactioncode_c
+Q 1154 P 38 1158 Q comment_ca
+K 1615 J 57 1615 K contractno_ca
+T 2212 S 9 2201 T settdate_ca
+D 2562 C 10 2557 D settgroup_ca
+D 2741 C 255 2749 D scripgroup_ca
+N 2932 M 4 2932 N fill
+X 3089 G 15 3084 X settno_s
+O 3302 N 27 3279 O isincode_ca
+O 3729 N 6 3750 O fill
+R 3913 H 13 3900 R physicalqty_l
+U 4191 K 59 4170 U dmatnsdlqty_l
+X 4433 N 57 4456 X dmatcdsqty_l
+b 4729 Q 15 4700 b Typeofdeal_s
+U 4923 D 19 4950 U filler_s
+##
+#1100 2
+#U
+L 6 B 0 5 L msgtyp
+M 4 C 2 1 M msgtag
+N 22 D 4 23 N bankcode
+u 39 E 30 39 u noofRec
+W 58 F 22 59 W filler
+Q 87 G 14 87 Q memberid
+I 87 H 48 81 I membername
+J 446 I 23 449 J accno
+K 627 J 126 626 K date
+L 712 K 121 713 L date
+C 811 B 108 800 C date
+D 900 C 19 901 D date
+E 995 D 26 992 E date
+F 1085 E 29 1089 F date
+M 1182 F 0 1174 M amount
+##
+#1399 2
+#U
+L 7 B 99 5 L msgtyp
+S 3 I 101 2 S noofrecs
+P 25 F 103 22 P tag
+##
+#1397 2
+#U
+L 7 B 97 5 L msgtyp
+U 4 K 99 2 U msgtag
+T 23 J 101 23 T bankcode
+J 17 I 127 13 J bankname
+H 218 G 142 216 H fillerca
+y 287 I 135 288 y noofRec
+_ 353 N 127 355 _ filler
+S 420 I 119 422 S memberid
+S 562 R 209 554 S membername
+Q 930 P 192 938 Q accno
+G 1225 F 167 1223 G fillerca
+##
+#1398 2
+#U
+L 6 B 98 5 L msgtyp
+O 2 E 100 1 O noofrecs
+R 24 H 102 21 R tag
+##
+#2021 2
+#U
+L 7 B 21 5 L msgtyp
+Q 4 G 23 2 Q sequenceno
+V 23 L 25 23 V filler_l
+X 37 G 51 40 X filler_s
+[ 61 J 43 60 [ crrHr
+^ 85 M 35 88 ^ crrMi
+a 113 P 75 116 a crrSec
+Z 145 I 83 148 Z filler_s
+] 177 L 59 184 ] filler_s
+` 224 O 67 220 ` filler_s
+x 267 H 59 271 x noofrecs
+S 312 K 115 310 S scripcode
+R 1019 H 49 943 g openrate
+S 1101 I 47 -1089 H Prevcloserate
+T 1187 J 21 -1167 I highrate
+U 1273 K 35 -1257 J lowrate
+X 587 N 89 596 X nooftrades
+S 693 I 99 690 S tradedvolume
+X 799 N 85 804 X tradedvalue
+U 1531 K 55 1526 U ltradeqty
+P 1705 F 65 1690 P ltraderate
+S 1614 I 71 1612 S CloseRate
+R 1859 H 229 -1830 G Reserved
+S 1951 I 243 -1929 H IndicativeEqPrice
+P 1945 F 213 -1900 E IndicativeEqQuantity
+V 1733 O 231 1728 V ReserveField
+R 2091 H 225 -2058 G totbuyqty_l
+S 2186 I 263 -2156 H totsellqty_l
+S 1358 R 173 1364 S unit_c
+U 1428 T 180 1434 U trend
+C 1508 B 155 1506 C sixlakflag_c
+E 1590 D 158 1588 E Filler_c
+R 2709 H 169 -2681 G lowercktlmt
+S 2796 I 167 -2758 H uppercktlmt
+T 2867 J 173 -2831 I weightedavg
+Z 1843 I 251 1828 Z MarketType
+] 1951 L 259 1970 ] SessionNo
+P 2107 O 251 2079 P datetime
+R 2190 Q 242 2198 R datetime
+T 2277 S 229 2283 T datetime
+L 2366 K 224 2374 L LTPMillisec
+F 2546 E 221 2546 F ReserveField
+Y 2729 H 209 2691 Y ReserveField
+\ 2883 K 341 2878 \ noofpricepts
+T 3745 J 369 3658 m buyrate1
+R 43 H 292 89 H buyqty1
+T 95 J 299 93 J noofBidBuy1
+V 151 L 302 147 L FillerBuy1
+T 27 J 309 13 W sellrate1
+V 87 L 316 71 Y sellqty1
+N 143 D 323 133 Q noofBidSell1
+P 166 F 326 199 S FillerSell1
+N 29 D 333 7 D buyrate2
+P 92 F 340 78 F buyqty2
+R 111 H 347 149 H noofBidBuy2
+T 189 J 350 172 J FillerBuy2
+R 55 H 357 26 U sellrate2
+T 78 J 364 108 W sellqty2
+V 155 L 371 131 Y noofBidSell2
+X 191 N 374 220 [ FillerSell2
+L 43 B 381 11 B buyrate3
+N 64 D 388 97 D buyqty3
+P 159 F 395 132 F noofBidBuy3
+R 193 H 398 225 H FillerBuy3
+P 47 F 405 9 S sellrate3
+R 82 H 412 105 U sellqty3
+T 179 J 419 146 W noofBidSell3
+V 227 L 422 249 Y FillerSell3
+T 67 J 429 22 J buyrate4
+V 100 L 436 130 L buyqty4
+N 143 D 443 175 D noofBidBuy4
+P 261 F 446 218 F FillerBuy4
+N 29 D 453 52 Q sellrate4
+P 150 F 460 96 S sellqty4
+R 191 H 467 221 U noofBidSell4
+T 250 J 470 270 W FillerSell4
+R 77 H 477 24 H buyrate5
+T 121 J 484 145 J buyqty5
+V 175 L 491 199 L noofBidBuy5
+X 312 N 494 255 N FillerBuy5
+L 59 B 501 82 O sellrate5
+N 116 D 508 139 Q sellqty5
+P 167 F 515 190 S noofBidSell5
+R 321 H 518 259 U FillerSell5
+##
+#1927 2
+#U
+L 7 B 27 5 L msgtyp
+L 8 K 29 5 L LastFragment
+J 16 I 36 11 J MassActionReason
+H 2 G 47 10 H timestamp
+I 105 H 29 109 I Pad2
+T 136 M 29 134 T scripcode
+T 229 J 27 223 T productID
+S 287 I 29 292 S Filler
+\ 365 R 55 358 \ Filler
+[ 440 Q 33 444 [ Filler
+W 527 F 35 525 W PartitionID
+{ 600 K 143 600 { noofrecs_l
+M 691 F 139 684 M orderid_l
+T 849 M 41 850 T filler
+##
+#1087 2
+#U
+L 7 B 87 5 L msgtyp
+L 8 K 89 5 L LastFragment
+J 16 I 96 11 J MassActionReason
+H 2 G 107 10 H timestamp
+I 105 H 89 109 I Pad2
+T 136 M 89 134 T scripcode
+T 229 J 87 223 T productID
+S 293 I 89 292 S Filler
+\ 365 R 115 364 \ Filler
+[ 447 Q 93 444 [ Filler
+W 527 F 95 532 W PartitionID
+{ 605 K 203 600 { noofrecs_l
+M 691 F 199 689 M orderid_l
+T 849 M 101 850 T filler
+##
+#2018 2
+#U
+L 6 B 18 5 L msgtype
+U 8 E 20 1 U NoOfRecord
+R 24 H 22 23 R ScripCode
+U 37 K 48 35 U OpenRate
+X 72 N 26 72 X HighRate
+Q 100 G 28 99 Q LowRate
+T 152 J 78 151 T ClosingRate
+W 196 M 72 195 W Qty
+W 270 P 34 267 W Value
+L 368 K 48 368 L dttime
+K 415 J 39 415 K dttime
+J 468 I 122 464 J dttime
+I 521 H 117 519 I dttime
+##
+#9050 2
+#U
+L 6 B 50 5 L msgnum
+M 4 C 52 1 M OrderRate
+N 24 D 54 23 N maxSlots
+O 34 E 80 35 O filler_l
+W 66 F 58 67 W filler_s
+X 100 G 62 91 X filler_s
+##
+#9051 2
+#U
+L 7 B 51 5 L msgnum
+Q 2 G 53 2 Q OrderRate
+V 25 L 55 21 V maxSlots
+Q 35 G 81 36 Q filler_l
+] 67 L 59 68 ] filler_s
+` 94 O 63 92 ` filler_s
+##
+#50 2
+#U
+L 6 B 50 5 L msgnum
+M 4 C 52 1 M OrderRate
+N 24 D 54 23 N maxSlots
+O 34 E 80 35 O filler_l
+W 66 F 58 67 W filler_s
+X 95 G 62 91 X filler_s
+##
+#51 2
+#U
+L 7 B 51 5 L msgnum
+Q 2 G 53 2 Q OrderRate
+V 25 L 55 21 V maxSlots
+Q 35 G 81 36 Q filler_l
+] 67 L 59 68 ] filler_s
+` 96 O 63 92 ` filler_s
+##
+#5000 2
+#U
+L 6 B 0 5 L msgnum
+M 4 C 2 1 M memberid
+N 22 D 4 23 N OffsetPrev
+O 34 E 30 33 O OffsetCur
+P 72 F 8 69 P ApplOffset
+N 112 G 10 111 N GwSec
+O 162 H 56 163 O GwMin
+P 251 I 14 245 P GwHr
+Q 362 J 28 366 Q GwMinmin
+R 484 K 2 477 R GwMinmax
+L 614 B 0 611 L TraderCount
+M 718 C 2 717 M TopSlotVal
+K 828 D 12 833 K TotalOrderCount
+O 991 E 2 987 O TradeCount
+M 1138 F 4 1134 M NoOfSecsActive
+N 1316 G 2 1321 N NwSec
+O 1560 H 0 1547 O NwMin
+P 1765 I 14 1775 P NwHr
+Q 2026 J 28 2028 Q NwMinmin
+R 2276 K 10 2273 R NwMinmax
+I 2576 B 248 2571 I ImlReqSec
+J 2859 C 246 2855 J ImlReqMin
+K 3186 D 20 3186 K ImlLReqHr
+L 3490 E 18 3497 L ImlReqMinmin
+M 3858 F 48 3849 M ImlReqMinmax
+N 4199 G 62 4201 N ImlRepSec
+O 4602 H 44 4590 O ImlRepMin
+P 4974 I 26 4977 P ImlRepHr
+Q 5406 J 104 5397 Q ImlRepMinmin
+R 5803 K 102 5813 R ImlRepMinmax
+L 6254 B 100 6254 L TPSSndFailCount
+M 6587 C 110 6577 M NTASndFailCount
+##
+#10019 2
+#U
+L 7 B 19 5 L MsgType
+S 4 I 21 2 S msgtag
+W 19 F 23 21 W ReplyCode
+V 38 E 43 32 V SessionNo
+O 31 N 39 29 O ReplyText
+##
+#2026 2
+#U
+L 6 B 26 5 L msgtyp
+Q 3 G 28 1 Q filler_l
+V 24 L 30 22 V filler_l
+X 37 G 56 41 X filler_s
+[ 60 J 48 60 [ Hour
+^ 83 M 40 87 ^ Minute
+a 110 P 80 114 a Second
+Z 141 I 88 145 Z Millisecond
+] 182 L 64 180 ] filler_s
+` 218 O 72 225 ` filler_s
+x 272 H 64 265 x noofrecs
+U 317 K 120 315 U scripcode
+P 400 F 130 400 P OpenRate
+U 467 K 132 475 U Prevcloserate
+P 576 F 150 566 P highrate
+U 661 K 144 667 U lowrate
+Z 784 P 106 776 Z nooftrades
+U 894 K 108 891 U tradedvolume
+Z 1020 P 110 1025 Z tradedvalue
+U 1148 K 104 1143 U ltradeqty
+P 1288 F 82 1295 P ltraderate
+U 1428 K 84 1427 U CloseRate
+G 1597 F 230 1586 G unit_c
+W 1686 M 221 1694 W lowercktlmt
+R 1878 H 247 1854 R uppercktlmt
+W 2032 M 225 2054 W weightedavg
+Y 2224 H 227 2210 Y MarketType
+\ 2374 K 271 2358 \ SessionNo
+O 2511 N 267 2517 O LTPHour
+L 2624 K 270 2626 L LTPMinute
+I 2743 H 265 2741 I LTPSecond
+F 2866 E 256 2864 F LTPMillisec
+##
+#2300 2
+#U
+L 6 B 0 5 L msgtyp
+J 16 C 2 13 J SendingTime
+N 30 D 0 31 N filler_l
+O 54 E 2 53 O MatchingEngineTradeDate
+P 88 F 12 85 P TradeServicesTradeDate
+Q 130 G 6 127 Q OrderServicesTradeDate
+Y 172 H 56 175 Y PartitionId
+J 218 I 52 214 J MatchingEngineStatus
+K 251 J 47 253 K TradeManagerStatus
+L 292 K 22 288 L OrderManagerStatus
+C 341 B 29 331 C filler_s
+D 389 C 96 382 D filler_s
+##
+#2301 2
+#U
+L 7 B 1 5 L msgtyp
+N 14 G 3 14 N MatchingOutTime
+M 19 F 1 17 M SendingTime
+O 59 E 7 58 O ApplSubID
+[ 99 J 1 100 [ PartitionId
+W 133 M 5 138 W ProductId
+R 183 H 59 182 R TradeDate
+N 247 M 9 243 N filler_s
+P 284 O 20 286 P filler_s
+R 329 Q 19 325 R filler_s
+J 382 I 26 372 J filler_s
+L 436 K 101 444 L ApplMsgID
+I 671 H 127 665 I RefApplLastMsgID
+##
+#2302 2
+#U
+L 6 B 2 5 L msgtyp
+R 15 K 4 13 R MatchingOutTime
+O 20 H 2 18 O SendingTime
+O 60 E 8 59 O ApplSubID
+_ 100 N 2 101 _ PartitionId
+P 146 I 6 143 P MassActionReportID
+Z 208 P 8 207 Z scripcode_l
+Y 271 O 14 277 Y ProductId
+O 341 N 28 343 O filler_s
+R 391 Q 31 391 R filler_s
+K 453 J 18 443 K filler_s
+D 497 C 113 507 D filler_s
+G 561 F 104 553 G filler_s
+N 727 M 122 693 N ApplMsgID
+##
+#2303 2
+#U
+L 7 B 3 5 L msgtyp
+O 4 E 5 2 O scripcode_l
+R 25 H 7 23 R MessageTag
+U 37 K 33 36 U originalqty_l
+X 75 N 11 72 X Revealed
+Q 98 G 13 102 Q LimitRate
+T 157 J 63 149 T TriggerRate
+T 214 M 57 212 T orderId
+Y 301 R 23 305 Y LocationId
+N 390 M 29 388 N clientid
+K 574 J 7 564 K OrderActionFlag
+E 630 D 126 640 E BuyOrSell_c
+I 706 H 117 698 I Ordertype_c
+] 779 L 120 777 ] ClientType
+Z 873 I 108 861 Z Marketprotection
+a 953 P 104 959 a Retention
+^ 1057 M 36 1051 ^ Reason
+##
+#14 2
+#U
+L 6 B 14 5 L msgtyp
+N 48 G 48 45 N SendingTime
+##
+#1532 2
+#U
+L 6 B 32 5 L MsgType
+U 4 K 34 1 U InstrumentCode
+T 22 J 36 23 T TradePrice
+P 48 I 62 45 P TransactTime
+M 92 F 44 91 M OrderID
+T 140 M 34 135 T ApplSeqNum
+T 226 J 32 227 T TraderID
+S 288 I 34 289 S TradeID
+\ 360 R 60 359 \ ProductIdentiier
+[ 441 Q 38 439 [ Date
+P 534 F 40 528 P TradedQty
+V 627 E 154 627 V Clienttype
+[ 702 J 146 710 [ PartitionID
+F 785 E 146 786 F Buy/Sellflag
+I 869 H 137 856 I AcceptanceIndicator
+L 939 K 132 954 L ParticipantCode
+I 1216 H 75 1215 I ClientId
+N 1492 M 81 1483 N Filler
+##
+#1080 2
+#U
+L 6 B 80 5 L MsgType
+M 2 C 82 1 M InstrumentCode
+N 22 D 84 21 N TradePrice
+L 46 E 110 45 L TransactTime
+M 90 F 92 89 M OrderID
+N 136 G 82 133 N ApplSeqNum
+R 222 H 80 223 R TraderID
+S 286 I 82 285 S TradeID
+T 358 J 108 357 T ProductIdentiier
+U 440 K 86 437 U Date
+L 526 B 88 527 L TradedQty
+T 617 C 202 619 T Clienttype
+U 698 D 194 700 U PartitionID
+F 783 E 194 782 F Buy/Sellflag
+G 865 F 185 854 G AcceptanceIndicator
+H 946 G 180 950 H ParticipantCode
+I 1214 H 123 1222 I ClientId
+J 1496 I 129 1481 J Filler
+##
+#1045 2
+#U
+L 7 B 45 5 L msgtype
+J 15 C 47 14 J massactionreport
+N 31 D 45 30 N instrument
+O 54 E 47 54 O productidentifier
+P 87 F 57 85 P sessionid
+w 128 G 51 124 w notaffectedinstr
+Y 173 H 101 173 Y reason
+Z 215 I 97 214 Z enteringfiem
+K 262 J 61 259 K pertyid
+Q 316 P 66 322 Q lastmessage
+L 367 B 69 365 L notaffectedinstrument
+##
+#1048 2
+#U
+L 6 B 48 5 L MessageType
+L 15 E 50 13 L MassActionReportID
+T 30 J 48 30 T ProductID
+} 58 M 50 51 } NotaffectedCount
+[ 76 J 58 78 [ PartyIDEnteringFirm
+X 105 G 58 107 X ProductComplex
+_ 132 N 98 140 _ MassActionType
+\ 172 K 98 171 \ MassActionReason
+S 219 R 90 212 S lastmessage
+R 247 Q 93 253 R Filler
+P 290 F 80 288 P NotAffectedInstrumentID
+##
+#4521 2
+#U
+L 7 B 21 5 L msgtyp
+W 6 G 23 2 W noofrecs
+V 23 L 25 21 V scripcode
+Q 35 G 51 34 Q tradeid
+V 73 L 29 70 V rate_l
+Q 104 G 31 100 Q qty
+V 151 L 81 155 V oppmemberid
+[ 197 Q 75 194 [ opptraderid
+M 260 L 37 259 M datetime
+O 298 N 44 300 O datetime
+G 352 F 51 340 G datetime
+I 396 H 118 396 I datetime
+K 448 J 129 442 K datetime
+M 488 L 128 496 M datetime
+O 547 N 135 543 O clientid
+H 769 G 125 759 H transactiontype
+J 822 I 104 832 J buyorsell
+L 884 K 103 868 L OrderTimeStamp
+S 1307 L 57 1323 S transactionid
+U 1532 K 55 1526 U transactiontag_l
+P 1697 F 65 1691 P custcode
+\ 1861 K 59 1862 \ caclass
+N 1987 D 243 1990 N Yield
+S 2181 I 233 2176 S DirtyPrice
+U 2385 N 263 2382 U ActivityTime
+T 2656 M 273 2666 T FillerNew
+V 2975 L 259 2973 V FillerNew1
+[ 3210 Q 233 3204 [ FillerNew2
+M 3423 L 231 3427 M ComplianceID
+##
+#1095 2
+#U
+L 7 B 95 5 L msgtyp
+S 6 C 97 2 S noofrecs
+N 25 D 99 21 N scripcode
+O 34 E 125 36 O tradeid
+P 73 F 103 69 P rate_l
+Q 101 G 105 100 Q qty
+R 157 H 155 152 R oppmemberid
+S 200 I 149 200 T opptraderid
+K 264 J 111 262 K datetime
+Q 304 P 118 304 Q datetime
+C 346 B 125 346 C datetime
+I 389 H 192 390 I datetime
+E 438 D 203 435 E datetime
+K 482 J 202 486 K datetime
+G 545 F 209 537 G clientid
+H 760 G 199 757 H transactiontype
+N 834 M 178 823 N buyorsell
+J 878 I 177 880 J OrderTimeStamp
+Q 1321 J 131 1317 Q transactionid
+U 1529 K 129 1540 U transactiontag_l
+L 1703 B 139 1688 L custcode
+T 1862 C 133 1868 T caclass
+H 1995 D 317 1997 H filler
+O 2096 E 303 2082 O Yield
+P 2265 F 301 2281 P DirtyPrice
+##
+#2033 2
+#U
+L 7 B 33 5 L msgtyp
+O 4 E 35 2 O sequenceno
+R 23 H 37 23 R filler_l
+\ 39 K 63 40 \ filler_s
+Y 61 H 55 62 Y crrHr
+` 83 O 47 88 ` crrMi
+] 109 L 87 114 ] crrSec
+Z 148 I 95 144 Z filler_s
+a 179 P 71 187 a filler_s
+^ 225 M 79 222 ^ filler_s
+[ 265 J 71 272 [ noofrecs
+Q 311 G 127 310 Q scripcode
+T 393 J 137 394 T openrate
+W 474 M 139 468 W Prevcloserate
+P 567 F 157 573 P highrate
+S 668 I 151 658 S lowrate
+V 791 L 113 783 V nooftrades
+Y 882 O 115 898 Y tradedvolume
+\ 1027 R 117 1013 \ tradedvalue
+U 1155 K 111 1150 U ltradeqty
+N 1295 D 89 1302 N ltraderate
+Q 1435 G 91 1434 Q lYTM
+T 1607 J 237 1598 T lYTC
+W 1754 M 231 1762 W lYTP
+P 1931 F 225 1933 P CloseRate
+S 2106 I 227 2102 S Reserved
+V 2311 L 229 2301 V IndicativeEqPrice
+Y 2485 O 287 2498 Y IndicativeEqQuantity
+Y 2721 R 233 2700 Y ReserveField
+W 3040 M 231 3044 W totbuyqty_l
+P 3263 F 249 3263 P totsellqty_l
+J 3495 I 235 3489 J unit_c
+N 3646 M 210 3636 N trend
+H 3768 G 213 3789 H sixlakflag_c
+L 3930 K 224 3913 L Filler_c
+Y 4093 O 199 4074 Y lowercktlmt
+R 4345 H 193 4360 R uppercktlmt
+U 4591 K 195 4604 U weightedavg
+_ 4897 N 133 4872 _ MarketType
+\ 5098 K 137 5102 \ SessionNo
+I 5300 H 149 5304 I datetime
+M 5466 L 148 5472 M datetime
+G 5640 F 155 5640 G datetime
+K 5812 J 422 5814 K LTPMillisec
+K 6081 J 419 6083 K ReserveField
+X 6312 G 419 6312 X ReserveField
+_ 6549 N 443 6547 _ noofpricepts
+U 6798 K 427 6790 U buyrate1
+X 7143 N 469 7133 X buyqty1
+[ 7498 Q 479 7486 [ BYTM1
+T 7811 J 465 7849 T BYTC1
+M 8185 C 435 8170 M BYTP1
+P 8569 F 445 8552 P noofBidBuy1
+S 8963 I 439 8944 S FillerBuy1
+V 9311 L 521 9346 V sellrate1
+Y 9724 O 539 9702 Y sellqty1
+R 10089 H 517 10123 R SYTM1
+U 10521 K 527 10496 U SYTC1
+X 10963 N 513 10936 X SYTP1
+[ 11354 Q 451 11386 [ noofBidSell1
+T 11815 J 461 11785 T FillerSell1
+M 12223 C 455 12254 M buyrate2
+P 12703 F 473 12670 P buyqty2
+S 13128 I 459 13158 S BYTM2
+V 13627 L 373 13591 V BYTC2
+Y 14069 O 383 14098 Y BYTP2
+R 14587 H 369 14548 R noofBidBuy2
+U 15046 K 403 15074 U FillerBuy2
+X 15513 N 413 15541 X sellrate2
+[ 16059 Q 407 16016 [ sellqty2
+T 16543 J 361 16570 T SYTM2
+M 17108 C 379 17062 M SYTC2
+P 17609 F 357 17635 P SYTP2
+S 18118 I 367 18144 S noofBidSell2
+V 18711 L 353 18661 V FillerSell2
+Y 19237 O 227 19262 Y buyrate3
+R 19771 H 237 19796 R buyqty3
+U 20392 K 231 20338 U BYTM3
+X 20943 N 249 20967 X BYTC3
+[ 21502 Q 235 21526 [ BYTP3
+T 22151 J 277 22093 T noofBidBuy3
+M 22727 C 287 22750 M FillerBuy3
+P 23311 F 273 23334 P sellrate3
+S 23988 I 243 23926 S sellqty3
+V 24589 L 253 24611 V SYTM3
+Y 25198 O 247 25220 Y SYTC3
+R 25815 H 841 25837 R SYTP3
+U 26529 K 859 26462 U noofBidSell3
+X 27163 N 837 27184 X FillerSell3
+[ 27805 Q 847 27826 [ buyrate4
+T 28455 J 833 28476 T buyqty4
+M 29206 C 899 29134 M BYTM4
+P 29873 F 909 29893 P BYTC4
+S 30548 I 903 30568 S BYTP4
+V 31231 L 921 31251 V noofBidBuy4
+Y 32019 O 907 31942 Y FillerBuy4
+R 32719 H 821 32738 R sellrate4
+U -32109 K 831 -32090 U sellqty4
+X -31393 N 817 -31374 X SYTM4
+[ -30669 Q 851 -30650 [ SYTC4
+T -29835 J 861 -29918 T SYTP4
+M -29094 C 855 -29076 M noofBidSell4
+P -28345 F 809 -28327 P FillerSell4
+S -27588 I 827 -27570 S buyrate5
+V -26823 L 805 -26805 V buyqty5
+Y -26050 O 815 -26032 Y BYTM5
+R -25161 H 801 -25251 R BYTC5
+U -24371 K 803 -24354 U BYTP5
+X -23573 N 813 -23556 X noofBidBuy5
+[ -22767 Q 807 -22750 [ FillerBuy5
+T -21953 J 825 -21936 T sellrate5
+M -21018 C 811 -21114 M sellqty5
+P -20187 F 853 -20171 P SYTM5
+S -19348 I 863 -19332 S SYTC5
+V -18501 L 849 -18485 V SYTP5
+Y -17646 O 819 -17630 Y noofBidSell5
+R -16783 H 829 -16767 R FillerSell5
+##
+#1051 2
+#U
+L 7 B 51 5 L msgtyp
+W 7 G 53 2 W noofrecs
+V 25 L 55 22 V scripcode
+Q 35 G 81 36 Q tradeid
+V 71 L 59 70 V rate_l
+Q 99 G 61 98 Q qty
+V 153 L 111 150 V oppmemberid
+[ 201 Q 105 196 \ opptraderid
+M 260 L 67 263 M datetime
+O 304 N 74 300 O datetime
+G 350 F 81 346 G datetime
+I 397 H 148 394 I datetime
+K 436 J 159 443 K datetime
+M 483 L 158 484 M datetime
+O 549 N 165 538 O clientid
+H 767 G 155 761 H transactiontype
+J 826 I 134 830 J buyorsell
+L 872 K 133 872 L OrderTimeStamp
+S 1317 L 87 1311 S transactionid
+U 1527 K 85 1536 U transactiontag_l
+P 1703 F 95 1686 P custcode
+\ 1864 K 89 1868 \ caclass
+N 1997 D 273 1993 N Yield
+S 2161 I 263 2186 S DirtyPrice
+U 2373 N 293 2362 U ActivityTime
+T 2669 M 303 2654 T FillerNew
+V 2977 L 289 2986 V FillerNew1
+[ 3191 Q 263 3206 [ FillerNew2
+M 3403 L 261 3408 M ComplianceID
+##
+#1052 2
+#U
+L 6 B 52 5 L msgtyp
+[ 8 K 54 1 [ noofrecs_l
+T 22 J 56 23 T scripcode_l
+P 48 I 82 45 P orderid_l
+P 88 F 64 87 P rate_l
+Y 128 O 58 127 Y originalqty_l
+X 178 N 108 175 X pendqty_l
+W 238 M 62 233 W retention_l
+V 296 L 72 301 V ordertag_l
+U 373 K 82 367 U ltid_l
+K 451 J 68 447 K type_c
+D 508 C 163 505 D buyorsell_c
+G 557 F 154 564 G dttime
+J 614 I 149 615 J dttime
+M 687 L 152 674 M dttime
+P 751 O 159 749 P dttime
+I 811 H 134 815 I dttime
+L 875 K 137 877 L dttime
+O 946 N 140 940 O clientid_ca
+] 1224 S 102 1233 ] custcode_l
+Y 1378 H 112 1365 Y caclass_s
+G 1491 C 108 1487 G filler
+R 1610 H 256 1606 R mINqTY
+N 1760 G 250 1777 N LocId
+X 2034 N 248 2023 X Yield
+W 2232 M 258 2217 W DirtyPrice
+S 2402 L 244 2411 S ActivityTime
+P 2702 I 250 2709 P FillerNew
+Z 3032 P 248 3037 Z FillerNew1
+Y 3283 O 274 3255 Y FillerNew2
+E 3494 D 244 3494 E ComplianceID
+##
+#1053 2
+#U
+L 7 B 53 5 L msgtyp
+U 6 E 55 2 U noofrecs_l
+R 23 H 57 21 R scripcode_l
+R 49 K 83 46 R orderid_l
+P 89 F 65 88 P rate_l
+S 129 I 59 128 S originalqty_l
+V 179 L 109 176 V pendqty_l
+Y 230 O 63 234 Y retention_l
+\ 297 R 73 293 \ ordertag_l
+U 374 K 83 368 U ltid_l
+E 452 D 69 448 E type_c
+I 496 H 164 506 I buyorsell_c
+M 558 L 155 552 M dttime
+G 615 F 150 616 G dttime
+K 688 J 153 675 K dttime
+O 752 N 160 750 O dttime
+I 812 H 135 816 I dttime
+M 876 L 138 878 M dttime
+Q 947 P 141 941 Q clientid_ca
+W 1225 M 103 1234 W custcode_l
+W 1379 F 113 1366 W caclass_s
+G 1492 C 109 1488 G filler
+T 1611 J 257 1607 T mINqTY
+T 1761 M 251 1778 T LocId
+R 2035 H 249 2024 R Yield
+U 2206 K 259 2218 U DirtyPrice
+U 2403 N 245 2385 U ActivityTime
+P 2703 I 251 2710 P FillerNew
+X 3033 N 249 3038 X FillerNew1
+[ 3284 Q 275 3256 [ FillerNew2
+K 3495 J 245 3495 K ComplianceID
+##
+#1057 2
+#U
+L 7 B 57 5 L msgtyp
+U 3 K 59 2 U scripcode
+Q 27 J 61 26 Q orderid
+Q 56 G 59 54 Q ordertag
+P 87 F 69 87 P cnvtrate
+Y 126 O 63 126 Y Yield
+X 175 N 113 173 X DirtyPrice
+##

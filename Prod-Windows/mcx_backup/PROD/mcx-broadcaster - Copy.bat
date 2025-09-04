@@ -1,0 +1,1 @@
+java -cp C:\feed-receiver-fast\mcast_live.jar com.mcast.McastBroadcaster 10.195.46.83 239.55.55.60 36000 192.170.1.43

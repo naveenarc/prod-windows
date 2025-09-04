@@ -1,0 +1,2 @@
+Broadcast socket Bind Failed.... Exiting thread ErrorCode[10048]
+Time: 15:25:34:137:      0 on 9/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 

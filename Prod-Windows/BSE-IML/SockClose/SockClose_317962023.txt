@@ -1,0 +1,16 @@
+Broadcast socket Bind Failed.... Exiting thread ErrorCode[10049]
+Time: 10:45:32:839:      0 on 4/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:37: 8:548:      0 on 6/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:25:23: 30:      0 on 7/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:32:51: 53:      0 on 14/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:25:59:257:      0 on 15/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time: 16:59:27:724:      0 on 17/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:48:20:416:      0 on 19/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:18:59:765:      0 on 20/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:26:41:878:      0 on 21/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:23:55:370:      0 on 22/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 8: 9: 96:      0 on 24/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time: 17: 5:44:633:      0 on 26/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:32:59:511:      0 on 27/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:18:11:907:      0 on 28/6/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5: 8:13:956:      0 on 1/7/2023  Broadcast Count: 0 Bcast Missing Count : 0 

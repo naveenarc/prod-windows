@@ -1,0 +1,22 @@
+Time:  4: 5:43:877:      0 on 4/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:13:44:415:      0 on 5/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:58:38:841:      0 on 6/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:43:10: 57:      0 on 7/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:11:22: 56:      0 on 8/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:15:47:513:      0 on 9/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:42:40:826:      0 on 12/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 7:47:383:      0 on 13/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 5:41:669:      0 on 14/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:40:26:772:      0 on 15/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:40:59:834:      0 on 16/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 1:32:785:      0 on 19/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:27:50:943:      0 on 20/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  7:23:14: 67:      0 on 20/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 1:13:607:      0 on 21/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4: 9:38:485:      0 on 22/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1:19:44:362:      0 on 23/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:33:34:203:      0 on 26/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:44:29:945:      0 on 27/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:47:21:421:      0 on 28/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  3:39: 9:365:      0 on 29/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  1: 7:45:518:      0 on 30/11/2024  Broadcast Count: 0 Bcast Missing Count : 0 

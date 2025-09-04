@@ -1,0 +1,8 @@
+Time: 20: 7:23:109:      0 on 20/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time: 21:16:31:117:      0 on 20/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Broadcast socket Bind Failed.... Exiting thread ErrorCode[10049]
+Time:  2:47:48: 56:      0 on 21/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  5:32:35: 66:      0 on 22/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  4:44:33:902:      0 on 23/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  9:47:35:521:      0 on 25/2/2023  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  8:21:48:724:      0 on 4/5/2023  Broadcast Count: 0 Bcast Missing Count : 0 

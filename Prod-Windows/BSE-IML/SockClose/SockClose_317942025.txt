@@ -1,0 +1,9 @@
+Time:  7:26:26:805:      0 on 3/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:40:46:  7:      0 on 5/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Broadcast socket Bind Failed.... Exiting thread ErrorCode[10049]
+Time:  0:58: 4:806:      0 on 12/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:57:32:225:      0 on 19/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Broadcast socket Bind Failed.... Exiting thread ErrorCode[10049]
+Time:  7:56:49:812:      0 on 25/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:36:40:574:      0 on 26/4/2025  Broadcast Count: 0 Bcast Missing Count : 0 
+Time:  0:52:44:182:      0 on 3/5/2025  Broadcast Count: 0 Bcast Missing Count : 0 
